@@ -1,0 +1,722 @@
+email,first_name,last_name,company_name,website,phone,city,state,zip,location_raw,vertical,industry_raw
+chuck@peakhvac.com,Chuck,Pfaehler,Peak Heating & Air Inc,peakhvac.com,18596358899,Alexandria,KY,41001,"11 S Viewpoint Dr, Alexandria, KY 41001",hvac,hvac contractor
+edbrunhvac@gmail.com,,,Ed Brun Heating & AC Inc,edbrunheating.com,18594418880,Alexandria,KY,41001,"9732 Summerwind Court, Alexandria, KY 41001, United States",hvac,hvac contractor
+sales@bmeinc.com,Richard,Benner,BME Inc.,bmeinc.com,18599807333,Burlington,KY,41005,"1760 Lakeland Pk Dr, Burlington, KY 41005",hvac,hvac contractor
+awolfe@arronco.com,Andrew,Wolfe,Arronco Comfort Air,arronco.com,18595683560,Burlington,KY,41005,"5578 Limaburg Rd, Burlington, KY 41005, United States",hvac,hvac contractor
+info@kohvacpros.com,,,K.O. Mechanical,kohvacpros.com,18598673244,Burlington,KY,41005,"3835 Green Rd, Burlington, KY 41005",hvac,hvac contractor
+admin@tri-state-mechanical.com,Larry,Sawyer,Tri State Mechanical,tri-state-mechanical.com,18598170700,Burlington,KY,41005,"4498 Petersburg Rd, Burlington, KY 41005",hvac,hvac contractor
+blainw@workmanhvac.com,Blain,Workman,Workman Heating Cooling Geothermal,workmanhvac.com,18597817000,Cold Spring,KY,41076,"4116 Alexandria Pike, Cold Spring, KY 41076, United States",hvac,hvac contractor
+gary@flannerypainting.com,Gary,Flannery,Flannery Painting Inc.,flannerypainting.com,+18592616100,Covington,KY,41011,"1215 Chesapeake St, Covington, KY 41011",painting,painting
+teresa@flannerypainting.com,Teresa,Flannery,Flannery Painting Inc.,flannerypainting.com,+18592616100,Covington,KY,41011,"1215 Chesapeake St, Covington, KY 41011",painting,painter
+michael@jacksglassshop.com,Mike,Bednar,Jack's Glass,jacksglassshop.com,+18592911661,Covington,KY,41011,"319 W 4th St, Covington, KY 41011",retail,auto glass shop
+smithmufflercom@gmail.com,,,Smith Muffler,http://www.smithmuffler.com/,(859) 431-5728,Covington,KY,41011,"435 Main St, Covington, KY 41011",automotive,auto repair shop
+info@golighthouse.ai,,,"Lighthouse Transportation Services, LLC",golighthouse.ai,1 859-426-5333,Covington,KY,41011,"722 Scott St, Covington, KY 41011, United States",trucking_logistics,logistics service
+mo.webster@locklogistics.com,,,Lock Logistics,locklogistics.com,18594791101,Covington,KY,41011,"824 Main St, Covington, KY 41011, United States",trucking_logistics,logistics service
+paul@rizzobrothers.com,Paul,Rizzo,"Rizzo Brothers Painting Contractors, Inc.",rizzobrothers.com,+18594314700,Covington,KY,41014,"1564 Water St, Covington, KY 41014",painting,painting
+jason@jason-bowen.com,Jason,Bowen,Jason Bowen Mechanical,jason-bowen.com,18595818000,Covington,KY,41014,"1556 Eastern Ave, Covington, KY 41014, United States",hvac,hvac contractor
+info@rizzobrothers.com,Paul,Rizzo,"Rizzo Brothers Painting Contractors, Inc.",rizzobrothers.com,+18594314700,Covington,KY,41014,"1564 Water St, Covington, KY 41014",painting,painting
+novass64@gmail.com,Mark,Morgeson,Glen's Chevron,http://glenschevron.com/,(859) 431-6849,Covington,KY,41014,"2002 Scott St, Covington, KY 41014",automotive,auto repair shop
+dave@davonauto.com,David,Bokern,Davon Auto,http://www.davonauto.com/,1 859-261-7500,Covington,KY,41015,"4343 Boron Dr, Covington, KY 41015, United States",automotive,auto body shop
+admin@kwmechanical.com,Brian,Wischer,K W Mechanical,kwmechanical.com,18592611100,Covington,KY,41015,"25 E 32nd St, Covington, KY 41015, United States",hvac,heating contractor
+mrogg@kwmechanical.com,Brian,Wischer,K W Mechanical,kwmechanical.com,18592611100,Covington,KY,41015,"25 E 32nd St, Covington, KY 41015",hvac,heating contractor
+smorrison@docrusk.com,Steve,Morrison,Rusk Heating and Cooling,docrusk.com,15137714040,Covington,KY,41017,"940 Helen Ruth Dr, Covington, KY 41017",hvac,hvac contractor
+hvac@amcomforthvac.com,Stephanie,Hickey,American comfort heating and air,amcomforthvac.com,18594142497,Covington,KY,41017,"1725 Bullock Pen Rd, Covington, KY 41017",hvac,heating contractor
+mark@amcomforthvac.com,Mark,Hickey,American Comfort Heating and Air,amcomforthvac.com,18594142497,Covington,KY,41017,"1725 Bullock Pen Rd, Covington, KY 41017, United States",hvac,heating contractor
+mtucker@newmantucker.com,Michael,Tucker,Newman & Tucker Insurance,newmantucker.com,18594412886,Crestview Hills,KY,41017,"10 Town Center Blvd, Crestview Hills, KY 41017, United States",insurance,insurance agency
+performancetire@fuse.net,Glenn,Ehrgott,Performance Tire,performancetireerlanger.com,18593717474,Erlanger,KY,41018,"805 Donaldson Hwy, Erlanger, KY 41018, United States",automotive,tire shop
+info@fivelabs.com,Derek,Pupello,FIVE Labs - Midwest,fivelabs.com,(844) 777-5227,Erlanger,KY,41018,"4123 Olympic Blvd, Erlanger, KY 41018",commercial_general,conference center
+truecomfortnky@gmail.com,,,True Comfort LLC,truecomfortnky.com,(859) 868-0630,Erlanger,KY,41018,"106 Greenwood Ct, Erlanger, KY 41018",hvac,hvac contractor
+pbrown@tbsmeats.com,Paul,Brown,TBS Meat Distributors,tbsmeats.com,18593412276,Erlanger,KY,41018,"2825 Crescent Springs Pike, Erlanger, KY 41018, United States",trucking_logistics,meat wholesaler
+amberly@prestigeautobodyandgolfcars.com,,,Prestige Auto Body & Golf Cars,prestigeautobodyandgolfcars.com,+18593717684,Florence,KY,41042,"136 Shoemaker Ln, Florence, KY 41042",automotive,auto body shop
+info@hrpaintingandremodeling.com,Henry,Recinos,HR Painting LLC,hr-painting.com,+18599073013,Florence,KY,41042,"71 Cavalier Blvd Suite 100, Florence, KY 41042",painting,painter
+k222@fuse.net,,,DustBusters Home Services,cleaningservicecrescentsprings.com,18592220230,Florence,KY,41042,"7711 Ewing Blvd, Florence, KY 41042",cleaning,cleaning
+contact@brokerbrothersandco.com,Harley,Smith,Broker Brothers & Co.,brokerbrothersandco.com,+18592077738,Florence,KY,41042,"1521 Cavalry Dr Ste 201, Florence, KY 41042, United States",insurance,insurance broker
+info@mypersonalpainter.com,Larry,Gaytos,My Personal Painter,mypersonalpainter.com,18599628683,Florence,KY,41042,"7934 Tanners Gate Ln, Florence, KY 41042",painting,painter
+info@wewillpaint.com,Jesse,Heine,We Will Paint,wewillpaint.com,18598350155,Florence,KY,41042,"16 Shelby St, Florence, KY 41042",painting,painting
+welcher2015@welcherspro.com,,,Welcher's Pro LLC,welcherspro.com,18594682350,Florence,KY,41042,"8473 Pheasant Dr, Florence, KY 41042, United States",painting,painter
+pgill@tomgill.com,Phillip,Gill,Tom Gill Chevrolet Service & Parts,tomgill.com,(859) 371-7566,Florence,KY,41042,"7830 Commerce Dr, Florence, KY 41042",automotive,auto repair shop
+cmitchell@kerrytoyota.com,Chris,Mitchell,Kerry Toyota Service,kerrytoyota.com,(859) 371-1518,Florence,KY,41042,"6050 Hopeful Church Rd, Florence, KY 41042",automotive,auto repair shop
+tkaelin@arc-insure.com,Tom,Kaelin,ARC Insurance,arc-insure.com,18598384014,Fort Mitchell,KY,41017,"2136 Chamber Center Dr, Fort Mitchell, KY 41017, United States",insurance,insurance broker
+contact@hmacinc.com,Brad,McAtee,"HMAC Heating & Cooling, Inc.",hmacinc.com,18598000000,Fort Thomas,KY,41075,"654 Highland Ave #13, Fort Thomas, KY 41075",hvac,HVAC business
+info@birkley.net,Hale,Johnston,Birkley Services Heating Cooling Electric,birkley.net,18597815500,Fort Thomas,KY,41075,"30 Riverview Ave, Fort Thomas, KY 41075",hvac,hvac contractor
+phemmer@buildingmanagementpartners.com,Paul,Hemmer,Building Management Partners,buildingmanagementpartners.com,18593445200,Hebron,KY,41048,"2100 Conner Rd #230, Hebron, KY 41048, United States",re_pm,property management company
+sarah@fusionwrx.com,Jay,Hellman,Call Now Heating & Cooling,callnowhvac.com,18598000000,Independence,KY,41051,"11515 Taylor Mill Rd, Independence, KY 41051",hvac,HVAC business
+bpowers@bmpheatingandcooling.com,,,BMP Heating and Cooling,bmpheatingandcooling.com,18593930318,Independence,KY,41051,"3184 Summit Run Dr, Independence, KY 41051",hvac,hvac contractor
+randall@lvxpainting.com,Randall,Reese,LVX Painting,lvxpainting.com,18598662702,Newport,KY,41071,"415 E 7th St, Newport, KY 41071",painting,painter
+dlickert@greatercomfort.com,Dan,Lickert,Greater Comfort,greatercomfort.com,18594914915,Newport,KY,41071,"2001 Monmouth St, Newport, KY 41071, United States",hvac,HVAC contractor
+wrramirez.wr@gmail.com,Wilbur,Ramirez,W.R. Painting.LLC,wrpainting.net,18597622533,Newport,KY,41071,"91 Main St, Newport, KY 41071, United States",painting,painter
+chris@baynum.com,Chris,Baynum,Baynum Solutions,baynum.com,18594919800,Newport,KY,41071,"942 Saratoga St, Newport, KY 41071",painting,painter
+admin@qualityelectrostaticpainting.com,Gary,Engle,Quality Electrostatic Painting,qualityelectrostaticpainting.com,18592928148,Newport,KY,41071,"16 E Ridge Pl, Newport, KY 41071",painting,painter
+gary@qualityelectrostaticpainting.com,Gary,Engle,Quality Electrostatic Painting,qualityelectrostaticpainting.com,18592928148,Newport,KY,41071,"16 E Ridge Pl, Newport, KY 41071",painting,painter
+info@gchomeservice.com,Dan,Lickert,GC Home Service,gchomeservice.com,18597109605,Newport,KY,41071,"2001 Monmouth St Suite 1, Newport, KY 41071, United States",hvac,hvac contractor
+dustin@johnsonbrospainting.com,,,Johnson Brothers Painting LLC,johnsonbrospainting.com,18598690242,Union,KY,41091,"2025 Longbranch Rd, Union, KY 41091",painting,painter
+matt@gofirstgreen.com,Matt,Lyons,Go First Green,gofirstgreen.com,18592928556,Villa Hills,KY,41017,"3014 Amsterdam Rd, Villa Hills, KY 41017",cleaning,janitorial service
+enrightauto@gmail.com,Chris,Enright,Enright Automotive,enrightautomotive.com,16146042806,Alexandria,OH,43001,"7933 Jug St, Alexandria, OH 43001, United States",automotive,auto repair shop
+support@blueashair.com,,,Blue Ash Furnace & Air Conditioning,blueashair.com,15134000000,Blue Ash,OH,45242,"10979 Reed Hartman Hwy #314, Blue Ash, OH 45242",hvac,HVAC business
+andy@tagcalibrations.com,Andy,Tylka,TAG Calibrations of Blue Ash,tagcalibrations.com,(513) 373-4502,Blue Ash,OH,45242,"6555 Corporate Dr, Blue Ash, OH 45242",automotive,auto body shop
+inbound@blueashair.com,,,Blue Ash Furnace & Air Conditioning,blueashair.com,15134431311,Blue Ash,OH,45242,"10979 Reed Hartman Hwy #314, Blue Ash, OH 45242",hvac,HVAC
+ty@visiontechroofing.com,Ty,Nugie,Vision Technologies Roofing and Siding,visiontechroofing.com,1 513-806-4412,Blue Ash,OH,45242,"10999 Reed Hartman Hwy, Blue Ash, OH 45242, United States",roofing,roofing contractor
+cincykcpc@gmail.com,,,신시내티 중앙장로교회 Korean Central Presbyterian Church of Cincinnati,cincinnatikcpc.com,1 513-432-0901,Blue Ash,OH,45242,"11256 Cornell Park Dr #514, Blue Ash, OH 45242, United States",religious,church
+andy@blueashcc.com,Andy,Rainey,Blue Ash Community Church,blueashcc.com,(513) 549-0565,Blue Ash,OH,45242,"10272 Alliance Rd, Blue Ash, OH 45242",religious,church
+jblaylock@enervise.com,John,Blaylock,Enervise,enervise.com,1 513-901-3789,Blue Ash,OH,45242,"10226 Alliance Rd, Blue Ash, OH 45242, United States",hvac,hvac contractor
+rainey@blueashcc.com,,,Blue Ash Community Church,blueashcc.com,(513) 549-0565,Blue Ash,OH,45242,"10272 Alliance Rd, Blue Ash, OH 45242",religious,church
+admin@templesholom.net,,,Temple Sholom,templesholom.net,(513) 791-1330,Blue Ash,OH,45242,"10828 Kenwood Rd, Blue Ash, OH 45242",religious,synagogue
+info.it@pmp-industries.com,Luigino,Pozzo,PMP Industries Inc.,pmp-industries.com,1 513-563-3028,Blue Ash,OH,45242,"4460 Lake Forest Dr, Blue Ash, OH 45242, United States",trucking_logistics,corporate office
+info@donsautorepairinc.com,,,Don's Auto Repair Inc,donsautorepairinc.com,1 513-489-4011,Blue Ash,OH,45242,"6063 Cornell Rd, Blue Ash, OH 45242, United States",automotive,auto repair shop
+contact@rccggracesanctuarycincy.org,,,RCCG Grace Sanctuary Cincinnati,rccggracesanctuarycincy.org,15138279899,Blue Ash,OH,45242,"4440 Lake Forest Dr Suite 118, Blue Ash, OH 45242, United States",religious,church
+chris.capone@comparioninsurance.com,Christopher,Capone,Comparion Insurance Agency,comparioninsurance.com,(513) 394-5420,Cincinnati,OH,45202,"1111 St Gregory St, Cincinnati, OH 45202",insurance,insurance agency
+skramer@brighthorizons.com,Stephen,Kramer,Bright Horizons,brighthorizons.com,(513) 684-2048,Cincinnati,OH,45202,"550 Main St, Cincinnati, OH 45202",education,day care center
+info@primopersonalloans.com,,,Primo Personal Loans,primopersonalloans.com,1 513-540-4720,Cincinnati,OH,45202,"426 Walnut St STE 101, Cincinnati, OH 45202, United States",commercial_general,loan agency
+wcosgrove@uhm.com,Bill,Cosgrove,Darren Phan Mortgage Advisor,uhm.com,(513) 508-4462,Cincinnati,OH,45202,"1111 St Gregory St Suite 601, Cincinnati, OH 45202",finance_accounting,mortgage broker
+chip.wood@tirediscounters.com,Chip,Wood,Tire Discounters Headquarters,tirediscounters.com,1 888-937-8473,Cincinnati,OH,45202,"200 W 4th St, Cincinnati, OH 45202, United States",automotive,corporate office
+rfrancais@aspiriant.com,Rob,Francais,Aspiriant Wealth Management,aspiriant.com,1 513-824-3100,Cincinnati,OH,45202,"201 E 5th St #1430, Cincinnati, OH 45202, United States",finance_accounting,investment service
+sanderson@alliancesalesinc.com,Scott,Anderson,Alliance Sales & Marketing,alliancesalesinc.com,1 513-898-0266,Cincinnati,OH,45202,"600 Vine St Suite 2020, Cincinnati, OH 45202, United States",cleaning,food broker
+info@porterwright.com,,,Porter Wright Morris & Arthur LLP,porterwright.com,(513) 381-4700,Cincinnati,OH,45202,"250 E 5th St #2200, Cincinnati, OH 45202",legal,law firm
+ir@cushwake.com,,,Cushman & Wakefield - Commercial Real Estate Services,cushmanwakefield.com,15134214884,Cincinnati,OH,45202,"201 E 4th St Ste 1800, Cincinnati, OH 45202, United States",re_pm,commercial real estate agency
+hnadji@marcusmillichap.com,Hessam,Nadji,Marcus & Millichap,marcusmillichap.com,15138787700,Cincinnati,OH,45202,"312 Walnut St Ste 2460, Cincinnati, OH 45202, United States",re_pm,commercial real estate agency
+amccune@wadetrim.com,Andrew,McCune,Wade Trim,wadetrim.com,1 513-598-6400,Cincinnati,OH,45202,"1404 Race St #202, Cincinnati, OH 45202, United States",commercial_general,civil engineering company
+contact-cm@cincinnatimagazine.com,Richard,Cooke,Shires' Rooftop,thatshiningbar.com,+15134077501,Cincinnati,OH,45202,"309 Vine St 10th floor, Cincinnati, OH 45202",roofing,roofing company
+info@design-lab.com,,,Design Lab,design-lab.com,15136207299,Cincinnati,OH,45202,"1401 Elm St, Cincinnati, OH 45202, United States",retail,furniture store
+chris@bellmoving.com,Chris,Egan,Bell Moving & Storage - Cincinnati Movers,bellmoving.com,15135483753,Cincinnati,OH,45202,"151 W 4th St #220, Cincinnati, OH 45202, United States",trucking_logistics,moving service
+vickie@ammannps.com,,,"Ammann Process Servers, LLC",ammannprocessservers.com,15134776212,Cincinnati,OH,45202,"119 E Court St #100, Cincinnati, OH 45202, United States",trucking_logistics,courier service
+admin@queencitypeople.com,,,Queen City Church HQ,queencitypeople.com,--,Cincinnati,OH,45202,"1635 Reading Rd, Cincinnati, OH 45202",religious,church
+drew@switchcollection.com,Drew,III,Switch Lighting & Design,switchcollection.com,15137218100,Cincinnati,OH,45202,"126 E 6th St, Cincinnati, OH 45202, United States",retail,lighting store
+dan@covfirstchurch.org,Dan,Turis,Covenant-First Presbyterian Church,covfirstchurch.org,+15136214144,Cincinnati,OH,45202,"717 Elm St, Cincinnati, OH 45202",religious,presbyterian church
+info@citychurchotr.com,,,City Church OTR,citychurchotr.com,--,Cincinnati,OH,45202,"106 W McMicken Ave, Cincinnati, OH 45202",religious,church
+keith@roeblingcp.com,Keith,Carlson,Roebling Capital Partners,roeblingcp.com,1 859-445-2223,Cincinnati,OH,45202,"525 Vine St Suite 2205, Cincinnati, OH 45202, United States",commercial_general,private equity firm
+carl@cai-insurance.com,,,"CAI Insurance Agency, Inc.",cai-insurance.com,(513) 221-1140,Cincinnati,OH,45202,"2035 Reading Rd, Cincinnati, OH 45202",insurance,insurance agency
+byrd@travelbyrds.com,Byrd,Bergeron,The Travel Byrds | Travel Agency,travelbyrds.com,(800) 976-0706,Cincinnati,OH,45202,"428 Torrence Ct, Cincinnati, OH 45202",landscaping,travel agency
+violetshindler.hrg@gmail.com,,,Hellman Retail Group,hellmanclothiers.com,19545913900,Cincinnati,OH,45202,"441 Vine St, Cincinnati, OH 45202, United States",retail,men's clothing store
+jon.cook@vml.com,Jon,Cook,VML,vml.com,(513) 381-1583,Cincinnati,OH,45202,"302 W 3rd St #900, Cincinnati, OH 45202",commercial_general,advertising agency
+javier.rodriguez@davita.com,Javier,Rodriguez,DaVita Mt Auburn Dialysis,davita.com,1 833-358-0429,Cincinnati,OH,45202,"2109 Reading Rd, Cincinnati, OH 45202, United States",trucking_logistics,dialysis center
+certifications@sba.gov,,,U.S. Small Business Administration - Cincinnati,sba.gov,(513) 384-9411,Cincinnati,OH,45202,"525 Vine St, Cincinnati, OH 45202",commercial_general,business development service
+info@willistowerswatson.com,,,Willis Towers Watson,willistowerswatson.com,(513) 345-4200,Cincinnati,OH,45202,"255 E 5th St #3010, Cincinnati, OH 45202",re_pm,business management consultant
+publicrelations@pureromance.com,,,Pure Romance,pureromance.com,(866) 766-2623,Cincinnati,OH,45202,"300 Main St, Cincinnati, OH 45202",commercial_general,corporate office
+len@scionstaffing.com,Len,Friedrichs,Scion Staffing Cincinnati,scionstaffing.com,1 513-443-5995,Cincinnati,OH,45202,"201 E 5th St Suite 1900-1171, Cincinnati, OH 45202, United States",commercial_general,temp agency
+avisforbusiness@avisbudget.com,,,Avis Car Rental,avis.com,(513) 621-1479,Cincinnati,OH,45202,"212 W 4th St, Cincinnati, OH 45202",re_pm,car rental agency
+gil.west@hertz.com,Gil,West,Hertz Car Rental - Cincinnati Elm Street HLE,hertz.com,1 513-347-6111,Cincinnati,OH,45202,"601 Elm St, Cincinnati, OH 45202, United States",re_pm,car rental agency
+jeff.hines@hines.com,Jeff,Hines,Hines,hines.com,(513) 721-4300,Cincinnati,OH,45202,"201 E 5th St, Cincinnati, OH 45202",re_pm,property management company
+sales@rtlusa.com,,,"Route Transportation & Logistics, Inc.",routemyfreight.com,18772417607,Cincinnati,OH,45202,"2045 Gilbert Ave, Cincinnati, OH 45202",trucking_logistics,logistics service
+harry.sideris@duke-energy.com,Harry,Sideris,Duke Energy,duke-energy.com,(800) 544-6900,Cincinnati,OH,45202,"139 E 4th St, Cincinnati, OH 45202",trucking_logistics,electric utility company
+chris.caldwell@concentrix.com,Chris,Caldwell,Concentrix,concentrix.com,,Cincinnati,OH,45202,"201 E 4th St, Cincinnati, OH 45202, United States",commercial_general,corporate office
+lee.spirer@jsheld.com,Lee,Spirer,J.S. Held,jsheld.com,,Cincinnati,OH,45202,"250 W Court St ste 400, Cincinnati, OH 45202, United States",re_pm,consultant
+charmaine.rochester@uchealth.com,Charmaine,Rochester,University of Cincinnati Health Primary Care,uchealth.com,1 513-475-7676,Cincinnati,OH,45202,"425 Walnut St Ste 200, Cincinnati, OH 45202, United States",medical_dental,public medical center
+todd.fancher@amfam.com,Todd,Fancher,"Lore & Associates, LLC American Family Insurance",amfam.com,1 513-351-0917,Cincinnati,OH,45202,"1435 Vine St Ste 508, Cincinnati, OH 45202, United States",insurance,insurance agency
+asadwholesale@gmail.com,,,Asad Wholesale,asadwholesale.com,15139290666,Cincinnati,OH,45202,"2140 Reading Rd, Cincinnati, OH 45202, United States",trucking_logistics,wholesaler
+eckerlinmeatsjl@gmail.com,,,Eckerlin's Meats,eckerlinmeats.com,15137215743,Cincinnati,OH,45202,"116 W Elder St, Cincinnati, OH 45202, United States",retail,butcher shop
+ryan.lillis@lkfindlaymarket.com,Ryan,Lillis,LK at Findlay Market,lkfindlaymarket.com,15133458831,Cincinnati,OH,45202,"1801 Race St, Cincinnati, OH 45202, United States",retail,butcher shop
+janeth.hernande@greyhound.com,Janeth,Hernande,Greyhound: Bus Stop,greyhound.com,(800) 231-2222,Cincinnati,OH,45202,"401 W 7th St, Cincinnati, OH 45202",re_pm,bus company
+sam@regus.com,Sam,Davis,Regus - Cincinnati - Downtown - PNC Center,regus.com,1 513-766-9300,Cincinnati,OH,45202,"201 E 5th St Suite 1900, Cincinnati, OH 45202, United States",trucking_logistics,office space rental agency
+jmaslowski@ralaw.com,Joseph,Maslowski,Roetzel & Andress - Cincinnati,ralaw.com,1 513-361-0200,Cincinnati,OH,45202,"625 Eden Park Dr suite 450, Cincinnati, OH 45202, United States",legal,law firm
+roger.schrum@sonoco.com,Roger,Schrum,Sonoco Products Co,sonoco.com,(513) 381-2088,Cincinnati,OH,45202,"201 E 5th St #1300, Cincinnati, OH 45202",trucking_logistics,packaging company
+jason@fullerisford.com,Jason,Rieskamp,Fuller Ford Inc Service,fullerisford.com,(513) 352-5800,Cincinnati,OH,45203,"900 W 8th St, Cincinnati, OH 45203",automotive,auto repair shop
+info@decioccioshowroom.com,,,"DeCioccio Showroom, Inc.",decioccioshowroom.com,15132419573,Cincinnati,OH,45203,"700 W Pete Rose Way Lobby F, Cincinnati, OH 45203, United States",retail,furniture wholesaler
+farewellfreight@gmail.com,,,Farewell Freight,farewellfreight.us,15133445330,Cincinnati,OH,45203,"516 Linn St Suite 708, Cincinnati, OH 45203, United States",trucking_logistics,logistics service
+adam@adamerhart.com,,,Chris Erhart Foundry & Machine,erhart.com,15134216550,Cincinnati,OH,45203,"1240 W Mehring Wy, Cincinnati, OH 45203, United States",industrial,foundry
+sales@cinmac.com,,,Cincinnati Machines,cinmac.com,15136811953,Cincinnati,OH,45203,"900 Dalton Ave, Cincinnati, OH 45203, United States",industrial,industrial equipment supplier
+ana.angel@pugaministries.com,,,Iglesia Roca De Salvacion,pugaministries.com,+12709962124,Cincinnati,OH,45204,"260 Fairbanks Ave, Cincinnati, OH 45204",insurance,house of worship
+info@unitedwindowcleaningcompany.com,Douglas,Reinshagen,United Window Cleaning,unitedcleaningcincy.com,15137215987,Cincinnati,OH,45205,"3506 Warsaw Ave, Cincinnati, OH 45205, United States",cleaning,window cleaning service
+admin@stlawrenceparish.org,,,Saint Lawrence Catholic Church,stlawrenceparish.org,(513) 921-0328,Cincinnati,OH,45205,"3680 Warsaw Ave, Cincinnati, OH 45205",religious,catholic church
+rectory@stlawrenceparish.org,,,Saint Lawrence Catholic Church,stlawrenceparish.org,15139210328,Cincinnati,OH,45205,"3680 Warsaw Ave, Cincinnati, OH 45205, United States",religious,catholic church
+paintingcabrerallc@gmail.com,Nelson,Cabrera,N Cabrera's Painting Service LLC,ncabreraspainting.com,15135447490,Cincinnati,OH,45205,"1044 Gilsey Ave, Cincinnati, OH 45205",painting,painting
+dnrmovers@gmail.com,,,D & R Movers,dandrmoverscincinnati.com,15139211968,Cincinnati,OH,45205,"362 Elberon Ave, Cincinnati, OH 45205, United States",trucking_logistics,moving service
+broganoilllc@gmail.com,Mike,Brogan,Brogan Oil,broganoil.com,+15134717001,Cincinnati,OH,45205,"4210 Glenway Ave Unit A, Cincinnati, OH 45205",automotive,auto repair shop
+president@ntunity.org,Royleen,Seibert,New Thought Unity Center,ntunity.org,+15139612527,Cincinnati,OH,45206,"1401 E McMillan St, Cincinnati, OH 45206",religious,church
+admin@missiodei.org,,,Missio Dei Church,missiodei.org,+15138248164,Cincinnati,OH,45206,"2511 Essex Pl, Cincinnati, OH 45206",religious,church
+office@adventcincy.org,,,Church of the Advent,adventcincy.org,15139612100,Cincinnati,OH,45206,"2366 Kemper Ln, Cincinnati, OH 45206",religious,episcopal church
+steve@echochurch.org,Steve,Steve,Echo Church,echochurch.org,+15132913246,Cincinnati,OH,45206,"1301 E McMillan St, Cincinnati, OH 45206",religious,church
+saintanthonycincinnati@gmail.com,,,"St Anthony of Padua, Maronite Catholic Church",staparish.org,15139610120.0,Cincinnati,OH,45206,"2530 Victory Pkwy, Cincinnati, OH 45206",religious,catholic church
+cincinnatibrethren@gmail.com,,,Cincinnati Church of the Brethren,cincinnatibrethren.com,15135490797,Cincinnati,OH,45206,"950 Nassau St, Cincinnati, OH 45206, United States",religious,church
+ablessing@xavier.edu,,,blessing to one another,blessingexhibit.org,+15137453922,Cincinnati,OH,45207,"3800 Victory Pkwy, Cincinnati, OH 45207",religious,catholic church
+damian@bellarminechapel.org,Damian,Torres-Botello,Bellarmine Chapel,bellarminechapel.org,15137453398,Cincinnati,OH,45207,"3801 Francis Xavier Way, Cincinnati, OH 45207, United States",religious,church
+jeff.bush@us-egi.com,,,Bush Flooring Center,bushflooringcenter.com,15133514300,Cincinnati,OH,45207,"1940 Dana Ave #1, Cincinnati, OH 45207, United States",construction,flooring store
+lspaugh@eastsideregion.org,Rob,Busemeyer,St. Mary Hyde Park,smchp.org,+15133211207,Cincinnati,OH,45208,"2845 Erie Ave, Cincinnati, OH 45208",religious,catholic church
+bluechippainting513@gmail.com,,,Blue Chip Painting,bluechippainting.org.in,18598141639,Cincinnati,OH,45208,"2115 Herrick Ave, Cincinnati, OH 45208",painting,painting
+info@easthillgarage.com,,,East Hill Garage Inc,easthillgarage.com,(513) 321-3955,Cincinnati,OH,45208,"3009 Lavinia Ave, Cincinnati, OH 45208",automotive,auto repair shop
+newjcincy@yahoo.com,,,New Jerusalem Apostolic Temple,newjcincy.com,+15133217818,Cincinnati,OH,45209,"4019-25 Gilmore Ave, Cincinnati, OH 45209",religious,apostolic church
+info@queencitypeople.com,,,Queen City Church,queencitypeople.com,,Cincinnati,OH,45209,"4170 Rosslyn Dr, Cincinnati, OH 45209",religious,church
+office@cincinnatimennonite.org,,,Cincinnati Mennonite Fellowship,cincinnatimennonite.org,1 513-871-0035,Cincinnati,OH,45209,"4229 Brownway Ave, Cincinnati, OH 45209, United States",religious,church
+oakleychurch5029@gmail.com,,,First Baptist Church-Oakley,fbcoakley.org,(513) 531-1645,Cincinnati,OH,45209,"5029 Ridge Ave, Cincinnati, OH 45209",religious,baptist church
+eric.besse@besse.com,Eric,Besse,Besse Medical,besse.com,18005432111,Cincinnati,OH,45209,"4000 Smith Rd, Cincinnati, OH 45209, United States",medical_dental,pharmaceutical products wholesaler
+info@cinprotech.com,,,Cincinnati Process Technologies,cinprotech.com,18886104075,Cincinnati,OH,45209,"4425 Appleton St, Cincinnati, OH 45209, United States",trucking_logistics,plastic injection molding service
+greg.leisgang@jonle.com,GREGORY W.,LEISGANG,JONLE HEATING COOLING CO.,jonle.com,15136622282,Cincinnati,OH,45211,"4117 Bridgetown Rd, Cincinnati, OH 45211",hvac,hvac contractor
+leslie@cleanhousecincinnati.com,,,Clean House Cincinnati,cleanhousecincinnati.com,15138087299,Cincinnati,OH,45211,"6566 Glenway Ave, Cincinnati, OH 45211",cleaning,house cleaning service
+matt@brogantire.com,Matt,Brogan,Brogan & Folz Firestone,brogantire.com,(513) 574-3040,Cincinnati,OH,45211,"4511 Bridgetown Rd, Cincinnati, OH 45211",automotive,tire shop
+allen@allensqualityautoc.com,Allen,Almassi,Allen's Quality Auto Care,allensqualityautoc.com,1 513-574-0894,Cincinnati,OH,45211,"4258 Harrison Ave, Cincinnati, OH 45211, United States",automotive,auto repair shop
+admin@stjamescincy.org,,,St James Episcopal Church,stjamescincy.org,15136611154,Cincinnati,OH,45211,"3207 Montana Ave, Cincinnati, OH 45211",religious,episcopal church
+thomas.hargis@cheviotumc.com,Thomas,Hargis,Cheviot United Methodist Church,cheviotumc.com,+15136622048,Cincinnati,OH,45211,"3820 Westwood Northern Blvd, Cincinnati, OH 45211",religious,methodist church
+ediehl@diocesan.com,,,St. Catharine Church,stcathos.org,+15136610651,Cincinnati,OH,45211,"2848 Fischer Pl, Cincinnati, OH 45211",religious,catholic church
+leslie@huesmaninsurance.com,Leslie,Huesman,Huesman Insurance Group LLC,huesmaninsurance.com,15133855585,Cincinnati,OH,45211,"3654 Glenmore Ave, Cincinnati, OH 45211",insurance,insurance agency
+julie.mcdonald@stalsbridgetown.org,Sandy,Ortman-Tomlin,St Aloysius Gonzaga Parish,stalsbridgetown.org,+15135744840,Cincinnati,OH,45211,"4366 Bridgetown Rd, Cincinnati, OH 45211",religious,catholic church
+martiniservicecenter@yahoo.com,,,Martini Service Center,martiniservicecenteroh.com,15135749577,Cincinnati,OH,45211,"4417 Bridgetown Rd, Cincinnati, OH 45211",automotive,auto repair shop
+jheidemann@majorequip.com,,,Major Equipment Company,majorequip.com,15139368860,Cincinnati,OH,45211,"3782 Frondorf Ave, Cincinnati, OH 45211, United States",industrial,industrial equipment supplier
+office@wfpc.org,,,Westwood First Presbyterian Church,wfpc.org,+15136616846,Cincinnati,OH,45211,"3011 Harrison Ave, Cincinnati, OH 45211",religious,presbyterian church
+wendellsauto@yahoo.com,Bob,Gately,Wendell's Auto Services,wendellsauto.com,+15136618135,Cincinnati,OH,45211,"3919 Harrison Ave, Cincinnati, OH 45211",automotive,auto repair shop
+moralespainting78@gmail.com,Jose,Morales,Morales Painting & Cleaning LLC,moralespaintingandcleaning.com,15132547842,Cincinnati,OH,45211,"2848 Mcfarlan Park Dr, Cincinnati, OH 45211",painting,painting
+jeff@geiler.com,Jeffrey,Geiler,The Geiler Company,geiler.com,15135740025,Cincinnati,OH,45211,"6561 Glenway Ave, Cincinnati, OH 45211, United States",hvac,hvac contractor
+roofamericanpremier@gmail.com,Damyon,Hisle,American Premier Roofing,roofamericanpremier.com,15136469182,Cincinnati,OH,45211,"3909 Meyerfeld Ave, Cincinnati, OH 45211, United States",roofing,roofing contractor
+adbassabeauty@gmail.com,,,Adbassa beauty LLC,adbassabeauty.net,12487591095,Cincinnati,OH,45211,"618 Glenway Ave STE, E, Cincinnati, OH 45211, United States",industrial,cosmetic products manufacturer
+admin@cardinal-homeimprovements.com,Ahmad,Khreshi,Cardinal Home Improvements,cardinal-homeimprovements.com,(513) 258-1556,Cincinnati,OH,45212,"5087 Grandview Pl, Cincinnati, OH 45212",roofing,roofing contractor
+office@graceandtruthcincy.org,,,Grace and Truth Church Cincinnati,graceandtruthcincy.org,(513) 448-1065,Cincinnati,OH,45212,"2037 Courtland Ave, Cincinnati, OH 45212",religious,church
+christtemplechurch@fuse.net,Hawkins,Hawkins,Christ Temple Full Gospel Baptist Church,ctfgbc.simdif.com,+15138619563,Cincinnati,OH,45212,"2141 Williams Ave, Cincinnati, OH 45212",religious,baptist church
+sales@idealmeat.com,,,Homemade Brand Ice Cream,homemadebrand.com,18008331177,Cincinnati,OH,45212,"3955 Montgomery Rd, Cincinnati, OH 45212, United States",trucking_logistics,dairy supplier
+info@kogmcincy.org,,,Kingdom of God Ministries,kogmcincy.org,(513) 692-8304,Cincinnati,OH,45212,"3836 S Madison Ave, Cincinnati, OH 45212",religious,church
+safety@boggexpress.com,,,BOGG EXPRESS LLC,boggexpress.com,15139163232,Cincinnati,OH,45212,"2300 E Seymour Ave, Cincinnati, OH 45212, United States",trucking_logistics,trucking company
+pastorkhpc@gmail.com,,,Sunrise Presbyterian Church (USA),khpc.org,15136311114,Cincinnati,OH,45212,"2312 Indian Mound Ave, Cincinnati, OH 45212, United States",religious,church
+alex@goodmoodpainting.com,,,Good Mood Painting LLC,goodmoodpainting.com,15134467661,Cincinnati,OH,45212,"2406 Jefferson Ave, Cincinnati, OH 45212",painting,painting
+info@cofckh.org,,,Church of Christ at Kennedy Heights,cofckh.org,15137934309,Cincinnati,OH,45213,"5930 Red Bank Rd, Cincinnati, OH 45213, United States",religious,church
+ridgetrans@yahoo.com,Ray,Reidel,"Ridge Transmissions, Inc.",ridgetransmissionsinc.com,15136314754,Cincinnati,OH,45213,"5585 Ridge Ave, Cincinnati, OH 45213",retail,transmission shop
+buddysflooring23@gmail.com,,,Buddy's Flooring America,buddysflooring.com,15132162982,Cincinnati,OH,45213,"5361 Ridge Ave, Cincinnati, OH 45213, United States",construction,flooring store
+redlipstickent513@gmail.com,,,Hair Plus Beauty Supply,shopathairplus.com,15133514411,Cincinnati,OH,45213,"6079 Montgomery Rd, Cincinnati, OH 45213, United States",salon_spa,beauty supply store
+info@banacomsign.com,,,Banacom Signs,banacomsigns.com,15136620700,Cincinnati,OH,45214,"227 Stark St, Cincinnati, OH 45214, United States",retail,sign shop
+admin@riveroflifecincy.org,,,River of Life Church,riveroflifecincy.org,+15136514673,Cincinnati,OH,45214,"2000 Central Pkwy 2nd Floor, Cincinnati, OH 45214",religious,church
+bryan@decalimpressions.com,Bryan,Vielhauer,Decal Impressions,decalimpressions.com,15137213801,Cincinnati,OH,45214,"2111 Kindel Ave, Cincinnati, OH 45214, United States",retail,sign shop
+yorkstreetumc@gmail.com,,,York St United Methodist Church,yorkstreetumc.wordpress.com,15137218095,Cincinnati,OH,45214,"816 York St, Cincinnati, OH 45214, United States",religious,methodist church
+scott@sgsheetmetal.com,,,Spring Grove Sheet Metal,sgsheetmetal.com,15136215584,Cincinnati,OH,45214,"2428 Spring Grove Ave, Cincinnati, OH 45214, United States",industrial,metal fabricator
+admin@cincymasjid.org,,,Cincinnati Masjid & Foundation,cincymasjid.org,15136148374,Cincinnati,OH,45214,"933 Bank St, Cincinnati, OH 45214, United States",religious,mosque
+hurtssigns@gmail.com,,,Hurts Signs and Service,hurtssigns.com,18594441284,Cincinnati,OH,45214,"1110 Alfred St, Cincinnati, OH 45214, United States",retail,sign shop
+ronscompleteautobody@gmail.com,Ron,Grause,Ron's Complete Auto Body,ronscompleteautobody.com,(513) 921-5573,Cincinnati,OH,45214,"2308 Quebec Rd, Cincinnati, OH 45214",automotive,auto body shop
+info@333help.com,Wesley,Holm,"HELP Plumbing, Heating, Cooling and Drains",333help.com,15139734124,Cincinnati,OH,45215,"6 N Commerce Park Dr, Cincinnati, OH 45215",hvac,hvac contractor
+ladonna@leachpaintingcontractors.com,LaDonna,Leach,"Leach Painting Contractors, LLC",leachpaintingcontractors.com,15137019030,Cincinnati,OH,45215,"11 Clark Rd, Cincinnati, OH 45215",painting,painter
+office@readingheating.com,,,Reading Heating & Air Conditioning Inc,readingheating.com,15138000000,Cincinnati,OH,45215,"16 W Benson St, Cincinnati, OH 45215",hvac,HVAC business
+davek@kerkan.com,Dave,Kern,Kerkan Roofing,kerkan.com,(513) 821-0556,Cincinnati,OH,45215,"721 W Wyoming Ave, Cincinnati, OH 45215",roofing,roofing contractor
+bkaplan@seniorlifestyle.com,Bill,Kaplan,Evergreen Retirement Community,seniorlifestyle.com,15139482308,Cincinnati,OH,45215,"230 W Galbraith Rd, Cincinnati, OH 45215",senior_living,assisted living facility
+scott@pridetool.com,Scott,Schwarz,Pride Tool,pridetool.com,15135630070,Cincinnati,OH,45215,"10200 Wayne Ave, Cincinnati, OH 45215, United States",industrial,machine shop
+khynden@kwflooring.com,Kyle,Hynden,KW Flooring,kwflooring.com,15137712345,Cincinnati,OH,45215,"1050 Skillman Dr, Cincinnati, OH 45215, United States",construction,flooring store
+office@franciscansistersofthepoor.org,Sister,Mazzia,St. Clare Chapel - Wedding Chapels Cincinnati,franciscansistersofthepoor.org,15137619040,Cincinnati,OH,45215,"60 Compton Rd, Cincinnati, OH 45215, United States",religious,church
+alesko@qoacincy.org,,,Our Lady of the Valley Parish,qoacincy.org,--,Cincinnati,OH,45215,"330 W Vine St, Cincinnati, OH 45215",religious,church
+dan@abletool.com,Dan,Hayes,Able Tool Corporation,abletool.com,15137338989,Cincinnati,OH,45215,"617 N Wayne Ave, Cincinnati, OH 45215, United States",industrial,machine shop
+css@333help.com,Wesley,Holm,"HELP Plumbing, Heating, Cooling and Drains",333help.com,15139734124,Cincinnati,OH,45215,"6 N Commerce Park Dr, Cincinnati, OH 45215, United States",hvac,hvac contractor
+office@airpluscincinnati.com,,,Air Plus Heating & Cooling,cincinnatiheatingandcooling.com,15137690871,Cincinnati,OH,45215,"9675 Reading Rd, Cincinnati, OH 45215, United States",hvac,hvac contractor
+vince@custom-tooling.com,Vince,Olding,Custom Tooling Co,custom-tooling.com,15137335790,Cincinnati,OH,45215,"603 Wayne Park Dr, Cincinnati, OH 45215, United States",industrial,machine shop
+jon@feldkampmechanical.com,Jonathan,Feldkamp,Feldkamp Mechanical,feldkampmechanical.com,15138700601,Cincinnati,OH,45215,"10036 Springfield Pike, Cincinnati, OH 45215",hvac,hvac contractor
+mchan@durableslate.com,Michael,Chan,The Durable Slate,durableslate.com,15136213455,Cincinnati,OH,45215,"170 Novner Dr, Cincinnati, OH 45215",roofing,roofing contractor
+lirvine@irvinewoodrecovery.com,Les,Irvine,Irvine Wood Recovery - Pallet & Packaging,irvinewoodrecovery.com,15138310060,Cincinnati,OH,45215,"531 N Wayne Ave, Cincinnati, OH 45215, United States",trucking_logistics,pallet supplier
+mtzionwoodlawn@fuse.net,,,Mt Zion Woodlawn FCU,mtzionwoodlawn.com,+15137726230,Cincinnati,OH,45215,"10180 Woodlawn Blvd, Cincinnati, OH 45215",religious,baptist church
+info@dmisigns.com,,,Design Masters,dmisigns.com,15137727175,Cincinnati,OH,45215,"800 Redna Terrace, Cincinnati, OH 45215, United States",retail,sign shop
+nationalmachinetoolco@gmail.com,,,National Machine Tool Co,keyseaters.com,15135416682,Cincinnati,OH,45215,"2013 E Galbraith Rd, Cincinnati, OH 45215, United States",industrial,tool manufacturer
+leachpaintingcontractors@gmail.com,La,Leach,"Leach Painting Contractors, LLC",leachpaintingcontractors.com,15137019030,Cincinnati,OH,45215,"11 Clark Rd, Cincinnati, OH 45215, United States",painting,painter
+brunkroofing@gmail.com,Dennis,Brunk,Brunk Roofing,brunkroofing.com,1 513-821-2985,Cincinnati,OH,45215,"1688 E Galbraith Rd, Cincinnati, OH 45215, United States",roofing,roofing contractor
+ken@readingheating.com,Ken,Herbert,Reading Heating & Air,readingheating.com,15138211633,Cincinnati,OH,45215,"16 W Benson St, Cincinnati, OH 45215, United States",hvac,hvac contractor
+sales@gogli.net,,,"Gateway Logistics, Inc.",gatewaylogisticsinc.com,15132069922,Cincinnati,OH,45215,"95 Glendale Milford Rd, Cincinnati, OH 45215",trucking_logistics,logistics service
+sales@mohawkmachinery.com,,,Mohawk Machinery Inc,mohawkmachinery.com,15137711952,Cincinnati,OH,45215,"10601 Glendale Rd, Cincinnati, OH 45215, United States",industrial,industrial equipment supplier
+bookkeeping@prairieharvest.com,,,Wyoming Meat Market,wyomingmeatmarket.org,15138212200,Cincinnati,OH,45215,"513 Wyoming Ave, Cincinnati, OH 45215, United States",retail,butcher shop
+lwilliams@beautifulwoodlawn.us,Leroy,Williams,Woodlawn Transport Solutions,beautifulwoodlawn.us,15136006408,Cincinnati,OH,45215,"10121 Springfield Pike, Cincinnati, OH 45215, United States",trucking_logistics,transportation service
+dthatcher@sawbrooksteelcastings.com,Don,Thatcher,Sawbrook Steel Castings Co,sawbrooksteelcastings.com,15135541700,Cincinnati,OH,45215,"425 Shepherd Ave, Cincinnati, OH 45215, United States",industrial,foundry
+steve@schmidtheating.com,Steve,Hutzel,Schmidt Heating & Cooling,schmidtheating.com,15135316900,Cincinnati,OH,45216,"7323 Vine St, Cincinnati, OH 45216, United States",hvac,hvac contractor
+tony@jerrytools.com,,,Jerry Tools,jerrytools.com,15132423211,Cincinnati,OH,45216,"6200 Vine St, Cincinnati, OH 45216, United States",trucking_logistics,hydraulic equipment supplier
+civicleague@carthageohio.com,Robert,Brown,Carthage Church Of-Nazarene,carthageohio.com,+15132422720,Cincinnati,OH,45216,"33 65th St W, Cincinnati, OH 45216",religious,church
+robert@swhsupply.com,Robert,Anderson,SWH Supply Co,swhsupply.com,15136414422,Cincinnati,OH,45216,"5197 Fishwick Dr, Cincinnati, OH 45216, United States",hvac,heating
+sbyer@byersteel.com,Shayne,Byer,A B Steel Mill Inc,byersteel.com,15136794499,Cincinnati,OH,45216,"204 W North Bend Rd, Cincinnati, OH 45216, United States",industrial,manufacturer
+appointments@josespaintinghandyman.com,Jose,O.,Jose's Painting And Handyman Services,josespaintinghandymanservicesllc.com,513-227-4677,Cincinnati,OH,45216,"6700 Vine St Suite 3, Cincinnati, OH 45216",painting,painter
+carthageroofing@gmail.com,Robert,Brown,Carthage Roofing,carthageroofing.com,15132537954,Cincinnati,OH,45216,"302 Township Ave, Cincinnati, OH 45216",roofing,roofing contractor
+ryankemme@gmail.com,Ryan,Kemme,"Kemmeco Transmissions, Inc.",kemmecotransmissions.com,+1 513-772-3259,Cincinnati,OH,45216,"7616 Anthony Wayne Ave, Cincinnati, OH 45216, United States",retail,transmission shop
+championfg@aol.com,,,Champion Hoods & Products,championhoods.com,15135316640,Cincinnati,OH,45216,"7706 Anthony Wayne Ave, Cincinnati, OH 45216, United States",industrial,plastic fabrication company
+churchoffice@messiahgrh.org,,,Messiah Lutheran Church,messiahgrh.org,15138254768,Cincinnati,OH,45218,"10416 Bossi Ln, Cincinnati, OH 45218, United States",religious,lutheran church
+info@superbcashadvance.com,,,Superb Cash Advance,superbcashadvance.com,1 513-966-4120,Cincinnati,OH,45219,"2898 Short Vine St Unit M, Cincinnati, OH 45219, United States",unclassified,loan agency
+deborah.hayes@thechristhospital.com,Deborah,Hayes,Washnock Eric J,thechristhospital.com,(513) 585-2000,Cincinnati,OH,45219,"2139 Auburn Ave, Cincinnati, OH 45219",insurance,nursing agency
+chris@peopleschurch.co,Chris,Beard,Peoples Church,peopleschurch.co,+15137511066,Cincinnati,OH,45219,"220 William Howard Taft Rd, Cincinnati, OH 45219",religious,church
+contactus@fbcmaministries.info,,,First Baptist Church Of Mt Auburn Ministries,fbcmaministries.org,+15134216185,Cincinnati,OH,45219,"146 Dorchester Ave, Cincinnati, OH 45219",religious,baptist church
+larryc.servpro@gmail.com,,,SERVPRO of Downtown Cincinnati/Team Phillips & Smith,servpro.com,(513) 257-0014,Cincinnati,OH,45219,"2021 Auburn Ave, Cincinnati, OH 45219",cleaning,water damage restoration service
+admin@universitychristianchurch.net,,,University Christian Church,universitychristianchurch.net,--,Cincinnati,OH,45219,"245 W McMillan St, Cincinnati, OH 45219, United States",religious,church
+admin@ihci411.com,,,Innovative Healthcare Institute,innovativehealthcareinstitute.com,1 513-978-0980,Cincinnati,OH,45219,"173 E McMillan St, Cincinnati, OH 45219, United States",education,education center
+info@lumawaresafety.com,,,LumAware Safety (Foxfire),lumawaresafety.com,15137617614,Cincinnati,OH,45219,"2701 Short Vine St Ste 200, Cincinnati, OH 45219",trucking_logistics,safety equipment supplier
+rachel@hillelcincinnati.org,,,Cincinnati Hillel,hillelcincinnati.org,15132216728,Cincinnati,OH,45220,"2615 Clifton Ave, Cincinnati, OH 45220",religious,synagogue
+jim@kochrefrigeration.com,Jim,Bitzenhofer,Koch Refrigeration & Air Conditioning,kochrefrigeration.com,+15135412999,Cincinnati,OH,45223,"1239 Ellis St, Cincinnati, OH 45223, United States",hvac,hvac contractor
+renee.wells@artwoodmfg.com,,,Art Woodworking & Manufacturing Co,artwoodmfg.net,+15136812986,Cincinnati,OH,45223,"4238 Dane Ave, Cincinnati, OH 45223",industrial,cabinet maker
+info@ffcharities.org,Allen,Anderson,St Anthony Shrine & Friary | Catholic Shrine,stanthony.org,15135412146,Cincinnati,OH,45223,"5000 Colerain Ave, Cincinnati, OH 45223",religious,catholic church
+lschweppe@johnsondoppler.com,Lori,Schweppe,Johnson Doppler Lumber Company,johnsondoppler.com,15135410050,Cincinnati,OH,45223,"3320 Llewellyn Ave, Cincinnati, OH 45223, United States",trucking_logistics,wholesaler
+lance.craft@qcrs.biz,,,QCRS - Queen City Restaurant Supply,queencityrestaurantsupply.com,15135411521,Cincinnati,OH,45223,"3582 Spring Grove Ave, Cincinnati, OH 45223, United States",restaurant_food,restaurant supply store
+info@nichebev.com,,,Niche Beverage Company,nichebev.com,15133752569,Cincinnati,OH,45223,"4131 Turrill St, Cincinnati, OH 45223, United States",trucking_logistics,food and beverage consultant
+gbtac.cincinnati@gmail.com,Bishop,Chapman,Greater Bethlehem Temple Church,gbtac.org,(513) 681-9665,Cincinnati,OH,45223,"4781 Hamilton Ave, Cincinnati, OH 45223",religious,apostolic church
+admin@wordaliveministriesinc.org,E.,Pickett,Word Alive Christian Fellowship,wordaliveministriesinc.org,1 513-681-9673,Cincinnati,OH,45223,"4260 Hamilton Ave, Cincinnati, OH 45223, United States",religious,church
+swoodhouse@buildingvalue.org,,,Building Value,buildingvalue.org,15134756783,Cincinnati,OH,45223,"4040 Spring Grove Ave, Cincinnati, OH 45223, United States",retail,building materials store
+shane.qualls@tcsohio.com,Shane,Qualls,"Trans-Continental Systems, Inc.",tcsohio.com,15137694774,Cincinnati,OH,45223,"1718 Ralston Ave, Cincinnati, OH 45223, United States",trucking_logistics,trucking company
+akyle@harveybrothersinc.com,Amy,Kyle,Harvey Brothers Inc,harveybrothersinc.com,15135412622,Cincinnati,OH,45223,"3492 Spring Grove Ave, Cincinnati, OH 45223, United States",industrial,steel fabricator
+info@acsentnow.com,,,3-G Glass,acsentnow.com,15137215050,Cincinnati,OH,45223,"4122 Spring Grove Ave, Cincinnati, OH 45223, United States",retail,glass & mirror shop
+sstare@chpc.org,Sharlyn,Stare,College Hill Presbyterian Church,chpc.org,+15135415676,Cincinnati,OH,45224,"5742 Hamilton Ave, Cincinnati, OH 45224",religious,presbyterian church
+admin@chpc.org,Matt,Schwartz,College Hill Presbyterian Church,chpc.org,+15135415676,Cincinnati,OH,45224,"5742 Hamilton Ave, Cincinnati, OH 45224",religious,presbyterian church
+kathy.rothschild@stvivian.org,Kathy,Rothschild,St. Vivian Catholic Church,stvivian.org,15137284331,Cincinnati,OH,45224,"7600 Winton Rd, Cincinnati, OH 45224, United States",religious,catholic church
+mitch@greyskygutters.com,Mitch,Webber,GreySky Gutters & Roofing,http://www.greyskygutters.com/,1 513-800-0430,Cincinnati,OH,45224,"6240 Hamilton Ave Suite #2, Cincinnati, OH 45224, United States",roofing,roofing company
+info@greyskygutters.com,Cory,Webber,GreySky Gutters & Roofing,greyskygutters.com,1 513-800-0430,Cincinnati,OH,45224,"6240 Hamilton Ave Suite #2, Cincinnati, OH 45224, United States",roofing,roofing company
+frgeorge@saintclareparish.org,,,St Clare Church College Hill,saintclareparish.org,+15135412100,Cincinnati,OH,45224,"1443 Cedar Ave, Cincinnati, OH 45224",religious,catholic church
+cory@greyskygutters.com,Cory,Webber,GreySky Gutters & Roofing,greyskygutters.com,1 513-800-0430,Cincinnati,OH,45224,"6240 Hamilton Ave Suite #2, Cincinnati, OH 45224, United States",roofing,roofing company
+greatergracecm1@gmail.com,Stephen,Talbert,Greater Grace Christian Ministry Church,greatergracecm.org,(513) 522-0201,Cincinnati,OH,45224,"6717 Hamilton Ave, Cincinnati, OH 45224",religious,church
+mmangold@cascomfg.com,Melissa,Mangold,Casco Manufacturing Solutions Inc.,cascomfg.com,15136810003,Cincinnati,OH,45225,"3107 Spring Grove Ave, Cincinnati, OH 45225, United States",industrial,machining manufacturer
+cwf@cincyws.com,,,Cincinnati Wholesale Florist,cincywholesaleflorist.com,15137230112,Cincinnati,OH,45225,"1045 Township St, Cincinnati, OH 45225, United States",trucking_logistics,wholesaler
+info@sacredheartchurchcincinnati.com,,,Sacred Heart Church,sacredheartchurchcincinnati.com,+15135414654,Cincinnati,OH,45225,"2733 Massachusetts Ave, Cincinnati, OH 45225",religious,catholic church
+melissa@washingtonucc.org,,,Washington United Church of Christ,washingtonucc.org,+15135417757,Cincinnati,OH,45225,"2950 Sidney Ave, Cincinnati, OH 45225",religious,church
+wwright.bugiesales@gmail.com,,,Robert W Bugie Sales Company,bugiesales.com,15136810303,Cincinnati,OH,45225,"2704 Colerain Ave, Cincinnati, OH 45225, United States",retail,hardware store
+info@mpfoundry.com,,,Model Pattern & Foundry Co,mpfoundry.com,15135422322,Cincinnati,OH,45225,"3242 Spring Grove Ave, Cincinnati, OH 45225, United States",industrial,foundry
+don@donsautorepairinc.com,Don,Schnitzler,Don's Auto Repair,donsautorepairinc.com,+1 513-871-7161,Cincinnati,OH,45226,"410 Delta Ave, Cincinnati, OH 45226, United States",automotive,auto repair shop
+jernst@ewingbuickgmc.com,,,Jerry Ernst Collision Center,jerryernst.com,+15138717200,Cincinnati,OH,45226,"4167 Kellogg Ave, Cincinnati, OH 45226",automotive,auto body shop
+parish@olctk.org,,,Christ the King Catholic Church,ourlordchristtheking.org,+15133214121,Cincinnati,OH,45226,"3223 Linwood Ave, Cincinnati, OH 45226",religious,catholic church
+info@gunitesupply.com,,,Gunite Supply & Equipment,gunitesupply.com,18883215526,Cincinnati,OH,45226,"4027 Eastern Ave, Cincinnati, OH 45226, United States",construction,concrete product supplier
+ethan@anothernine.com,Ethan,Grob,Another Nine,anothernine.com,15138084653,Cincinnati,OH,45226,"3545 Columbia Pkwy, Cincinnati, OH 45226, United States",fitness,indoor golf course
+ironbellemetaldesign@outlook.com,,,Iron Belle Metal Design,ironbellemetaldesign.com,15134789650,Cincinnati,OH,45226,"4005 Dumont St, Cincinnati, OH 45226, United States",industrial,metal fabricator
+hydeparkpainting@gmail.com,Stephen,Tombragel,Hyde Park Painting & Carpentry,hydeparkpainting.com,15133214100,Cincinnati,OH,45226,"3837 Holbrook Ave, Cincinnati, OH 45226",painting,painter
+otis.service@fuse.net,Joshua,Minney,Otis Refrigeration Services,otisrefrigeration.com,15133216847,Cincinnati,OH,45226,"4224 Airport Rd suite A, Cincinnati, OH 45226, United States",hvac,hvac contractor
+info@jerryernst.com,,,Jerry Ernst Collision Center,jerryernst.com,15138717200,Cincinnati,OH,45226,"4167 Kellogg Ave, Cincinnati, OH 45226, United States",automotive,auto body shop
+bags@freesetusa.com,,,Freeset USA,freesetusa.com,15138137995,Cincinnati,OH,45226,"2943 Riverside Dr, Cincinnati, OH 45226, United States",retail,custom t-shirt store
+kirk@marsmanufacturing.com,Kirk,TenEyck,Mars Manufacturing Co,marsmanufacturing.com,15133217311,Cincinnati,OH,45226,"3711 Beechmont Ct, Cincinnati, OH 45226, United States",industrial,machine shop
+calvin@cooltimeshvac.com,Calvin,Lanier,Cool Times Heating and Cooling,cooltimeshvac.com,1 513-608-5201,Cincinnati,OH,45227,"6516 Madison Rd, Cincinnati, OH 45227, United States",hvac,hvac contractor
+tsistrunk@corrugatedchemicals.com,Tod,Sistrunk,Corrugated Chemicals,corrugatedchemicals.com,15135617773,Cincinnati,OH,45227,"3865 Virginia Ave, Cincinnati, OH 45227, United States",industrial,manufacturer
+info@hackerautomotive.com,,,Hacker Automotive Group,hackerautomotive.com,+1 513-271-7800,Cincinnati,OH,45227,"3555 Red Bank Rd, Cincinnati, OH 45227, United States",automotive,auto repair shop
+ccain@dltdelivers.com,Charlie,Cain,Dominion Liquid Technologies,dltdelivers.com,15132722824,Cincinnati,OH,45227,"3965 Virginia Ave, Cincinnati, OH 45227, United States",industrial,food manufacturer
+rphillips@cincinnatimini.com,Ryan,Phillips,Cincinnati MINI Service Department,cincinnatimini.com,+18883702925,Cincinnati,OH,45227,"6131 Stewart Ave #2, Cincinnati, OH 45227",automotive,auto repair shop
+admin@newlifeworshipcentercog.org,,,New Life Worship Center COG,newlifeworshipcentercog.org,15132713605,Cincinnati,OH,45227,"3731 Southern Ave, Cincinnati, OH 45227, United States",religious,church
+admin@greaterlibertybaptist.org,,,Greater Liberty Missionary Baptist Church,greaterlibertybaptist.org,15132710617,Cincinnati,OH,45227,"6209 Desmond St #1925, Cincinnati, OH 45227, United States",religious,baptist church
+mike@mariemontchurch.org,Michael,Brownfield,Mariemont Church,mariemontchurch.org,+15132714376,Cincinnati,OH,45227,"3908 Plainville Rd #300, Cincinnati, OH 45227",religious,church
+aswensen@thesummitcincy.com,Aaron,Swensen,Summit Church,thesummitcincy.com,+15134018465,Cincinnati,OH,45227,"8136 Wooster Pike, Cincinnati, OH 45227",religious,church
+info@cslgc.org,,,Center for Spiritual Living of Greater Cincinnati,cslgc.org,15132182128,Cincinnati,OH,45227,"5701 Murray Rd, Cincinnati, OH 45227, United States",religious,church
+info@queencitypd.com,Will,Patrick,Queen City Painting and Decorating,queencitypd.com,15135729451,Cincinnati,OH,45227,"5548 Stewart Ave Unit 2, Cincinnati, OH 45227",painting,painter
+mdempsey@americanheat.com,Michael,Dempsey,American Heating and Air Conditioning,americanheat.com,15132712665,Cincinnati,OH,45227,"3953 Red Bank Rd, Cincinnati, OH 45227, United States",hvac,hvac contractor
+tsumerel@bobsumereltire.com,Todd,Sumerel,Bob Sumerel Tire & Service,bobsumereltire.com,15132715150,Cincinnati,OH,45227,"3998 Red Bank Rd, Cincinnati, OH 45227, United States",automotive,tire shop
+info@thechurchconnected.org,,,The Church Connected Cincinnati,thechurchconnected.org,+15132405471,Cincinnati,OH,45229,"4201 Victory Pkwy Suite #716, Cincinnati, OH 45229",religious,church
+miltonwinkfield@yahoo.com,Thomas,Brame,Peace Baptist Church,peacebaptist.org,+15132812389,Cincinnati,OH,45229,"652 Rockdale Ave, Cincinnati, OH 45229",religious,baptist church
+office@sbc-cincy.org,Dan,Larkin,Southern Baptist Church,sbchurchcincy.org,15132218138,Cincinnati,OH,45229,"3556 Reading Rd, Cincinnati, OH 45229, United States",religious,baptist church
+stubblefield@zioncincinnati.org,,,Zion Baptist Church,zioncincinnati.org,+15137518608,Cincinnati,OH,45229,"630 Glenwood Ave, Cincinnati, OH 45229",religious,baptist church
+picsproduceinc@yahoo.com,,,Pic's Produce,picsproduceinc.com,15133811239,Cincinnati,OH,45229,"4756 Paddock Rd, Cincinnati, OH 45229, United States",trucking_logistics,produce wholesaler
+rbradley@thechurchconnected.org,Robert,Bradley,The Church Connected Cincinnati,thechurchconnected.org,15132759132,Cincinnati,OH,45229,"4201 Victory Pkwy Suite #716, Cincinnati, OH 45229, United States",religious,church
+contactus@livinggodchurch.net,,,Living God Church,livinggodchurchcincinnati.com,(513) 221-1685,Cincinnati,OH,45229,"434 Forest Ave, Cincinnati, OH 45229",religious,house of worship
+cincicarmelchurch@gmail.com,Barbara,Podrost,Carmel Presbyterian Church,carmelpresbyterianchurch.org,15132818388,Cincinnati,OH,45229,"3549 Reading Rd, Cincinnati, OH 45229, United States",religious,presbyterian church
+cincyshilohsda513@gmail.com,Richard,Howard,Cincinnati Shiloh Seventh-day Adventist Church,shilohsda513.org,(513) 961-5684,Cincinnati,OH,45229,"3660 Washington Ave, Cincinnati, OH 45229",religious,church
+thegreaternewhopembc@gmail.com,,,The New Hope Baptist Church,thegreaternewhopembc.com,1 513-281-3251,Cincinnati,OH,45229,"3655 Harvey Ave, Cincinnati, OH 45229, United States",religious,baptist church
+info@bbp513.church,Terrance,Lackey,Bible Believers Pentecostal Church,bbp513.org,(513) 281-4227,Cincinnati,OH,45229,"723 Gholson Ave, Cincinnati, OH 45229",religious,church
+zpastor@fuse.net,Zion,McGregor,Zion Baptist Church,zioncincinnati.org,(513) 751-8608,Cincinnati,OH,45229,"630 Glenwood Ave, Cincinnati, OH 45229",religious,baptist church
+thecountrymeatco@gmail.com,,,The Country Meat Co. Marketplace,thecountrymeatcomarketplace.com,15137153663,Cincinnati,OH,45229,"3529 Reading Rd, Cincinnati, OH 45229, United States",retail,grocery store
+bcasada@kostusa.com,,,"KOST USA, a Recochem Company",kostusa.com,15135837070,Cincinnati,OH,45229,"1000 Tennessee Ave, Cincinnati, OH 45229, United States",industrial,manufacturer
+support@comfort.com,,,Comfort Zone HVAC,comfort.com,15133000000,Cincinnati,OH,45230,"2098 Beechmont Ave, Cincinnati, OH 45230",hvac,HVAC business
+matt@parksidechristian.com,Matt,Robinson,Parkside Christian Church,parksidechristian.com,+15132319482,Cincinnati,OH,45230,"6986 Salem Rd, Cincinnati, OH 45230",religious,christian church
+jhoerth@zionlc.org,Jason,Hoerth,Zion Lutheran Church,zionlc.org,+15132312253,Cincinnati,OH,45230,"1175 Birney Ln, Cincinnati, OH 45230",religious,lutheran church
+office@gaparish.org,,,Guardian Angels Catholic Church,gaparish.org,15132317440,Cincinnati,OH,45230,"6539 Beechmont Ave, Cincinnati, OH 45230, United States",religious,catholic church
+t.kabbes@yahoo.com,,,Five Mile Chapel,fivemilechapel.org,--,Cincinnati,OH,45230,"6975 Five Mile Rd, Cincinnati, OH 45230",religious,church
+info@arlingtoncoc.com,,,Arlington Church of Christ,arlingtoncoc.com,15139318244,Cincinnati,OH,45231,"2082 Compton Rd, Cincinnati, OH 45231, United States",religious,church
+admin@thewarehousechurch.org,Sherman,Bradley,The Warehouse Church,thewarehousechurch.org,+15134961444,Cincinnati,OH,45231,"691 Fleming Rd, Cincinnati, OH 45231",religious,christian church
+info@myetac.org,Carmen,Adolphus,Emmanuel Temple Apostolic Church,myetac.org,15135411699,Cincinnati,OH,45231,"1585 Compton Rd, Cincinnati, OH 45231, United States",religious,church
+fth@fromtheheartcincinnati.org,,,From the Heart Church Ministries of Cincinnati,fromtheheartcincinnati.org,+15135315433,Cincinnati,OH,45231,"715 Fleming Rd, Cincinnati, OH 45231",religious,church
+office@estbarts.org,,,St Bartholomew Church,estbarts.org,+15135223680,Cincinnati,OH,45231,"9375 Winton Rd, Cincinnati, OH 45231",religious,church
+office@trinitycincy.org,,,Trinity Lutheran Church (ELCA),trinitycincy.org,15135223026,Cincinnati,OH,45231,"1553 Kinney Ave, Cincinnati, OH 45231, United States",religious,lutheran church
+flc@faithcinci.org,,,Faith Lutheran Church,faithcinci.org,15139316100,Cincinnati,OH,45231,"8265 Winton Rd, Cincinnati, OH 45231, United States",religious,church
+mike@parkerroof.com,Mike,Parker,Parker Roofing,parkerroof.com,15137292770,Cincinnati,OH,45231,"8538 Winton Rd, Cincinnati, OH 45231",roofing,roofing contractor
+finneytownheatingandcooling@outlook.com,,,Finneytown Heating & Cooling,finneytownheatingandcooling.com,+15137126966,Cincinnati,OH,45231,"8620 Winton Rd Suite 301A, Cincinnati, OH 45231",hvac,hvac contractor
+iroofpro1@gmail.com,Mike,Wood,iRoofPRO,iroofpro.com,(513) 535-0727,Cincinnati,OH,45231,"921 Lakeshore Dr, Cincinnati, OH 45231",roofing,roofing contractor
+doug.simon@rjgeneral.com,Doug,Simon,R J General,rjgeneral.com,18003271327,Cincinnati,OH,45231,"2024 Northwest Dr, Cincinnati, OH 45231, United States",commercial_general,wholesaler
+tim@corcoranharnist.com,Tim,Corcoran,Corcoran & Harnist Heating & Air Conditioning Inc,corcoranharnist.com,15139212227,Cincinnati,OH,45232,"4924 Winton Rd, Cincinnati, OH 45232",hvac,hvac contractor
+office@corcoranharnist.com,Tim,Corcoran,Corcoran & Harnist Heating & Air Conditioning Inc,corcoranharnist.com,15139212227,Cincinnati,OH,45232,"4924 Winton Rd, Cincinnati, OH 45232, United States",hvac,hvac contractor
+global.office@emeryoleo.com,,,Emery Oleochemicals,emeryoleo.com,15137622500,Cincinnati,OH,45232,"4900 Este Ave, Cincinnati, OH 45232, United States",industrial,chemical manufacturer
+jime@ecksteinroofing.com,Jim,Eckstein,CA Eckstein,ecksteinroofing.com,15139411511,Cincinnati,OH,45233,"264 Stille Dr, Cincinnati, OH 45233",roofing,roofing contractor
+getinvolved@olv.org,Carey,Saab,Our Lady of Victory Parish,olvdelhi.org,+15139224460,Cincinnati,OH,45233,"810 Neeb Rd, Cincinnati, OH 45233",religious,catholic church
+kbowling@ohiocc.org,Catherine,Cawthon,Our Lady of Peace,ohioocc.org,+15136568956,Cincinnati,OH,45233,"119 Wocher Ave, Cincinnati, OH 45233",religious,church
+orders@vi-cas.com,,,Vi-Cas Manufacturing Co,vi-cas.com,15137917741,Cincinnati,OH,45236,"8407 Monroe Ave, Cincinnati, OH 45236, United States",industrial,plastic fabrication company
+office@allsaints.cc,,,All Saints Catholic Parish,allsaints.cc,15137924600,Cincinnati,OH,45236,"8939 Montgomery Rd, Cincinnati, OH 45236, United States",religious,catholic church
+contact@cincinnatichurch.org,,,Cincinnati Church of Christ,cincinnatichurch.org,15138429300,Cincinnati,OH,45236,"4220 E Galbraith Rd, Cincinnati, OH 45236",religious,church
+info@thevalleychurch.cc,Ashley,Wooldridge,The Valley Church,thevalleychurch.cc,15133511145,Cincinnati,OH,45236,"3850 E Galbraith Rd, Cincinnati, OH 45236, United States",religious,church
+admin@cincinnatichurch.org,,,Cincinnati Church of Christ,cincinnatichurch.org,15138429300,Cincinnati,OH,45236,"4220 E Galbraith Rd, Cincinnati, OH 45236",religious,church
+kabele@svfchurch.org,Kathy,Abele,St Vincent Ferrer Church,svfchurch.org,15137919030,Cincinnati,OH,45236,"7754 Montgomery Rd, Cincinnati, OH 45236",religious,church
+bill.rains@mbccincy.org,Bill,Rains,Mission Baptist Church,mbccincy.org,15135209111,Cincinnati,OH,45236,"7595 Montgomery Rd, Cincinnati, OH 45236, United States",religious,baptist church
+office@goodshepherd.com,,,Good Shepherd Lutheran Church,goodshepherd.com,15138911700,Cincinnati,OH,45236,"7701 Kenwood Rd, Cincinnati, OH 45236, United States",religious,church
+chillyheatingandcooling@hotmail.com,Samuel,Childress,Chilly Heating and Cooling,chillyheatingandcooling.com,15133497807,Cincinnati,OH,45236,"8984 Plainfield Rd, Cincinnati, OH 45236, United States",hvac,hvac contractor
+hello@greatergracechurch.org,,,Greater Grace Church,greatergracechurch.org,15136021433,Cincinnati,OH,45236,"4180 Hegner Ave, Cincinnati, OH 45236, United States",religious,church
+connect@theoakscincy.com,,,The Oaks Church,theoakscincy.com,,Cincinnati,OH,45236,"6969 Montgomery Rd, Cincinnati, OH 45236, United States",religious,church
+shalom@rockdaletemple.org,,,Rockdale Temple,rockdaletemple.org,15138919900,Cincinnati,OH,45236,"8501 Ridge Ave, Cincinnati, OH 45236",religious,synagogue
+kenwood.fellowship@yahoo.com,,,Kenwood Fellowship Church,kenwoodfellowshipchurch.org,15138919768,Cincinnati,OH,45236,"7205 Kenwood Rd, Cincinnati, OH 45236",religious,church
+pbooth@legacypointechurch.org,Paul,Booth,Legacy Pointe Church,legacypointechurch.org,15089241567,Cincinnati,OH,45236,"6280 Kugler Mill Rd, Cincinnati, OH 45236, United States",religious,church
+jim.jkroofing@gmail.com,James,Kincaid,JK Roofing and Construction,jkroofingandconstruction.com,(513) 378-5700,Cincinnati,OH,45236,"8044 Montgomery Rd Suite 703, Cincinnati, OH 45236",roofing,roofing contractor
+jstern@wisetemple.org,Jeff,Stern,Isaac M. Wise Temple,wisetemple.org,15137932556,Cincinnati,OH,45236,"8329 Ridge Ave, Cincinnati, OH 45236, United States",religious,synagogue
+dennyrpainting@gmail.com,,,Denny R Painting And Coatings LLC,dennyrpainting.com,15132548967,Cincinnati,OH,45236,"4638 Sycamore Rd, Cincinnati, OH 45236",painting,painter
+eddon848@gmail.com,,,M&MR painting & cleaning llc,mmrpaintingcleaningllc.com,15138589536,Cincinnati,OH,45236,"6800 Hampton Dr, Cincinnati, OH 45236",painting,painter
+erin@myqualitycomfort.com,Erin,Osterkamp,"Quality Comfort Home Services HVAC, Plumbing, Duct Cleaning",myqualitycomfort.com,(513) 230-1003,Cincinnati,OH,45236,"7924 Blue Ash Rd, Cincinnati, OH 45236",hvac,hvac contractor
+meg.anderson@crescentparishes.org,,,St John the Evangelist Church,crescentparishes.org,15137913238,Cincinnati,OH,45236,"7121 Plainfield Rd, Cincinnati, OH 45236, United States",religious,catholic church
+skirklin@cincinnatichurch.org,Sean,Kirklin,Cincinnati Church of Christ,cincinnatichurch.org,15138429300,Cincinnati,OH,45236,"4220 E Galbraith Rd, Cincinnati, OH 45236, United States",religious,church
+rick@burtonscollision.com,Eric,Burton,Burton’s Collision & Auto Repair,burtonscollision.com,+1 513-984-3396,Cincinnati,OH,45236,"4384 E Galbraith Rd, Cincinnati, OH 45236, United States",automotive,auto body shop
+admin@deerparkroofing.com,Nick,Sabino,Deer Park Roofing,deerparkroofing.com,15132245479,Cincinnati,OH,45236,"7201 Blue Ash Rd, Cincinnati, OH 45236, United States",roofing,roofing contractor
+accounting@loadnewera.com,,,New Era Logistics,loadnewera.com,15136456600,Cincinnati,OH,45236,"8280 Montgomery Rd, Cincinnati, OH 45236",trucking_logistics,transportation service
+contact@hkcroofing.com,Henry,Mitchell,HKC Roofing & Sheet Metal,hkcroofing.com,15133711841,Cincinnati,OH,45237,"6161 Wiehe Rd, Cincinnati, OH 45237, United States",roofing,roofing contractor
+mark@accupackmidwest.com,Mark,Proctor,Accupack Midwest,accupackmidwest.com,15132420033,Cincinnati,OH,45237,"1060 Meta Dr, Cincinnati, OH 45237, United States",industrial,cosmetic products manufacturer
+office@czecincinnati.org,,,Congregation Zichron Eliezer,czecincinnati.org,(513) 631-4900,Cincinnati,OH,45237,"2455A Section Rd, Cincinnati, OH 45237",religious,synagogue
+bryan@buckleyhvac.com,,,Buckley Mechanical Services,buckleyhvac.com,15138131945,Cincinnati,OH,45237,"8060 Reading Rd, Cincinnati, OH 45237",hvac,HVAC
+marc@cafcoservices.com,Marc,Flick,Cafco Services,cafcoservices.com,15132423400,Cincinnati,OH,45237,"4815 Para Dr, Cincinnati, OH 45237",hvac,hvac contractor
+sales@pfcarton.com,,,SJS Packaging Group,premierboxandpartition.com,15138411351,Cincinnati,OH,45237,"6545 Wiehe Rd, Cincinnati, OH 45237, United States",industrial,manufacturer
+info@cincykollel.org,,,Cincinnati Community Kollel,cincykollel.org,15136311118,Cincinnati,OH,45237,"2241 Losantiville Ave, Cincinnati, OH 45237, United States",religious,synagogue
+info@cbc-c.com,,,Corinthian Baptist Church,cbc-c.com,15132217351,Cincinnati,OH,45237,"1920 Tennessee Ave, Cincinnati, OH 45237",religious,baptist church
+blessedhopeoh@gmail.com,Daniel,Golovenko,Blessed Hope Seventh-day Adventist Church,blessedhopeoh.adventistchurch.org,+15138189703,Cincinnati,OH,45237,"1608 Summit Rd, Cincinnati, OH 45237, United States",religious,church
+cathy.lindemann@evo-creative.com,Cathy,Lindemann,Evolution creative solutions,evo-creative.com,15136814450,Cincinnati,OH,45237,"7107 Shona Dr, Cincinnati, OH 45237, United States",commercial_general,commercial printer
+customer.service@ovsco.com,,,Ohio Valley Supply Co,ovsco.com,15136818300,Cincinnati,OH,45237,"7050 Links Dr, Cincinnati, OH 45237, United States",trucking_logistics,building materials supplier
+erik.wulfeck@wulco.com,Erik,Wulfeck,Jet Machine & Manufacturing,wulco.com,15136792600,Cincinnati,OH,45237,"6899 Steger Dr, Cincinnati, OH 45237, United States",industrial,machine shop
+sales@nationalliftgate.com,,,National Liftgate Parts,nationalliftgate.com,15133307700,Cincinnati,OH,45237,"6550 Wiehe Rd, Cincinnati, OH 45237, United States",trucking_logistics,truck parts supplier
+president@saintantoninus.org,Marianne,Rosemond,St Antoninus Catholic Church,saintantoninus.org,15139225400,Cincinnati,OH,45238,"1500 Linneman Rd, Cincinnati, OH 45238, United States",religious,catholic church
+hbessler@lourdes.org,Mark,Holyoak,Our Lady of Lourdes Catholic Church,lourdes.org,+15139220715,Cincinnati,OH,45238,"3450 Lumardo Ave, Cincinnati, OH 45238",religious,catholic church
+admin@prontopainting.net,,,Pronto Painting Services LLC,prontopainting.net,(513) 807-6946,Cincinnati,OH,45238,"5177 Leona Dr, Cincinnati, OH 45238",painting,painting
+office@thewhcc.com,Katie,Craft,Western Hills Church of Christ,thewhcc.com,15132512232,Cincinnati,OH,45238,"5064 Sidney Rd, Cincinnati, OH 45238, United States",religious,church
+sydney@eyecandybysyd.com,,,Pretty and Polished,pnpbundles.com,15133054244,Cincinnati,OH,45238,"5088 Glencrossing Way, Cincinnati, OH 45238, United States",salon_spa,beauty supply store
+chris@gozimmer.com,Chris,Zimmer,Zimmer Heating & Cooling,gozimmer.com,15135219893,Cincinnati,OH,45239,"7458 Colerain Ave, Cincinnati, OH 45239, United States",hvac,hvac contractor
+jherrmann@herrmannservices.com,Jason,Herrmann,Herrmann Services,herrmannservices.com,15137378423,Cincinnati,OH,45239,"8256 Clara Ave, Cincinnati, OH 45239, United States",hvac,hvac contractor
+kim@herrmannservices.com,Kim,Herrmann,Herrmann Services,herrmannservices.com,15137378423,Cincinnati,OH,45239,"8256 Clara Ave, Cincinnati, OH 45239",hvac,hvac contractor
+office@saintannparish.org,,,St Ann Church of Groesbeck,saintannparish.org,+15135218440,Cincinnati,OH,45239,"2900 W Galbraith Rd, Cincinnati, OH 45239",religious,catholic church
+debbie@gozimmer.com,Cliff,Zimmer,Zimmer Heating & Cooling,gozimmer.com,15135219893,Cincinnati,OH,45239,"7458 Colerain Ave, Cincinnati, OH 45239",hvac,hvac contractor
+info@tabernacleoflove.com,,,Tabernacle of Love Ministries,tabernacleoflove.com,+15133890859,Cincinnati,OH,45239,"3284 W North Bend Rd, Cincinnati, OH 45239",religious,house of worship
+rkropfeld@fuse.net,Robert,Kropfeld,Tri-State Muffler & Brakes Inc,tristatemufflerandbrakes.com,(513) 385-8181,Cincinnati,OH,45239,"3597 W Galbraith Rd, Cincinnati, OH 45239",automotive,auto repair shop
+gardenparkoffice@gmail.com,Kathy,Engelhardt,Unity of Garden Park Church,unityofgardenpark.org,15133858889,Cincinnati,OH,45239,"3581 W Galbraith Rd, Cincinnati, OH 45239, United States",religious,church
+abnerspainting20@gmail.com,Isaac,Godinez,Abners painting LLC,abnerspaintingllc.com,15133137450,Cincinnati,OH,45239,"2727 Barthas Pl, Cincinnati, OH 45239",painting,painter
+pellconpainting@gmail.com,Ingrid,Pell-Vargas,"Pell-Con Painting & Interior Design, LLC",pellconpainting.com,15138980753,Cincinnati,OH,45239,"6720 Betts Ave, Cincinnati, OH 45239",painting,painter
+contact@callwingate.com,Chris,Wingate,Wingate Heating Cooling Plumbing Roofing,callwingate.com,15137394238,Cincinnati,OH,45240,"11860 Kemper Springs Dr, Cincinnati, OH 45240",hvac,hvac contractor
+duane@iamreddoor.org,Duane,Davis,Red Door Church // Basecamp,iamreddoor.org,+15135495390,Cincinnati,OH,45240,"1140 Smiley Ave, Cincinnati, OH 45240",religious,church
+jay@allegiantroofs.com,Tim,Muller,Allegiant Roofing,allegiantroofs.com,15136335321,Cincinnati,OH,45240,"1099 Waycross Rd, Cincinnati, OH 45240",roofing,roofing contractor
+chris@callwingate.com,Chris,Wingate,Wingate Heating Cooling Plumbing,callwingate.com,15139517281,Cincinnati,OH,45240,"11860 Kemper Springs Dr, Cincinnati, OH 45240, United States",hvac,hvac contractor
+andy@dayspringcincy.org,Andy,Hoover,Dayspring Church of God,dayspringcincy.org,15138252545,Cincinnati,OH,45240,"1060 Smiley Ave, Cincinnati, OH 45240",religious,christian church
+andrew@andrewspaintingcompany.com,Andrew,Richardson,Andrews Painting Co.,andrewspaintingcompany.com,+15139040878,Cincinnati,OH,45240,"508 W Sharon Rd, Cincinnati, OH 45240",painting,painting
+dvdependableroofing@gmail.com,Dionel,Dionel,DB Dependable Roofing,dbdependableroofings.com,1 513-780-4887,Cincinnati,OH,45240,"594 Dewdrop Cir H, Cincinnati, OH 45240, United States",roofing,roofing contractor
+gendirroofing@gmail.com,Jonathan,Day,Gendir Roofing,gendirroofing.com,(513) 849-3952,Cincinnati,OH,45240,"2041 Roosevelt Ave, Cincinnati, OH 45240",roofing,roofing contractor
+info@wordofdeliverance.org,,,"Word of Deliverance Ministries for the World, Inc.",wordofdeliverance.org,15138519673,Cincinnati,OH,45240,"693 Fresno Rd, Cincinnati, OH 45240, United States",religious,church
+zikspain2@aol.com,,,Nnodum Pharmaceutical Corp.,zikspain.com,15138612329,Cincinnati,OH,45240,"483 Northland Blvd, Cincinnati, OH 45240, United States",medical_dental,pharmaceutical company
+chris@starksplastics.com,,,Starks Plastics,starksplastics.com,15135414591,Cincinnati,OH,45240,"11236 Sebring Dr #2715, Cincinnati, OH 45240, United States",industrial,plastic fabrication company
+info@halfpriceroof.net,Oswald,Baker,Half Price Roof,halfpriceroof.net,(844) 945-7663,Cincinnati,OH,45241,"11427 Reed Hartman Hwy, Cincinnati, OH 45241",roofing,roofing contractor
+jlecklider@gemcitytire.com,Jeff,Lecklider,Gem City Tire & Services Center,gemcitytire.com,15137690007,Cincinnati,OH,45241,"77 Partnership Way, Cincinnati, OH 45241, United States",automotive,tire shop
+pellington@officefurnituresource.com,Peter,Ellington,Office Furniture Source,officefurnituresource.com,15135310900,Cincinnati,OH,45241,"2920 E Kemper Rd, Cincinnati, OH 45241",retail,office furniture store
+andy@allchurch.com,Andy,Ziegenfuss,All Church,allchurch.com,15135384376,Cincinnati,OH,45241,"200 E Business Way, Cincinnati, OH 45241",religious,church
+jim@atslogistics.com,Jim,Wyenandt,ATS Logistics,atslogistics.com,18008784849,Cincinnati,OH,45241,"2 Crowne Point Ct Ste 300, Cincinnati, OH 45241",trucking_logistics,logistics service
+nlcc@nlcincy.org,,,New Life Christian Church,nlcincy.org,15137694455,Cincinnati,OH,45241,"10829 Sharondale Rd, Cincinnati, OH 45241",religious,christian church
+info@northeastchurch.org,,,Northeast Church of Christ,northeastchurch.com,1 513-489-4659,Cincinnati,OH,45241,"12020 Southwick Ln, Cincinnati, OH 45241, United States",religious,church
+bsi@beckmanservices.com,Richard,Beckman,Beckman Services,beckmanservices.com,(513) 530-9088,Cincinnati,OH,45241,"7661 Fields Ertel Rd, Cincinnati, OH 45241",hvac,hvac contractor
+eddie@rightnowmobility.com,Edward,Biggins,Right Now Mobility - Family Owned & Operated by Experts,rightnowmobility.com,1 513-795-8585,Cincinnati,OH,45241,"11154 Luschek Dr, Cincinnati, OH 45241, United States",trucking_logistics,mobility equipment supplier
+cchabot@norwoodhardware.com,Craig,Chabot,Norwood Hardware and Supply,norwoodhardware.com,15137331175,Cincinnati,OH,45241,"2906 Glendale Milford Rd, Cincinnati, OH 45241, United States",retail,hardware store
+warranty@turboairinc.com,,,Turbo Air Inc,turboairinc.com,15137725272,Cincinnati,OH,45241,"12080 Best Pl, Cincinnati, OH 45241",hvac,air conditioning contractor
+rich@thepaintingcontractor.com,Rich,Coleman,"The Painting Contractor, LLC.",thepaintingcontractor.com,15138739190,Cincinnati,OH,45241,"11785 Hwy Dr Suite 100-A, Cincinnati, OH 45241",painting,painter
+jeff@rjrradiator.com,Rufus,Trammel,"RJR Radiator, Inc.",rjrradiator.com,(513) 563-2230,Cincinnati,OH,45241,"3560 Hauck Rd, Cincinnati, OH 45241",automotive,auto repair shop
+efcog4u@gmail.com,,,Evendale First Church of God,efcog4u.com,(513) 563-2368,Cincinnati,OH,45241,"3853 Glendale Milford Rd, Cincinnati, OH 45241",religious,church
+eldercrbc@gmail.com,,,Creek Road Baptist Church,creekroad.org,1 513-563-2410,Cincinnati,OH,45241,"3906 Creek Rd, Cincinnati, OH 45241, United States",religious,baptist church
+evendale3789@gmail.com,,,Church of Christ Evendale,evendalechurch.com,1 513-563-1440,Cincinnati,OH,45241,"3789 Glendale Milford Rd, Cincinnati, OH 45241, United States",religious,church
+john@allchurch.com,John,Guckenberger,All Church,http://allchurch.com/,1 513-538-4376,Cincinnati,OH,45241,"200 E Business Way, Cincinnati, OH 45241, United States",religious,house of worship
+invoices.airflow@gmail.com,Jennie,Schuster,"Air-Flow Mechanical Services, Inc.",air-flowmechanical.com,1 513-851-3569,Cincinnati,OH,45241,"11500 Rockfield Ct Ste A, Cincinnati, OH 45241, United States",hvac,hvac contractor
+limberpainting@gmail.com,,,Limber Gutierrez Painting LLC,limberpainting.com,15134137114,Cincinnati,OH,45241,"340 Cambridge Dr, Cincinnati, OH 45241, United States",painting,painter
+info@563roof.com,Dario,Dario,Integrity 1st Roofing,563roof.com,(513) 563-7663,Cincinnati,OH,45241,"3675 Hauck Rd, Cincinnati, OH 45241",roofing,roofing contractor
+andy@eabmw.com,Drew,Leslie,Enthusiast Auto Body,eabmw.com,(513) 384-0850,Cincinnati,OH,45241,"11906 Reading Rd, Cincinnati, OH 45241",automotive,auto body shop
+mblomer@spradlinauto.com,Michael,Blomer,Spradlin Automotive,spradlinauto.com,15137717377,Cincinnati,OH,45241,"11564 Gondola St, Cincinnati, OH 45241, United States",automotive,auto repair shop
+office@gracebpc.org,Casey,Southerland,Grace Bible Presbyterian Church,gracebpc.org,15135636648,Cincinnati,OH,45241,"12060 Lebanon Rd, Cincinnati, OH 45241",religious,presbyterian church
+info@lothinc.com,,,"LOTH, Inc.",lothinc.com,15135544900,Cincinnati,OH,45241,"3574 E Kemper Rd, Cincinnati, OH 45241, United States",retail,office furniture store
+sharenehill@aol.com,,,Pro Fast Delivery,profastdelivery.com,15132738070,Cincinnati,OH,45241,"3280 Hageman St Ste 201, Cincinnati, OH 45241, United States",trucking_logistics,transportation service
+rrdecals@aol.com,,,CDS Signs,cds-signs.com,15135637446,Cincinnati,OH,45241,"11024 Reading Rd, Cincinnati, OH 45241, United States",retail,sign shop
+jake.kittel@resindek.com,Jacob,Kittel,"Cornerstone Specialty Wood Products, LLC",resindek.com,15137725560,Cincinnati,OH,45241,"12020 Tramway Dr, Cincinnati, OH 45241, United States",industrial,manufacturer
+dave@molloyroofing.com,Dave,Molloy,Molloy Roofing,molloyroofing.com,15137917400,Cincinnati,OH,45242,"11099 Deerfield Rd, Cincinnati, OH 45242",roofing,roofing contractor
+service@cincinnati-hvac.com,Elliot,Watkins,Cincinnati Heating and Air Conditioning,cincinnati-hvac.com,15135785718,Cincinnati,OH,45242,"10937 Reed Hartman Hwy A, Cincinnati, OH 45242",hvac,hvac contractor
+info@wholecarechiropractic.com,Jack,Armstrong,WholeCare,wholecarechiropractic.com,(513) 489-9515,Cincinnati,OH,45242,"4434 Carver Woods Dr, Cincinnati, OH 45242",medical_dental,chiropractor
+danielle@columbiachev.com,Sam,Smyth,Columbia Chevrolet Service,columbiachev.com,(877) 681-7885,Cincinnati,OH,45242,"9750 Montgomery Rd, Cincinnati, OH 45242",automotive,auto repair shop
+info@evercoat.com,,,ITW Evercoat,evercoat.com,1 513-489-7600,Cincinnati,OH,45242,"6600 Cornell Rd, Cincinnati, OH 45242, United States",automotive,auto body shop
+pgabbita@p2dinc.com,Prasad,Gabbita,P2D Bioscience,p2dinc.com,15134756618,Cincinnati,OH,45242,"10101 Alliance Rd #105, Cincinnati, OH 45242",medical_dental,pharmaceutical company
+mcbc3101@yahoo.com,Cliff,Myers,Mt Carmel Baptist Church,mtcarmelbaptist.org,15137917323,Cincinnati,OH,45242,"8645 Kenwood Rd, Cincinnati, OH 45242",religious,baptist church
+kyle@bqroofing.com,Kyle,O'Hara,BQ Roofing & Construction,bqroofing.com,1 513-951-5246,Cincinnati,OH,45242,"11258 Cornell Park Dr Suite 600A, Cincinnati, OH 45242, United States",roofing,roofing contractor
+info@phcroof.com,Ronald,Seibel,Patriot Home Contracting,phcroof.com,(513) 469-7663,Cincinnati,OH,45242,"10921 Reed Hartman Hwy #314, Cincinnati, OH 45242",roofing,roofing contractor
+info@kaiserroof.com,Scott,Kaiser,Kaiser Siding and Roofing,kaiserroof.com,15134508336,Cincinnati,OH,45242,"10979 Reed Hartman Hwy Suite #132B, Cincinnati, OH 45242",roofing,roofing contractor
+office@ascensionlutheranchurch.com,,,Ascension Lutheran Church,ascensionlutheranchurch.com,15137933288,Cincinnati,OH,45242,"7333 Pfeiffer Rd, Cincinnati, OH 45242",religious,lutheran church
+admin@ascensionlutheranchurch.com,Brian,Kom,Ascension Lutheran Church,ascensionlutheranchurch.com,1 513-793-3288,Cincinnati,OH,45242,"7333 Pfeiffer Rd, Cincinnati, OH 45242, United States",religious,lutheran church
+dave@roofrestorcincy.com,Peter,Peter,RoofRestor,roofrestorcincy.com,+15135004548,Cincinnati,OH,45242,"11365 Deerfield Rd, Cincinnati, OH 45242",roofing,roofing contractor
+tlcconnectpoint@gmail.com,Joel,Urshan,Tree of Life Church,tlccincy.org,,Cincinnati,OH,45242,"6477 Cooper Rd, Cincinnati, OH 45242, United States",religious,apostolic church
+info@stellarpainting.solutions,Oscar,Hernandez,Stellar Painting Services,stellarpainting.solutions,15133154556,Cincinnati,OH,45242,"10979 Reed Hartman Hwy # 114, Cincinnati, OH 45242",painting,painter
+info@autoint.com,,,"Automotive International, Inc.",valugard.net,15134897883,Cincinnati,OH,45242,"8855 Blue Ash Rd, Cincinnati, OH 45242, United States",trucking_logistics,distribution service
+info@halo-roofing.com,Nathan,Brown,Halo Roofing & Restoration,halo-roofing.com,(513) 575-6624,Cincinnati,OH,45242,"10979 Reed Hartman Hwy # 326, Cincinnati, OH 45242",roofing,roofing contractor
+sales@blueashsupply.com,,,Blue Ash Industrial Supply,blueashsupply.com,15135300188,Cincinnati,OH,45242,"6909 Cornell Rd, Cincinnati, OH 45242, United States",industrial,industrial equipment supplier
+office@molloyroofing.com,Dave,Molloy,Molloy Roofing,molloyroofing.com,(513) 791-7400,Cincinnati,OH,45242,"11099 Deerfield Rd, Cincinnati, OH 45242",roofing,roofing contractor
+ben.kremer@schoolsin.com,Benjamin,Kremer,Schools In,schoolsin.com,18778393330,Cincinnati,OH,45242,"4540 Cooper Rd #305, Cincinnati, OH 45242, United States",retail,furniture store
+info@molloyroofing.com,Dave,Molloy,Molloy Roofing,molloyroofing.com,15137917400,Cincinnati,OH,45242,"11099 Deerfield Rd, Cincinnati, OH 45242, United States",roofing,roofing contractor
+lovelandlifestyle@gmail.com,,,Alamo Electronics,alamoelectronics.com,15137912300,Cincinnati,OH,45242,"9572 Montgomery Rd, Cincinnati, OH 45242, United States",trucking_logistics,electronic parts supplier
+customerservice@firstchoice-brokerage.com,,,First Star Logistics,firststarlogistics.com,18126373251,Cincinnati,OH,45242,"11262 Cornell Park Dr, Cincinnati, OH 45242",trucking_logistics,logistics service
+info@motivmedical.com,,,Motiv Medical,motivmedical.com,15134562722,Cincinnati,OH,45242,"10300 Alliance Rd Suite 315, Cincinnati, OH 45242, United States",medical_dental,orthotics & prosthetics service
+sales@treds.com,,,Advantage Products Corp. (TREDS),treds.com,15134892283,Cincinnati,OH,45242,"11561 Grooms Rd, Cincinnati, OH 45242, United States",industrial,manufacturer
+inbound@madeiraheatingair.com,,,Madeira Heating & Air,madeiraheatingair.com,15137000000,Cincinnati,OH,45243,"6914 Miami Ave Suite C, Cincinnati, OH 45243",hvac,HVAC business
+info@connectionscc.org,,,Connections Christian Church,connectionscc.org,15137918348,Cincinnati,OH,45243,"7421 E Galbraith Rd, Cincinnati, OH 45243, United States",religious,christian church
+tcastrucci@stgertrude.org,,,St. Gertrude Church,stgertrude.org,15135615954,Cincinnati,OH,45243,"6543 Miami Ave, Cincinnati, OH 45243",religious,catholic church
+parishoffice@stgertrude.org,John,Walker,St. Gertrude Church,stgertrude.org,15135615954,Cincinnati,OH,45243,"6543 Miami Ave, Cincinnati, OH 45243, United States",religious,catholic church
+bulletin@stgertrude.org,John,Langlois,St. Gertrude Church,http://www.stgertrude.org/,1 513-561-5954,Cincinnati,OH,45243,"6543 Miami Ave, Cincinnati, OH 45243, United States",religious,catholic church
+e350transportation@gmail.com,,,"E350 Transportation, Inc",e350transportation.com,18593936400,Cincinnati,OH,45243,"7878 Montgomery Rd, Cincinnati, OH 45243, United States",trucking_logistics,transportation service
+office@cincinnatifriends.org,James,Newby,Cincinnati Friends Meeting,cincinnatifriends.org,(513) 791-0788,Cincinnati,OH,45243,"8075 Keller Rd, Cincinnati, OH 45243",insurance,house of worship
+jonathan@kleencrete.com,Jonathan,Ellis,"Kleen Crete, Inc.",kleencrete.com,1 770-681-0881,Cincinnati,OH,45244,"467 Auxier Dr, Cincinnati, OH 45244, United States",cleaning,pressure washing service
+admin@newlifeeastgate.com,,,New Life Community Church,newlifeeastgate.com,15132868081,Cincinnati,OH,45244,"638 Old State Rte 74, Cincinnati, OH 45244, United States",religious,church
+info@makerschurch.com,,,Makers Church,makerschurch.com,15134742639,Cincinnati,OH,45244,"8290 Batavia Pike, Cincinnati, OH 45244, United States",religious,church
+joe@skylineroofingusa.com,Joe,Dills,Skyline Roofing & Exteriors,skylineroofingusa.com,15138989000,Cincinnati,OH,45244,"3607 Church St Suite 100, Cincinnati, OH 45244",roofing,roofing contractor
+jenifert@sjfchurch.org,Jenifer,Tiettmeyer,St. John Fisher Church,sjfchurch.org,+15135619431,Cincinnati,OH,45244,"3227 Church St, Cincinnati, OH 45244",religious,catholic church
+pastor@myodbc.org,,,Open Door Baptist Church,myodbc.org,15134740011,Cincinnati,OH,45244,"2151 8 Mile Rd, Cincinnati, OH 45244",religious,church
+mike@ftpautomotive.com,,,FTP Automotive,ftpautomotive.com,+15139951144,Cincinnati,OH,45244,"3462 River Hills Dr, Cincinnati, OH 45244",automotive,auto repair shop
+office1@huuc.net,Jaime,Castle,Heritage Universalist Unitarian Church,huuc.net,15132318634,Cincinnati,OH,45244,"2710 Newtown Rd, Cincinnati, OH 45244",religious,church
+admin@andersonhillschristianchurch.org,,,Anderson Hills Christian Church,andersonhillschristianchurch.org,15134742237,Cincinnati,OH,45244,"8119 Clough Pike, Cincinnati, OH 45244, United States",religious,church
+vintageautotrim@hotmail.com,John,III,Vintage Auto Trim,vintageautotrim.com,(513) 317-3002,Cincinnati,OH,45244,"7616 Hillridge Ct, Cincinnati, OH 45244",automotive,auto repair shop
+stevef@villageautoserviceoh.com,Paul,Frede,Village Auto,villageautoserviceoh.com,(513) 561-5350,Cincinnati,OH,45244,"7050 Main St, Cincinnati, OH 45244",automotive,auto repair shop
+thelblodge@gmail.com,,,Lobsta Bakes of Maine,lobstabakes.com,15135610444,Cincinnati,OH,45244,"3533 Church St, Cincinnati, OH 45244, United States",trucking_logistics,seafood market
+jbechtel@alwaysaffordablesolutions.com,Jeff,Bechtel,Always Affordable Air,alwaysaffordablesolutions.com,(513) 843-4001,Cincinnati,OH,45245,"810 Eastgate N Dr Unit 200: 228, Cincinnati, OH 45245",hvac,hvac contractor
+kip@amsvans.com,Kip,Crum,AMS Vans,amsvans.com,1 513-547-2449,Cincinnati,OH,45245,"885 Ohio Pike, Cincinnati, OH 45245, United States",automotive,car dealer
+charla@joyfulcabinet.com,Charla,Lee,Joyful Cabinet Painting,joyfulcabinet.com,15138882770,Cincinnati,OH,45245,"661 Mt Moriah Dr, Cincinnati, OH 45245, United States",painting,painting
+kevin@withamsville.church,Kevin,Stewart,Withamsville Church of Christ,withamsville.church,15137529819.0,Cincinnati,OH,45245,"846 Ohio Pike, Cincinnati, OH 45245",religious,church
+info@securedroofing.com,Dustin,Doll,Secured Roofing,securedroofing.com,1 513-718-0033,Cincinnati,OH,45245,"4357 Ferguson Dr Suite 190, Cincinnati, OH 45245, United States",roofing,roofing contractor
+glenestechurch@yahoo.com,Toby,Chu,Glen Este Church of Christ,gecc.net,15137538223,Cincinnati,OH,45245,"937 Cincinnati-Batavia Pike, Cincinnati, OH 45245",religious,church
+admin@ambassador.church,Shane,Lima,Ambassador Free Will Baptist,ambassador.church,15137524882,Cincinnati,OH,45245,"776 Clough Pike, Cincinnati, OH 45245",religious,baptist church
+ron@rineairhvac.com,Ron,Rineair,Rineair Heating & Air Conditioning,rineairhvac.com,1 513-474-2454,Cincinnati,OH,45245,"904 Old Course Ln, Cincinnati, OH 45245, United States",hvac,hvac contractor
+info@oilexpresseastgate.com,,,Oil Express Eastgate,oilexpresseastgate.com,+15139431755,Cincinnati,OH,45245,"4468 Glen Este-Withamsville Rd, Cincinnati, OH 45245",automotive,auto repair shop
+jerry@ppsandsons.com,Jerry,Jerry,Professional Painting Services and sons,ppsandsons.com,+15133485043,Cincinnati,OH,45245,"709 Mt Moriah Dr #103, Cincinnati, OH 45245",painting,painter
+mdpainting513@gmail.com,Michael,Williamson,M&D Professional Painting LLC,m-d-professional-painting-llc.webnode.com,15138178487,Cincinnati,OH,45245,"672 Holiday Dr, Cincinnati, OH 45245",painting,painting
+sales@salireroofing.com,Ethan,Engelhardt,Salire Roofing,salireroofing.com,(513) 323-7663,Cincinnati,OH,45245,"810 Eastgate N Dr Suite 200 #245, Cincinnati, OH 45245",roofing,roofing contractor
+contact@ea.com,,,e.a. service center,ea.com,(513) 943-7010,Cincinnati,OH,45245,"1096 Ohio Pike, Cincinnati, OH 45245",automotive,auto repair shop
+ethan@salireroofing.com,Ethan,Engelhardt,Salire Roofing,salireroofing.com,(513) 323-7663,Cincinnati,OH,45245,"810 Eastgate N Dr Suite 200 #245, Cincinnati, OH 45245",roofing,roofing contractor
+customerservice@bestofthebestjanitorial.com,Jeffrey,Chapman,Best of the Best Janitorial Services,bestofthebestjanitorial.com,(513) 975-8550,Cincinnati,OH,45246,"14 Triangle Park Dr suite 1401, Cincinnati, OH 45246",cleaning,janitorial service
+admin@jhoners.com,Johnathan,Madrigal,Jhoners Building Maintenance,jhoners.com,15137710218,Cincinnati,OH,45246,"10166 International Blvd, Cincinnati, OH 45246, United States",cleaning,janitorial service
+info@uscl.org,,,United Spiritualists of the Christ Light,uscl.org,15138915424,Cincinnati,OH,45246,"270 Northland Blvd Suite 322, Cincinnati, OH 45246",religious,church
+dblank@snclife.org,Daryl,Blank,Springdale Nazarene Church,snclife.org,15137713571,Cincinnati,OH,45246,"11177 Springfield Pike, Cincinnati, OH 45246",religious,nazarene church
+john@madladderroofing.com,John,Creasey,Mad Ladder Roofing,madladderroofing.com,18594207382,Cincinnati,OH,45246,"260 Northland Blvd Ste 224, Cincinnati, OH 45246",roofing,roofing contractor
+gary@coloradometals.com,Gary,Fey,Colorado Metals,coloradometals.com,15133867715,Cincinnati,OH,45246,"309 E Sharon Rd, Cincinnati, OH 45246",roofing,roofing contractor
+office@ppdpainting.com,Aaron,Moore,PPD Painting Ohio,ppdpainting.com,15138662210,Cincinnati,OH,45246,"4824 Interstate Dr, Cincinnati, OH 45246",painting,painter
+thesharonvillechurchofchrist@gmail.com,,,Sharonville Church of Christ,thesharonvillechurchofchrist.com,,Cincinnati,OH,45246,"11560 Lippelman Rd, Cincinnati, OH 45246",religious,church
+newchurchofmontgomery@gmail.com,,,New Church of Montgomery,swedenborg.wordpress.com,,Cincinnati,OH,45246,"845 Congress Ave, Cincinnati, OH 45246",religious,church
+glendalenewchurch@gmail.com,,,Glendale New Church,glendalenewchurch.org,1 513-772-1478,Cincinnati,OH,45246,"845 Congress Ave, Cincinnati, OH 45246, United States",religious,church
+info@christchurchglendale.org,,,Christ Church Glendale,christchurchglendale.org,(513) 771-1544,Cincinnati,OH,45246,"965 Forest Ave, Cincinnati, OH 45246",religious,episcopal church
+office@jakesweeney.com,,,Jake Sweeney Auto Body Shop,jakesweeney.com,15137821100,Cincinnati,OH,45246,"1280 E Kemper Rd, Cincinnati, OH 45246, United States",automotive,auto body shop
+cincinnatipaperroll@gmail.com,,,Cincinnati Paper Roll,cincinnatipaperroll.com,15133260333,Cincinnati,OH,45246,"4740 Dues Dr unit l, Cincinnati, OH 45246, United States",trucking_logistics,paper distributor
+admin@petlyinfo.com,,,Pet Stores,petlyinfo.com,18883005139,Cincinnati,OH,45246,"125 W Crescentville Rd, Cincinnati, OH 45246, United States",retail,pet store
+trevor@vividsigncompany.com,,,Vivid Sign Company,vividsigncompany.com,15132756444,Cincinnati,OH,45247,"3646 Blue Rock Rd, Cincinnati, OH 45247, United States",retail,sign shop
+office@hopeonbluerock.org,Christie,Christie,Hope Lutheran Church,hopeonbluerock.org,15139233370,Cincinnati,OH,45247,"4695 Blue Rock Rd, Cincinnati, OH 45247, United States",religious,church
+gperkins@stjameswhiteoak.com,Gina,Perkins,Mary Queen of Heaven family of parishes,stjameswhiteoak.com,15137415300,Cincinnati,OH,45247,"3565 Hubble Rd, Cincinnati, OH 45247, United States",religious,church
+lighthouserenewal@fuse.net,,,Lighthouse Community,lrc1.org,+15134715483,Cincinnati,OH,45247,"5213 N Bend Rd, Cincinnati, OH 45247",religious,church
+geiger@geigerair.com,Greg,Geiger,Geiger Air Heating & Cooling,geigerair.com,15139232200,Cincinnati,OH,45247,"6039 Eden Roc Pl, Cincinnati, OH 45247, United States",hvac,hvac contractor
+ttasset@safariinsurance.com,Tom,Tasset,Safari Insurance,safariinsurance.com,15137412100,Cincinnati,OH,45247,"5879 Cheviot Rd, Cincinnati, OH 45247",insurance,insurance agency
+administrator@beaconofchristchurch.org,,,Beacon Church,beaconofchristchurch.org,+15135746411,Cincinnati,OH,45247,"6384 Harrison Ave, Cincinnati, OH 45247",religious,baptist church
+yoder@stbernardtc.org,,,St Bernard of Clairvaux Church,http://stbernardtc.church/,(513) 353-4207,Cincinnati,OH,45247,"7130 Harrison Ave, Cincinnati, OH 45247",religious,catholic church
+ccwfcf@gmail.com,,,Convergence Church at WFCF,ccwfcf.church,1 513-481-5673,Cincinnati,OH,45247,"5636 W Fork Rd, Cincinnati, OH 45247, United States",religious,church
+info@lauberandwill.com,Thomas,Lauber,Lauber & Will Insurance,lauberandwill.com,15136618300,Cincinnati,OH,45247,"7012 Harrison Ave #5, Cincinnati, OH 45247, United States",insurance,insurance agency
+stan@truslerinsurance.com,Stan,Trusler,Trusler Insurance Service,truslerinsurance.com,15135224400,Cincinnati,OH,45247,"7554 Cheviot Rd, Cincinnati, OH 45247, United States",insurance,insurance agency
+service@glenway.com,,,Glenway Auto Center,glenway.com,(513) 251-5555,Cincinnati,OH,45247,"6135 Harrison Ave, Cincinnati, OH 45247",automotive,auto repair shop
+prewittautorepair@gmail.com,Jake,Prewitt,Prewitt Auto Repair,prewittautorepair.com,15138733200,Cincinnati,OH,45247,"7401 Cheviot Rd, Cincinnati, OH 45247, United States",automotive,auto repair shop
+jack@xcredence.com,Jack,Hausfeld,"Credence Logistics, LLC",xcredence.com,18669866573,Cincinnati,OH,45247,"5752 Cheviot Rd, Cincinnati, OH 45247, United States",trucking_logistics,logistics service
+trish.popov@stjudebridgetown.org,Brad,Hoffman,St. Jude the Apostle Parish,stjudebridgetown.org,,Cincinnati,OH,45248,"5924 Bridgetown Rd, Cincinnati, OH 45248",religious,catholic church
+info@thebocc.com,,,The Body of Christ Christian Church,bocc513.com,15135740341,Cincinnati,OH,45248,"5629 Bridgetown Rd, Cincinnati, OH 45248",religious,christian church
+rsgmoser@aol.com,Steve,Moser,RSG Roofing,rsg-roofing.com,15132358823,Cincinnati,OH,45248,"3215 Werkridge Dr, Cincinnati, OH 45248",roofing,roofing contractor
+jessiewright06@gmail.com,Jessie,Wright,Wright Siding And rehab specialist,wrightsidingandrehabspecialist.org,(513) 386-4939,Cincinnati,OH,45248,"6768 Hearne Rd, Cincinnati, OH 45248",roofing,roofing contractor
+daniel@drickettcontracting.com,Daniel,Rickett,D.Rickett Painting &Remodeling,drickettcontracting.com,15139696618,Cincinnati,OH,45248,"Sharlene Dr., Cincinnati, OH 45248",painting,painter
+jceddia@americraftmfg.com,Jim,Ceddia,"Americraft Manufacturing Co., Inc.",americraftmfg.com,15134891047,Cincinnati,OH,45249,"7937 School Rd, Cincinnati, OH 45249, United States",industrial,industrial equipment supplier
+contact@kingsmazda.com,,,Kings Mazda Service Center,kingsmazda.com,(513) 445-6828,Cincinnati,OH,45249,"4544 Kings Water Dr, Cincinnati, OH 45249",automotive,auto repair shop
+jcarmichael@kingstoyota.com,Jeff,Carmichael,Kings Toyota Service Center,kingstoyota.com,(513) 583-4333,Cincinnati,OH,45249,"9500 Kings Automall Dr, Cincinnati, OH 45249",automotive,auto repair shop
+rjoseph@infinitiofcincinnati.com,Ronald,Joseph,INFINITI of Cincinnati Service Department,infinitiofcincinnati.com,15135831200,Cincinnati,OH,45249,"9857 Kings Auto Mall Rd, Cincinnati, OH 45249",automotive,auto repair shop
+rreddick@sycamorechurch.org,Ross,Reddick,Sycamore Presbyterian Church,sycamorechurch.org,15136830254,Cincinnati,OH,45249,"11800 Mason Rd, Cincinnati, OH 45249, United States",religious,presbyterian church
+info@iskconcincy.com,,,ISKCON Cincinnati,iskconcincy.com,15134438018,Cincinnati,OH,45249,"8800 Governors Hill Dr, Cincinnati, OH 45249",religious,temple
+admin@good-shepherd.org,,,The Community of the Good Shepherd,good-shepherd.org,15134898815,Cincinnati,OH,45249,"8815 E Kemper Rd, Cincinnati, OH 45249",religious,catholic church
+info@fbccincy.org,,,Faith Bible Church,fbccincy.org,15134891114,Cincinnati,OH,45249,"8130 E Kemper Rd, Cincinnati, OH 45249, United States",religious,church
+gs.info@good-shepherd.org,Michelle,Yanche,The Community of the Good Shepherd,good-shepherd.org,15134898815,Cincinnati,OH,45249,"8815 E Kemper Rd, Cincinnati, OH 45249",religious,catholic church
+ben@nhs-cba.org,Benjamin,Azriel,Northern Hills Synagogue,nhs-cba.org,15139316038,Cincinnati,OH,45249,"5714 Fields Ertel Rd, Cincinnati, OH 45249",religious,synagogue
+info@mcc.church,,,Montgomery Community Church,mcc.church,15134890892,Cincinnati,OH,45249,"11251 Montgomery Rd, Cincinnati, OH 45249",religious,church
+info@amerisurgicalinstruments.com,Vicky,Arnold,Ameri Surgical Instruments,amerisurgicalinstruments.com,15136663838,Cincinnati,OH,45249,"11863 Solzman Rd suit-2, Cincinnati, OH 45249",medical_dental,medical equipment manufacturer
+mark@fbccincy.org,Mark,Lopez,Faith Bible Church,http://www.fbccincy.org/,1 513-489-1114,Cincinnati,OH,45249,"8130 E Kemper Rd, Cincinnati, OH 45249, United States",religious,church
+info@sycamorechurch.org,,,Sycamore Presbyterian Church,sycamorechurch.org,15136830254,Cincinnati,OH,45249,"11800 Mason Rd, Cincinnati, OH 45249, United States",religious,presbyterian church
+contactus@nhs-cba.org,Bob,Stayton,Northern Hills Synagogue,nhs-cba.org,15139316038,Cincinnati,OH,45249,"5714 Fields Ertel Rd, Cincinnati, OH 45249, United States",religious,synagogue
+rspainting24@gmail.com,,,"Paint, Stains & Other Things, LLC",paintstainsandotherthings.com,15132683467,Cincinnati,OH,45249,"8700 Creekscape Ln, Cincinnati, OH 45249",painting,painter
+greg@richardsoncustompainting.org,Greg,Richardson,Richardson Custom Painting,richardsoncustompainting.org,15132576124,Cincinnati,OH,45249,"11804 Conrey Rd Suite 150, Cincinnati, OH 45249",painting,painting
+lmcclanahan@sycamorechurch.org,Linda,McClanahan,Sycamore Presbyterian Church,sycamorechurch.org,(513) 683-0254,Cincinnati,OH,45249,"11800 Mason Rd, Cincinnati, OH 45249",religious,presbyterian church
+idit@nhs-cba.org,Idit,Moss,Northern Hills Synagogue,nhs-cba.org,15139316038,Cincinnati,OH,45249,"5714 Fields Ertel Rd, Cincinnati, OH 45249, United States",religious,synagogue
+info@kingsfordinc.com,,,Ford Service Center,kingsfordinc.com,(855) 491-6649,Cincinnati,OH,45249,"9555 Kings Auto Mall Rd, Cincinnati, OH 45249",automotive,auto repair shop
+rsevek@keysource.com,Ryan,Sevek,KeySource,keysource.com,18008425991,Cincinnati,OH,45249,"7820 Palace Dr, Cincinnati, OH 45249, United States",medical_dental,pharmaceutical products wholesaler
+eddie@cincinnatimaintenance.com,Edward,Susshine,Cincinnati Maintenance Inc,cincinnatimaintenance.com,1 513-827-6150,Cincinnati,OH,45251,"4907 Bluemeadow Ln, Cincinnati, OH 45251, United States",cleaning,carpet cleaning service
+rpowers@josephchevrolet.com,Reece,Powers,Joseph Chevrolet Body Shop,josephchevrolet.com,(513) 741-6740,Cincinnati,OH,45251,"8733 Colerain Ave, Cincinnati, OH 45251",automotive,auto body shop
+info@ourfbc.com,,,Friendship Baptist Church,ourfbc.com,+15137417017,Cincinnati,OH,45251,"8580 Cheviot Rd, Cincinnati, OH 45251",religious,baptist church
+luke@vineyardnorthwest.com,Luke,Haselmayer,Vineyard Northwest,vineyardnorthwest.com,(513) 385-4888,Cincinnati,OH,45251,"9165 Round Top, Cincinnati, OH 45251",religious,church
+thaddaus@dawsonvaluationgroup.com,Thaddaus,Dawson,"Dawson Valuation Group, Inc.",dawsonvaluationgroup.com,1 513-635-1288,Cincinnati,OH,45251,"9674 Colerain Ave Suite 331, Cincinnati, OH 45251, United States",re_pm,real estate appraiser
+george@josephtoyota.com,George,Joseph,Joseph Toyota Service,josephtoyota.com,(513) 385-3263,Cincinnati,OH,45251,"9101 Colerain Ave, Cincinnati, OH 45251",automotive,auto repair shop
+northgatetransmissions@gmail.com,Mike,Yeager,Northgate Transmissions LLC,northgatetransmissions.com,+1 513-385-4400,Cincinnati,OH,45251,"3501 Springdale Rd, Cincinnati, OH 45251, United States",retail,transmission shop
+sbraun@braunheating.com,Sheldon,Braun,Braun Heating & Air Conditioning,braunheating.com,(513) 385-7765,Cincinnati,OH,45251,"10371 Colerain Ave, Cincinnati, OH 45251",hvac,heating contractor
+office@cpopumc.org,Pamela,Poindexter,Christ Prince of Peace United Methodist Church,cpopumc.org,1 513-385-7883,Cincinnati,OH,45252,"10507 Colerain Ave, Cincinnati, OH 45252, United States",religious,methodist church
+xpertcustompainting@yahoo.com,Thomas,Kellogg,Xpert Custom Painting LLC.,xpertcustompainting.com,+15135966609,Cincinnati,OH,45254,"1320 Nagel Rd Suite 54721, Cincinnati, OH 45254",painting,painter
+support@owner.com,,,Cabo Taco,cabotacocincy.com,1 513-796-7424,Cincinnati,OH,45255,"7625-A Beechmont Ave, Cincinnati, OH 45255, United States",restaurant_food,mexican restaurant
+ben@clearshieldautoglass.com,Ben,Hoyer,ClearShield Auto Glass,clearshieldautoglass.com,15133164814,Cincinnati,OH,45255,"7744 Beechmont Ave, Cincinnati, OH 45255, United States",retail,auto glass shop
+jferguson@andersonhills.org,Jon,Ferguson,"Anderson Hills Church - Cincinnati, OH",andersonhills.org,15132314172,Cincinnati,OH,45255,"7515 Forest Rd, Cincinnati, OH 45255, United States",religious,church
+rachaela@ihom.org,Jonathan,Go,Immaculate Heart of Mary Church,ihom.org,+15133884466,Cincinnati,OH,45255,"7820 Beechmont Ave, Cincinnati, OH 45255",religious,catholic church
+hondasales@hondaeastcincy.com,,,Honda Service - Honda East Cincinnati,hondaeastcincy.com,18555477465,Cincinnati,OH,45255,"529 Ohio Pike, Cincinnati, OH 45255, United States",automotive,auto repair shop
+don@truthcommunitychurch.org,Don,Green,Truth Community Church,truthcommunitychurch.org,--,Cincinnati,OH,45255,"4183 Mt Carmel Tobasco Rd, Cincinnati, OH 45255",religious,christian church
+info@lcresurrection.org,,,Lutheran Church of the Resurrection ELCA,lcresurrection.org,15134744938,Cincinnati,OH,45255,"1950 Nagel Rd, Cincinnati, OH 45255, United States",religious,lutheran church
+cpainter@stridas.com,Chris,Painter,Stridas,stridas.com,15137254626,Cincinnati,OH,45255,"8259 Beechmont Ave, Cincinnati, OH 45255, United States",trucking_logistics,logistics service
+barry@calvaryalliancechurch.org,,,Calvary Alliance Church,calvaryalliancechurch.org,15134744954,Cincinnati,OH,45255,"986 Nordyke Rd, Cincinnati, OH 45255",religious,church
+office@andersonhills.org,Glenn,Smith,"Anderson Hills Church - Cincinnati, OH",andersonhills.org,(513) 231-4172,Cincinnati,OH,45255,"7515 Forest Rd, Cincinnati, OH 45255",religious,church
+jmartin@andersonhills.org,,,"Anderson Hills Church - Cincinnati, OH",andersonhills.org,(513) 231-4172,Cincinnati,OH,45255,"7515 Forest Rd, Cincinnati, OH 45255",religious,church
+desiree@qcerinc.com,Desiree,Brusman,Queen City Elite,qcerinc.com,(513) 760-9946,Cincinnati,OH,45255,"8190-A Beechmont Ave Suite 224, Cincinnati, OH 45255",roofing,roofing contractor
+service@adamsheat.com,,,Adams Heating & Cooling,adamsheat.com,1 513-506-3098,Cincinnati,OH,45255,"3932 9 Mile Rd, Cincinnati, OH 45255, United States",hvac,hvac contractor
+sturner@newtechplastics.com,Shawn,Turner,"New Tech Plastics, LLC",newtechplastics.com,19374733011,Covington,OH,45318,"1300 Mote Dr, Covington, OH 45318, United States",industrial,plastic fabrication company
+rkelley@kbroof.com,Rob,Kelley,Kelley Brothers Roofing,kbroof.com,15138297717,Fairfield,OH,45014,"4905 Factory Dr, Fairfield, OH 45014",roofing,roofing contractor
+shill@hill-air.com,Steve,Hill,Hill-Air Heating & Air Conditioning,hill-air.com,15132245268,Fairfield,OH,45014,"3160 Cunagin Dr, Fairfield, OH 45014",hvac,hvac contractor
+sales@eurocharged.com,,,Eurocharged Performance - Cincinnati,eurocharged.com,(513) 883-1299,Fairfield,OH,45014,"3200 Profit Dr, Fairfield, OH 45014",automotive,auto repair shop
+info@performancetoyotastore.com,,,Toyota Service Department - Performance Toyota,performancetoyotastore.com,(513) 909-1667,Fairfield,OH,45014,"5676 Dixie Hwy, Fairfield, OH 45014",automotive,auto repair shop
+info@raystclair.com,Kevin,Clair,Ray St. Clair Roofing,raystclair.com,15138741234,Fairfield,OH,45014,"3810 Port Union Rd, Fairfield, OH 45014",roofing,roofing contractor
+inbound@fairfieldhamiltonhvac.com,,,Fairfield-Hamilton Heating & Cooling,fairfieldhamiltonhvac.com,+15133428852,Fairfield,OH,45014,"6660 Dixie Hwy Suite 302, Fairfield, OH 45014, United States",hvac,hvac contractor
+admin@globeagency.com,Rob,Wilkerson,Globe Insurance Agency,globeagency.com,15138293330,Fairfield,OH,45014,"1099 Magie Ave, Fairfield, OH 45014, United States",insurance,auto insurance agency
+krclouse@cinci.rr.com,Kenneth,Clouse,Clouse Roofing And Siding,clouseroofingco.com,+15134038440,Fairfield,OH,45014,"5871 Crestview Ave, Fairfield, OH 45014",roofing,roofing contractor
+christophertoon1@gmail.com,Christopher,Toon,Expert ContractorZ,expertcontractorz.com,(513) 402-2977,Fairfield,OH,45014,"5350 Burgundy Pl, Fairfield, OH 45014",roofing,roofing contractor
+preciousroofingcincy4@gmail.com,Sean,Rodgers,Precious Roofing,preciousroofing.com,1 513-560-8531,Fairfield,OH,45014,"4140 Plover St, Fairfield, OH 45014, United States",roofing,roofing contractor
+arredoa@arredondoagency.com,Armando,Arredondo,Nationwide Insurance: Armando Arredondo,armandoarredondoagency.com,15138291888.0,Fairfield,OH,45014,"4731 Dixie Hwy, Fairfield, OH 45014, United States",insurance,insurance agency
+mail@preferredprotectors.com,Joe,Marsh,Preferred-Protectors Insurance Agency,preferredprotectors.com,15138293300,Fairfield,OH,45014,"1260 Nilles Rd #2, Fairfield, OH 45014",insurance,insurance agency
+info@schiffinsurance.com,Thomas,Schiff,"John J. & Thomas R. Schiff & Co., Inc.",schiffinsurance.com,15138702580.0,Fairfield,OH,45014,"6200 S Gilmore Rd, Fairfield, OH 45014, United States",insurance,insurance agency
+info@iglassauto.com,,,iGlass Auto Distribution,iglassauto.com,(844) 212-6458,Fairfield,OH,45014,"2700 Symmes Rd, Fairfield, OH 45014",retail,auto glass shop
+jziminski@mrroof.com,Jim,Ziminski,Mr. Roof Cincinnati,mrroof.com,(513) 360-8900,Fairfield,OH,45014,"520 Commercial Dr, Fairfield, OH 45014",roofing,roofing contractor
+merlinspestcontrol2@gmail.com,,,Merlin's Pest Control,merlinspestcontrol.net,15134328622,Fairfield,OH,45014,"310 Commercial Dr UNIT L, Fairfield, OH 45014, United States",pest_control,pest control service
+affordablepestcontrolinc@gmail.com,,,"Affordable Pest Control, Inc.",affordpestcincy.com,15138745060,Fairfield,OH,45014,"9201 Seward Rd, Fairfield, OH 45014, United States",pest_control,pest control service
+dtechengineeringllc@gmail.com,Sadel,Martinez,Dtech Engineering Automotive Repair,dteauto.com,15138832024,Fairfield,OH,45014,"4713 Industry Dr Unit E, Fairfield, OH 45014, United States",automotive,auto repair shop
+gohdroofing4@gmail.com,Alex,Soriano,HD Roofing and Restoration,hdroofingllc4.com,(513) 690-7010,Fairfield,OH,45014,"2700 Symmes Rd B, Fairfield, OH 45014",roofing,roofing contractor
+jimsautomotivecenter@gmail.com,,,Jim's Automotive Service Center,jimsautomotiveservicecenter.com,+15138742284,Fairfield,OH,45014,"2 Cinchris Dr, Fairfield, OH 45014",automotive,auto repair shop
+kevin@boitnottinc.com,Jimmy,Boitnott,Boitnott's Custom Body,boitnotts.com,+15138744660,Fairfield,OH,45014,"3226 Profit Dr, Fairfield, OH 45014",automotive,auto body shop
+info@paperproductscompany.com,,,Paper Products Company of Cincinnati,paperproductscompany.com,15139214717,Fairfield,OH,45014,"9112 Le St Dr, Fairfield, OH 45014, United States",retail,packaging supply store
+admin@carr-electric.com,Nathan,Carr,Carr Electric,carr-electric.com,15135743753,Harrison,OH,45030,"109 May Dr, Harrison, OH 45030, United States",hvac,hvac contractor
+dallioproplus@gmail.com,Masyn,Dallio,DallioProPlus LLC,dallioproplus.com,15136096512,Harrison,OH,45030,"10762 Stone Ridge Way, Harrison, OH 45030",painting,painter
+valentinocontracting@gmail.com,Anthony,Valentino,Valentino Contracting,valentinocontracting.com,15133783780,Harrison,OH,45030,"1144 Harrison Ave suite f, Harrison, OH 45030, United States",hvac,hvac contractor
+aldow@atlasdowel.com,,,Atlas Dowel & Wood Products Company,atlasdowel.com,18005410573,Harrison,OH,45030,"320 N State St, Harrison, OH 45030, United States",industrial,manufacturer
+info@awci.com,,,American Watchmakers-Clockmakers Institute,awci.com,1 513-367-9800,Harrison,OH,45030,"701 Enterprise Dr, Harrison, OH 45030, United States",commercial_general,library
+bagnew@asacontrols.com,Brian,Agnew,ASA Controls Inc,asacontrols.com,15133533101,Harrison,OH,45030,"10051A Simonson Rd # 8, Harrison, OH 45030, United States",hvac,heating contractor
+char.stille@holderbaums.com,Tim,Holderbaum,Holderbaum's Painting Inc.,holderbaumpainting.com,17405271389,Hebron,OH,43025,"1039 National Rd SE, Hebron, OH 43025",painting,painter
+contact@airmanagementheating.com,Michael,Clem,Air Management Heating and Cooling LLC,airmanagementheating.com,1 740-258-6015,Hebron,OH,43025,"130 W Main St, Hebron, OH 43025, United States",hvac,hvac contractor
+steven.brewer@dormarhvac.com,Steven,Brewer,Dor-Mar Buckeye Lake Heat & Air,dormarhvac.com,(740) 817-4058,Hebron,OH,43025,"44 Worth Dr Ste 3, Hebron, OH 43025",hvac,hvac contractor
+mike@airmanagementheating.com,Michael,Clem,Air Management Heating and Cooling LLC,airmanagementheating.com,17402586015,Hebron,OH,43025,"130 W Main St, Hebron, OH 43025, United States",hvac,hvac contractor
+mike@awsroof.com,Mike,Tigner,All Weather Systems,awsroof.com,17403233174,Hebron,OH,43025,"8291 Canyon Rd SE, Hebron, OH 43025, United States",roofing,roofing contractor
+phil@letternine.net,Phil,Rodopoulos,LetterNine,letternine.net,1 440-546-4995,Independence,OH,44131,"4200 Rockside Rd # 100, Independence, OH 44131, United States",insurance,computer support and services
+info@altus.com,,,Altus Technologies Corporation,altus.com,(440) 746-9000,Independence,OH,44131,"6100 Oak Tree Blvd Suite 200, Independence, OH 44131",insurance,computer support and services
+office@lifetimequality.com,Zach,Willard,Lifetime Quality Roofing,lifetimequalityroofing.com,+12162707555,Independence,OH,44131,"5000 Rockside Rd #500, Independence, OH 44131",roofing,roofing contractor
+mark.mckinley@reaadvisory.com,Mark,McKinley,Rea,reaadvisory.com,(216) 573-2330,Independence,OH,44131,"6300 Rockside Rd, Independence, OH 44131",finance_accounting,accountant
+info@irshelp.com,,,IRS,irshelp.com,1 216-621-2990,Independence,OH,44131,"6450 Rockside Wds Blvd S Suite 300, Independence, OH 44131, United States",finance_accounting,tax preparation service
+jake@pinnacleaccountinginc.com,Jake,Mitrovic,Pinnacle Accounting,pinnacleaccountinginc.com,(216) 239-1255,Independence,OH,44131,"5005 Rockside Rd Suite 600, Independence, OH 44131",finance_accounting,accounting firm
+contact@masterprous.com,Ken,Smith,MasterPro Roofing and Exteriors,masterprousa.com,+18669773808,Independence,OH,44131,"6100 Oak Tree Blvd Suite 200, Independence, OH 44131",roofing,roofing contractor
+steven@ptcle.com,Steven,Rumancik,Peak Technology,ptcle.com,(440) 565-5751,Independence,OH,44131,"6133 Rockside Rd STE 308, Independence, OH 44131",insurance,computer support and services
+info@colemaninsurancellc.com,Vern,Coleman,The Coleman Insurance & Financial Group,colemaninsurancellc.com,+12167707501,Independence,OH,44131,"6100 Oak Tree Blvd #200, Independence, OH 44131",insurance,insurance broker
+dzuber@zubergardner.com,Dave,Zuber,Zuber Gardner CPAs,zubergardner.com,1 216-524-8787,Independence,OH,44131,"4807 Rockside Rd # 460, Independence, OH 44131, United States",finance_accounting,certified public accountant
+bill@ko-advisors.com,William,Komar,"ko-advisors, LLC",ko-advisors.com,(440) 888-6884,Independence,OH,44131,"6140 W Creek Rd Suite 200, Independence, OH 44131",finance_accounting,accountant
+info@aspirationfs.com,,,Aspiration Financial Services,aspirationfs.com,(866) 273-3237,Independence,OH,44131,"6100 Oak Tree Blvd #200, Independence, OH 44131",finance_accounting,tax preparation service
+performancevisioncare@gmail.com,,,Daniel Uzl,performancevisioncare.com,(216) 525-0740,Independence,OH,44131,"6901 Rockside Rd, Independence, OH 44131",medical_dental,optometrist
+northcoasttire@gmail.com,,,North Coast Tire,northcoasttire.com,(216) 447-1690,Independence,OH,44131,"7810 Old Rockside Rd, Independence, OH 44131",automotive,tire shop
+info@independencefamilydds.com,,,Independence Family Dental,independencefamilydds.com,1 216-524-7275,Independence,OH,44131,"6533 Brecksville Rd, Independence, OH 44131, United States",medical_dental,dentist
+jrw@hwaalliance.com,,,"Wright and Associates CPAs, Inc.",thewrightcpa.com,(216) 541-0090,Independence,OH,44131,"6100 Oak Tree Blvd, Independence, OH 44131",finance_accounting,bookkeeping service
+steve.bennett@prooncall.com,Steve,Bennett,PRO OnCall,prooncall.com,(888) 726-6225,Independence,OH,44131,"2 Summit Park Dr #130, Independence, OH 44131",insurance,computer consultant
+marketing@innercircle.cpa,,,Inner Circle Advisors,innercircle.cpa,1 833-836-0330,Independence,OH,44131,"3 Summit Park Dr Suite 520, Independence, OH 44131, United States",finance_accounting,accounting firm
+drgesicki@clechiropractic.com,,,Cleveland Chiropractic and Integrative Health Center,clechiropractic.com,1 216-952-3830,Independence,OH,44131,"6497 Brecksville Rd, Independence, OH 44131, United States",medical_dental,chiropractor
+info@welkermckee.com,,,"Welker-McKee Supply & Elements Bath, Kitchen & Home Studio",welkermckee.com,12164470050,Independence,OH,44131,"6606 Granger Rd, Independence, OH 44131",plumbing,plumbing supply store
+rdewitt@teamlogicit.com,Robert,DeWitt,Team Logic,teamlogicit.com,1 216-901-6580,Independence,OH,44131,"5005 Rockside Rd #600, Independence, OH 44131, United States",insurance,computer support and services
+perfectbathrooms@gmail.com,,,Independence Electrical & Plumbing,independenceplumbing.net,(216) 789-7544,Independence,OH,44131,"6485 Brecksville Rd, Independence, OH 44131",plumbing,plumber
+johnmatrix12@gmail.com,,,Independence Flowers & Gifts,independenceflorist.com,1 216-524-2800,Independence,OH,44131,"6495 Brecksville Rd, Independence, OH 44131, United States",insurance,florist
+dwalker@indfast.org,Dan,Walker,Industrial Fasteners Institute,indfast.org,1 216-241-1482,Independence,OH,44131,"6363 Oak Tree Blvd, Independence, OH 44131, United States",industrial,fastener supplier
+info@zsacpa.com,,,"Zion, Synek & Associates",zsacpa.com,1 216-447-6006,Independence,OH,44131,"6000 Freedom Square Dr #220, Independence, OH 44131, United States",finance_accounting,accountant
+support@elasticit.com,,,ElasticIT,elasticit.com,1 234-260-5880,Independence,OH,44131,"6100 Oak Tree Blvd Suite 200, Independence, OH 44131, United States",insurance,computer support and services
+katie@deliberatotax.com,,,Deliberato Tax,deliberatotax.com,(216) 810-1040,Independence,OH,44131,"6200 Rockside Rd, Independence, OH 44131",finance_accounting,tax preparation service
+ramseychir@gmail.com,,,Ramsey Chiropractic Center Inc,ramseychiro.com,1 216-573-2600,Independence,OH,44131,"6525 Brecksville Rd, Independence, OH 44131, United States",medical_dental,chiropractor
+bnajm@loricus.com,Bahige,Najm,"Loricus, Inc.",loricus.com,1 216-931-0000,Independence,OH,44131,"3 Summit Park Dr #535, Independence, OH 44131, United States",insurance,computer consultant
+help@geeksoncall.net,,,pc tech help at home service,geeksoncall.com,(800) 905-4335,Independence,OH,44131,"7100 E Pleasant Valley Rd, Independence, OH 44131",it_services,computer service
+john.bacan@biz-edge.com,John,Bacan,"BizEdge, Inc.",biz-edge.com,(440) 331-0560,Independence,OH,44131,"4700 Rockside Rd # 625, Independence, OH 44131",insurance,computer consultant
+christy@gcds.org,,,Greater Cleveland Dental Society,gcds.org,(440) 717-1891,Independence,OH,44131,"4807 Rockside Rd #270, Independence, OH 44131",medical_dental,dentist
+info@sharonvetalicephotography.com,,,Sharon Vetalice Photography LLC,sharonvetalicephotography.com,1 440-465-1811,Independence,OH,44131,"Brookside Rd, Independence, OH 44131, United States",insurance,photographer
+contact@ohiosignaturepainting.com,Brett,Gault,Ohio Signature Painting,https://ohiosignaturepainting.com/?utm_source=gmb&utm_medium=gmb&utm_campaign=gmb,15133996464,Loveland,OH,45140,"1048 Bridlepath Ln, Loveland, OH 45140",painting,painting
+jamie@dayheightsautoservice.com,Jamie,Kellerman,Day Heights Auto,dayheightsautoservice.com,(513) 774-1685,Loveland,OH,45140,"10732 Loveland Madeira Rd, Loveland, OH 45140",automotive,auto repair shop
+ericjeservice@gmail.com,James,DeLattre,JE Heating & Cooling LLC,jeheatingcooling.com,15138312047,Loveland,OH,45140,"1517 State Rte 28 Suite J, Loveland, OH 45140",hvac,hvac contractor
+qualitycountspainting@gmail.com,Dennis,Trivett,Quality Counts Painting LLC,http://qualitycountspainting.com/,15136834583,Loveland,OH,45140,"2955 Maureen Ct, Loveland, OH 45140",painting,painting
+scottfairthepainter@gmail.com,Scott,Fair,Scott Fair Painting Service,scottfairpainting.com,15136529116,Loveland,OH,45140,"6564 Paxton Guinea Rd, Loveland, OH 45140",painting,painter
+timothy@bishopelitepainting.com,Timothy,Bishop,Bishop Elite Painting,bishopelitepainting.com,15134030617,Loveland,OH,45140,"1658 Lindenhall Dr, Loveland, OH 45140",painting,painter
+info@bishopelitepainting.com,Timothy,Bishop,Bishop Elite Painting,bishopelitepainting.com,15134030617,Loveland,OH,45140,"1658 Lindenhall Dr, Loveland, OH 45140",painting,painter
+admin@masonpainting.com,Sean,Thompson,Mason Painting,masonpainting.com,15137818782,Loveland,OH,45140,"420 W Loveland Ave Ste 104, Loveland, OH 45140",painting,painter
+jwhite@proimprovementservices.com,Jason,White,"Pro Improvement Service, LLC",proimprovementservices.com,15135433223,Loveland,OH,45140,"3620 Shadow Ridge Dr, Loveland, OH 45140, United States",painting,painter
+sharden@brancheschurch.us,Shane,Harden,Branches Church,brancheschurch.us,(513) 286-3039,Loveland,OH,45140,"6541 Arborcrest Rd, Loveland, OH 45140",religious,church
+kathy@smoy.org,Kathy,McGaughy,St. Margaret of York Church,smoy.org,15136973100,Loveland,OH,45140,"9499 Columbia Rd, Loveland, OH 45140, United States",religious,catholic church
+sales@flex-pack.com,Steve,Boyer,Flex-Pack,flex-pack.com,15135611559,Loveland,OH,45140,"137 Commerce Dr, Loveland, OH 45140, United States",industrial,manufacturer
+jerry@rooftoprelief.com,Jerry,Vineyard,Rooftop Relief,rooftoprelief.com,15138776040,Loveland,OH,45140,"1387 OH-28, Loveland, OH 45140, United States",roofing,roofing contractor
+rabbi@bethadam.org,Robert,Barr,Congregation Beth Adam,bethadam.org,1 513-985-0400,Loveland,OH,45140,"10001 E Loveland Madeira Rd, Loveland, OH 45140, United States",religious,synagogue
+info@somersetacademyofmusic.com,Jenifer,Dittelberger,Somerset Academy of Music Loveland,somersetacademyofmusic.com,1 513-683-9277,Loveland,OH,45140,"8965 Columbia Rd Suite C, Loveland, OH 45140, United States",education,music instructor
+dsmith@golovelive.com,David,Smith,Northstar Church Loveland,golovelive.com,15136831556,Loveland,OH,45140,"11020 S Lebanon Rd, Loveland, OH 45140, United States",religious,church
+jdaus@mainstreamwaterjet.com,Jayson,Daus,Mainstream Precision CNC Machining and Manufacturing,mainstreamwaterjet.com,15136835426,Loveland,OH,45140,"108 Northeast Dr, Loveland, OH 45140",industrial,machine shop
+briang@stpaulcumc.org,Brian,Gath,St Paul Community United Methodist Church,http://www.stpaulcumc.org/,1 513-891-8181,Madeira,OH,45243,"8221 Miami Ave, Madeira, OH 45243, United States",religious,methodist church
+office@stpaulcumc.org,,,St Paul Community United Methodist Church,stpaulcumc.org,1 513-891-8181,Madeira,OH,45243,"8221 Miami Ave, Madeira, OH 45243, United States",religious,methodist church
+info@stpaulcumc.org,,,St Paul Community United Methodist Church,stpaulcumc.org,15138918181,Madeira,OH,45243,"8221 Miami Ave, Madeira, OH 45243, United States",religious,methodist church
+mspc@madeirachurch.org,,,Madeira Silverwood Presbyterian Church,madeirachurch.org,15137914470,Madeira,OH,45243,"8000 Miami Ave, Madeira, OH 45243, United States",religious,presbyterian church
+office@plumbtite.com,David,Talbert,"Plumb Tite Plumbing, Heating, Cooling & Drains",plumbtite.com,(513) 647-6962,Mason,OH,45040,"516 W Main St, Mason, OH 45040",hvac,hvac contractor
+info@myairauthority.com,Larry,Cook,Air Authority Heating and Cooling,myairauthority.com,15132290789,Mason,OH,45040,"654 Reading Rd, Mason, OH 45040, United States",hvac,hvac contractor
+jeff@stitchingandgluing.com,Jeff,Jensen,"Stitching & Gluing Solutions, LLC",stitchingandgluing.com,15135883199,Mason,OH,45040,"4824 Socialville-Foster Rd, Mason, OH 45040",industrial,machining manufacturer
+jnawani@jaycoclean.com,Jay,Nawani,JAYCO Cleaning Technologies,jaycoclean.com,1 513-737-9600,Mason,OH,45040,"7299 Central Parke Blvd, Mason, OH 45040, United States",industrial,industrial equipment supplier
+contactus@cincc.org,Marco,Beijen,Cincinnati Chinese Church,cincinnatichinesechurch.com,15133981234,Mason,OH,45040,"766 Reading Rd, Mason, OH 45040",religious,church
+kevin@ecoenergydevelopment.com,Kevin,Carp,Eco Development,ecoenergydevelopment.com,,Mason,OH,45040,"4219 US-42, Mason, OH 45040, United States",trucking_logistics,warehouse
+kent.savage@apexsupplychain.com,Kent,Savage,The Works of Apex Supply Chain Technologies,apexsupplychain.com,18002297912,Mason,OH,45040,"8481 Duke Blvd, Mason, OH 45040",industrial,manufacturer
+cjackson@hitekmfg.com,Cletis,Jackson,Hi-Tek Manufacturing,hitekmfg.com,15134591094,Mason,OH,45040,"6050 Hi Tek Ct, Mason, OH 45040",industrial,manufacturer
+scott.wertz@wertzpainting.com,Scott,Wertz,All In One Wertz Painting,http://www.wertzpainting.com/,15134863718,Mason,OH,45040,"966 Cherokee Dr, Mason, OH 45040",painting,painting
+sales@alveywashing.com,,,Alvey Washing Equipment,alveywashing.com,(513) 923-5601,Mason,OH,45040,"4600 Mason Montgomery Rd, Mason, OH 45040",industrial,manufacturer
+faraz.malik@masonmasjid.com,Faraz,Malik,Islamic Center of Mason,masonmasjid.com,15134269999,Mason,OH,45040,"999 Reading Rd, Mason, OH 45040",religious,mosque
+jiah@ic-roofing.com,Jiah,Jung,Interstate Contractors / IC Roofing,ic-roofing.com,15133725393,Mason,OH,45040,"762 Reading Rd, Mason, OH 45040, United States",roofing,roofing contractor
+abuckley@abcontr.com,Adam,Buckley,"AB Contracting Services, Inc.",abcontr.com,15139515001,Mason,OH,45040,"6122 Fairway Dr, Mason, OH 45040, United States",painting,painting
+bsmith@sfminsurance.com,Brian,Smith,Smith Feike Minton Insurance,sfminsurance.com,(513) 229-8333,Mason,OH,45040,"4605 Duke Dr # 105, Mason, OH 45040",insurance,insurance agency
+sales@armorabj.com,,,Armor ABJ,armorabj.com,(513) 923-5600,Mason,OH,45040,"4600 Mason Montgomery Rd, Mason, OH 45040",industrial,industrial equipment supplier
+info@meaa.mea.com,,,Mitsubishi Electric Automotive,meaa-mea.com,15133982220,Mason,OH,45040,"4773 Bethany Rd, Mason, OH 45040",industrial,manufacturer
+sales@witt.com,,,Witt Industries,witt.com,(513) 923-5800,Mason,OH,45040,"4600 Mason Montgomery Rd, Mason, OH 45040",industrial,manufacturer
+dieter.moeller@rhinestahl.com,Dieter,Moeller,Rhinestahl AMG,rhinestahl.com,15134891317,Mason,OH,45040,"1111 Western Row Rd, Mason, OH 45040",industrial,manufacturer
+info@ecoenergydevelopment.com,Martin,Birenbaum,Eco Development,ecoenergydevelopment.com,,Mason,OH,45040,"4219 US-42, Mason, OH 45040",trucking_logistics,warehouse
+evan.frontline@gmail.com,Denny,Miller,Front Line Roofing and Restoration,frontlineroofingohio.com,1 513-787-3259,Mason,OH,45040,"4140 US-42, Mason, OH 45040, United States",roofing,roofing contractor
+icmohio@gmail.com,,,Islamic Center of Mason,masonmasjid.com,15134269999.0,Mason,OH,45040,"999 Reading Rd, Mason, OH 45040",religious,mosque
+bgray@redkeyexpress.com,Brian,Gray,Redkey Express,redkeyexpress.com,15133155728,Mason,OH,45040,"4455 Bethany Rd, Mason, OH 45040, United States",trucking_logistics,trucking company
+gbeard@redlineroofingco.com,Garon,Beard,Redline Roofing & Coatings,redlineroofingco.com,15137760774,Mason,OH,45040,"4605 Duke Dr Suite #115, Mason, OH 45040, United States",roofing,roofing contractor
+dave@kkprec.com,David,Kappes,K & K Precision Inc,kkprec.com,15133360032,Mason,OH,45040,"5001 Mason Montgomery Rd, Mason, OH 45040",industrial,manufacturer
+hello@makino.com,,,Makino Inc.,makino.com,15135737200,Mason,OH,45040,"7680 Innovation Way, Mason, OH 45040, United States",industrial,machining manufacturer
+sales@armorcontract.com,,,Armor Contract Manufacturing,armorcontract.com,+18002550393,Mason,OH,45040,"4600 Mason Montgomery Rd, Mason, OH 45040, United States",industrial,metal fabricator
+president@cincysaitemple.org,Vasanta,Vemuri,Sri Sai Baba Temple of Greater Cincinnati,cincysaitemple.org,,Mason,OH,45040,"723 Western Row Rd, Mason, OH 45040, United States",religious,temple
+info@masonadventist.org,,,Mason Village Seventh-day Adventist Church,masonadventist.org,(513) 398-7378,Mason,OH,45040,"8936 Mason Montgomery Rd, Mason, OH 45040",religious,church
+office@hpcmason.org,Sarah,Sparks-Franklin,Heritage Presbyterian Church,hpcmason.org,15133987671,Mason,OH,45040,"6546 Mason Montgomery Rd, Mason, OH 45040",religious,presbyterian church
+gary@westmasonchurchofchrist.org,Gary,Bryant,West Mason Church of Christ,westmasonchurchofchrist.org,(513) 398-9607,Mason,OH,45040,"6800 Tylersville Rd, Mason, OH 45040",religious,church
+skirk@hopemason.org,Stephen,Kirk,Hope Church,hopemason.org,15134590800,Mason,OH,45040,"4934 Western Row Rd, Mason, OH 45040, United States",religious,church
+alan.baumlein@ccmason.org,Alan,Baumlein,Christ's Church,ccmason.org,15132293200,Mason,OH,45040,"5165 Western Row Rd, Mason, OH 45040",religious,church
+info@trinityrec.org,Nadeem,Valecha,Trinity Reformed Episcopal Church,trinityrec.org,1 513-573-0509,Mason,OH,45040,"5920 Butler Warren Rd, Mason, OH 45040, United States",religious,anglican church
+brian@crossroads.net,Brian,Tome,Crossroads Church Mason,crossroads.net,(513) 731-7400,Mason,OH,45040,"990 Reading Rd, Mason, OH 45040",religious,church
+office@grace-chapel.com,,,Grace Chapel,grace-chapel.com,(513) 754-0333,Mason,OH,45040,"406 4th Ave, Mason, OH 45040",religious,church
+info@redeemercincy.com,,,Redeemer: A Multi-Ethnic Church in Mason (PCA/Reformed),redeemercincy.com,,Mason,OH,45040,"4900 Old Irwin Simpson Rd, Mason, OH 45040, United States",religious,presbyterian church
+guest@axischurch.com,,,Axis Christian Church,axischurch.com,(513) 204-0045,Mason,OH,45040,"4503 US-42, Mason, OH 45040",religious,christian church
+info@riverscrossing.com,Rhonda,Colbert,Rivers Crossing Church,riverscrossing.com,15132043500,Mason,OH,45040,"5937 Kings Island Dr, Mason, OH 45040, United States",religious,church
+jrahmes@sacredmission.life,Justin,Rahmes,Sacred Mission Church,sacredmission.life,15137705073,Mason,OH,45040,"221 S Forest Ave, Mason, OH 45040, United States",religious,church
+andy@faithjourneycincy.com,,,Faith Journey Church,faithjourneycincy.com,15132049231,Mason,OH,45040,"8460 Duke Blvd, Mason, OH 45040",religious,church
+info@northcincy.org,,,North Cincinnati Community Church,northcincy.org,15132290190,Mason,OH,45040,"6170 Irwin Simpson Rd, Mason, OH 45040",religious,presbyterian church
+info@coldstreamexteriors.com,Tyler,Brooks,Coldstream Exteriors,coldstreamexteriors.com,(513) 258-0450,Milford,OH,45150,"1308 US-50 Suite 100, Milford, OH 45150",roofing,roofing contractor
+bakerseaman@zoomtown.com,Greg,Seaman,Baker Heating & Cooling,bakerheatingandcooling.com,(513) 831-5124,Milford,OH,45150,"24 Main St, Milford, OH 45150",hvac,hvac contractor
+joshua@heretotheremovers.com,Joshua,Baxter,Here To There Movers,heretotheremovers.com,(513) 223-6683,Milford,OH,45150,"1160 State Rte 28, Milford, OH 45150",trucking_logistics,moving and storage service
+john@harperexteriors.net,John,Harper,Harper Siding and Roofing,harperexteriors.net,15134446098,Milford,OH,45150,"1080 Sophia Dr, Milford, OH 45150",roofing,roofing contractor
+info@lordsroofingcompany.com,Gary,Beatty,Lord's Roofing,lordsroofingcompany.com,1 513-248-5673,Milford,OH,45150,"100 Castleberry Ct #591, Milford, OH 45150, United States",roofing,roofing contractor
+info@graceformilford.org,,,Grace Bible Church,graceformilford.org,1 513-608-0347,Milford,OH,45150,"1004 Main St, Milford, OH 45150, United States",religious,church
+jterry@callturneron.com,Jake,Terry,Turner On Services,callturneron.com,15138808511,Milford,OH,45150,"1308 US-50 SUITE 200, Milford, OH 45150, United States",hvac,hvac contractor
+info@milfordfirstumc.org,Kenneth,Stewart,Milford First United Methodist Church,milfordfirstumc.org,(513) 831-5500,Milford,OH,45150,"541 Main St, Milford, OH 45150",religious,methodist church
+info@ourjourneyfellowship.com,,,Journey Fellowship Church in Milford,ourjourneyfellowship.com,,Milford,OH,45150,"5300 Dupont Cir Suite C1, Milford, OH 45150",religious,church
+info@heartchurchusa.com,,,Heart Church,heartchurchusa.com,1 513-735-4000,Milford,OH,45150,"989 Lila Ave, Milford, OH 45150, United States",religious,church
+clemenspainting@gmail.com,Paul,Clemens,"Clemens Painting, Inc.",clemmenspainting.com,15138337392,Milford,OH,45150,"5585 Day Dr, Milford, OH 45150",painting,painter
+jacob@swansonspainting.com,Jacob,Swanson,"Swanson's Painting, LLC",swansonspainting.com,15136307857,Milford,OH,45150,"535 Miami Ave, Milford, OH 45150, United States",painting,painter
+joe@roofsfortroops.life,Joe,Haskamp,Roofing For Troops,roofingfortroops.com,18445138387,Milford,OH,45150,"27 Water St #1, Milford, OH 45150, United States",roofing,roofing contractor
+rsparks@trucraft.us,Rod,Sparks,TruCraft Roofing,trucraft.us,15139659200,Milford,OH,45150,"807 Round Bottom Rd Suite B, Milford, OH 45150",roofing,roofing contractor
+callhuffordheating@cinci.rr.com,Tom,Hufford,Hufford Heating & Air Conditioning,callhuffordheating.com,(513) 683-2040,Milford,OH,45150,"5661 Sugar Camp Rd, Milford, OH 45150",hvac,hvac contractor
+tribblehvac@gmail.com,Jim,Tribble,Tribble Heating & Air Conditioning,tribblehvac.com,15132683374,Milford,OH,45150,"5679 Buckwheat Rd, Milford, OH 45150",hvac,hvac contractor
+kcannonshvac@gmail.com,,,Cannons Heating And Cooling LLC.,cannonshvacoh.com,15135829300,Milford,OH,45150,"610 Garfield Ave, Milford, OH 45150, United States",hvac,hvac contractor
+calvarymilford@gmail.com,,,Calvary Baptist Church,iamcalvary.com,(513) 575-9708,Milford,OH,45150,"1123 State Rte 28, Milford, OH 45150",religious,baptist church
+info@mosaiccincinnati.com,,,Mosaic Cincinnati,mosaiccincinnati.com,1 513-239-3022,Milford,OH,45150,"894 OH-28, Milford, OH 45150, United States",religious,church
+ahorner@fbcm.org,Andy,Horner,First Baptist Church of Milford,fbcm.org,1 513-575-1705,Milford,OH,45150,"1367 Woodville Pike, Milford, OH 45150, United States",religious,baptist church
+christpresmilford@gmail.com,,,Christ Presbyterian Church,christpresmilfordohio.org,1 513-831-9100,Milford,OH,45150,"5657 Pleasant View Dr, Milford, OH 45150, United States",religious,presbyterian church
+stmarksmilford@hotmail.com,,,St Mark's Lutheran Church,stmarksmilford.org,1 513-575-0292,Milford,OH,45150,"5849 Buckwheat Rd, Milford, OH 45150, United States",religious,lutheran church
+info@myeastside.cc,Jason,Rehmel,Eastside Christian Church,eastsidechristian.com,1 513-831-4373,Milford,OH,45150,"5874 Montclair Blvd, Milford, OH 45150, United States",religious,christian church
+info@faithchurch.net,Ryan,Troglin,Faith Church,faithchurch.net,(513) 831-3770,Milford,OH,45150,"5910 Price Rd, Milford, OH 45150",religious,evangelical church
+john.eirich@rivertreevineyard.com,John,Eirich,Rivertree Vineyard,rivertreevineyard.com,1 513-248-8733,Milford,OH,45150,"5857 Highview Dr, Milford, OH 45150, United States",religious,christian church
+rbasile@ab-plastics.com,Robert,Basile,Ab Plastics Inc,ab-plastics.com,15135766333,Milford,OH,45150,"1287 US-50, Milford, OH 45150, United States",industrial,plastic fabrication company
+contactus@summitcitycincy.com,Jordan,Jordan,Summit City Church,summitcitycincy.com,1 513-793-6169,Montgomery,OH,45242,"7950 Pfeiffer Rd, Montgomery, OH 45242, United States",religious,church
+office@evergreenpresbyterian.org,,,Evergreen Presbyterian Church,evergreenpresbyterian.org,(513) 891-8670,Montgomery,OH,45242,"9994 Zig Zag Rd, Montgomery, OH 45242",religious,presbyterian church
+us.invoices@milliporesigma.com,,,MilliporeSigma,milliporesigma.com,15136310445,Norwood,OH,45212,"2909 Highland Ave, Norwood, OH 45212, United States",industrial,chemical plant
+bobs@bobsumereltire.com,Bob,Sumerel,"Bob Sumerel Tire Co., Inc.",bobsumereltire.com,1 513-792-6600,Sharonville,OH,45241,"2540 Annuity Dr, Sharonville, OH 45241, United States",automotive,tire shop
+freedomchurch.main@gmail.com,,,Freedom Church Cincinnati,freedomcincy.com,15135631112,Sharonville,OH,45241,"3755 Cornell Rd, Sharonville, OH 45241",religious,church
+gsterling@usautoforce.com,Gregg,Sterling,U.S. AutoForce,usautoforce.com,(800) 490-4901,Sharonville,OH,45241,"12000 Mosteller Rd, Sharonville, OH 45241",automotive,tire shop
+pr@westchestergear.com,,,West Chester Protective Gear,westchestergear.com,18006471900,Sharonville,OH,45241,"11500 Canal Rd, Sharonville, OH 45241",trucking_logistics,safety equipment supplier
+info@vineyardcincinnati.com,Steve,Acosta,Vineyard Cincinnati Church,vineyardcincinnati.com,15136710422,Springdale,OH,45246,"11340 Century Cir E, Springdale, OH 45246, United States",religious,church
+icgccin@gmail.com,Stephen,Doe,International Central Gospel Church (ICGC),icgcupperroomtemple.org,(513) 996-0221,Springdale,OH,45246,"247 Northland Blvd, Springdale, OH 45246",religious,church
+facilities@vineyardcincinnati.com,,,Vineyard Cincinnati Church,vineyardcincinnati.com,(513) 671-0422,Springdale,OH,45246,"11340 Century Cir E, Springdale, OH 45246",religious,church
+service@benhasecarrestorations.com,,,Benhase Restorations,benhasecarrestorations.com,1 513-772-1896,Springdale,OH,45246,"11741 Chesterdale Rd, Springdale, OH 45246, United States",automotive,auto repair shop
+nick@benhasecarrestorations.com,Nicholas,Benhase,Benhase Restorations,benhasecarrestorations.com,1 513-772-1896,Springdale,OH,45246,"11741 Chesterdale Rd, Springdale, OH 45246, United States",automotive,auto repair shop
+contact@castleresidentialandcommercialpainting.com,Ruben,Castillo,"Castle Painting & Remodeling, LLC",castleresidentialandcommercialpainting.com,15136922074,West Chester Township,OH,45011,"9039 Goldpark Dr, West Chester Township, OH 45011, United States",painting,painting
+michael@fitzwatercs.com,,,FCS Fitzwater Commercial Services,fitzwatercs.com,15139914211,West Chester Township,OH,45011,"9025 Sutton Pl, West Chester Township, OH 45011",painting,painter
+bobburlew@icloud.com,,,Burlew's Carpet Cleaning,burlews.com,1 513-779-9138,West Chester Township,OH,45011,"9080 Goldpark Dr, West Chester Township, OH 45011, United States",cleaning,carpet cleaning service
+kirk@newclimatehvac.com,,,New Climate Heating & Cooling,newclimatehvac.com,(513) 728-5344,West Chester Township,OH,45069,"6929 Tylersville Rd #10, West Chester Township, OH 45069",hvac,hvac contractor
+admin@crestviewchurch.com,,,Crestview Presbyterian Church,crestviewchurch.com,(513) 777-6555,West Chester Township,OH,45069,"9463 Cincinnati Columbus Rd, West Chester Township, OH 45069",religious,presbyterian church
+team@phelanins.com,Brent,Phelan,"Phelan Insurance Agency, Inc.",phelanins.com,18008433069.0,West Chester Township,OH,45069,"8763 Union Centre Blvd Suite 101, West Chester Township, OH 45069, United States",insurance,insurance agency
+hello@brandsinsurance.com,John,Wirth,Brands Insurance,brandsinsurance.com,(800) 543-7775,West Chester Township,OH,45069,"6449 Allen Rd, West Chester Township, OH 45069",insurance,insurance agency
+getsmiley@fuse.net,Gregory,Jungkunz,Smileys Painting and Home Repair,smileyspaintingandhomerepair.com,15138074734,West Chester Township,OH,45069,"8045 Laray Dr, West Chester Township, OH 45069",painting,painter
+tony@titansidingandroofing.com,Tony,Knutson,Titan Siding and Roofing,titansidingandroofing.com,,West Chester Township,OH,45069,"7100 Sennet Pl C, West Chester Township, OH 45069, United States",roofing,roofing contractor
+support@titansidingandroofing.com,Tony,Knutson,Titan Siding and Roofing,titansidingandroofing.com,(513) 755-7663,West Chester Township,OH,45069,"7100 Sennet Pl C, West Chester Township, OH 45069",roofing,roofing contractor
+jason@roof-dudes.com,Jason,Smith,Roof Dudes Midwest,roof-dudes.com,(833) 416-3660,West Chester Township,OH,45069,"7893 Cincinnati Dayton Rd Suite A, West Chester Township, OH 45069",roofing,roofing contractor
+info@mrgodwrenchauto.com,,,Mr. Godwrench Automotive & Tire Services,mrgodwrenchauto.com,1 513-755-7146,West Chester Township,OH,45069,"8151 Regal Ln suite e, West Chester Township, OH 45069, United States",automotive,tire shop
+ndragan@elitefleetservice.com,Kenneth,Jarvis,Elite Fleet & Tire Services,elitefleetservice.com,(513) 771-8473,West Chester Township,OH,45069,"2751 E Crescentville Rd, West Chester Township, OH 45069",automotive,tire shop
+ben@4cornerschurch.com,Ben,Hodges,Four Corners Church,4cornerschurch.com,1 513-847-4505,West Chester Township,OH,45069,"7740 Service Center Dr, West Chester Township, OH 45069, United States",religious,church
+office@ctkluth.org,Matt,Byrd,Christ the King Lutheran Church,ctkluth.org,(513) 777-4370,West Chester Township,OH,45069,"7393 Dimmick Rd, West Chester Township, OH 45069",religious,church
+admin@anthemhousechurch.com,Kristan,Dooley,Anthem House Church,anthemhousechurch.com,1 513-202-6537,West Chester Township,OH,45069,"7974 Barret Rd, West Chester Township, OH 45069, United States",religious,church
+cincinnati@youmoveme.com,,,You Move Me Cincinnati,cincinnati.youmoveme.com,18663872488,West Chester Township,OH,45069,"9848 Crescent Park Dr, West Chester Township, OH 45069, United States",trucking_logistics,moving service
+info@encorelp.com,,,Encore Label & Packaging,encorelp.com,15134827500,West Chester Township,OH,45069,"9230 Port Union Rialto Rd, West Chester Township, OH 45069, United States",trucking_logistics,custom label printer
+drobbins@roofprodigy.com,David,Robbins,Roof Prodigy,roofprodigy.com,15132858474,West Chester Township,OH,45246,"9652 Inter-Ocean Dr, West Chester Township, OH 45246",roofing,roofing contractor
+support@roofprodigy.com,Jeremy,Curington,Roof Prodigy,roofprodigy.com,15132858474,West Chester Township,OH,45246,"9652 Inter-Ocean Dr, West Chester Township, OH 45246",roofing,roofing contractor

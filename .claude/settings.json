@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"/Users/johncarlomorre/Desktop/Clode COHAI/scripts/session_access_digest.py\" 2>/dev/null || true",
+            "timeout": 15,
+            "statusMessage": "Loading access registry"
+          }
+        ]
+      }
+    ]
+  }
+}

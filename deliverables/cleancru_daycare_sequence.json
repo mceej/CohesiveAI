@@ -1,0 +1,147 @@
+{
+  "campaign": "CleanCru - Daycares & Early Education (Manhattan + Brooklyn + Queens)",
+  "steps": [
+    {
+      "seq_number": 1,
+      "delay_in_days": 0,
+      "variants": [
+        {
+          "label": "A",
+          "archetype": "direct offer / control",
+          "subject": "{cleaning quote|quick quote|pricing for your center|cleaning for your center}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey,|Hello there,}{{/if}}<br><br>{I run a commercial cleaning crew here in the city and we do a fair amount of child care work.|I run a cleaning company in the city and a good chunk of what we do is daycares and preschools.|I do commercial cleaning around the city, mostly early education spaces these days.}<br><br>{Cots, cubbies, bathrooms, mats, the floors under the tables - all of it, after you close.|Nap cots, toys, the little bathrooms, floors under the tables - the stuff that actually gets used hard.|Classrooms, nap areas, bathrooms and the kitchen if you have one.}<br><br>{Want me to put a number together for your space?|Happy to send over pricing if that's useful.|Should I work up a quote?}<br><br>{Thanks,|Best,|Appreciate it,}<br>%sender-firstname%<br>%sender-name%<br>The Clean Cru"
+        },
+        {
+          "label": "B",
+          "archetype": "question-led / incumbent",
+          "subject": "{who cleans your center|your cleaning setup|cleaning at your center}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey there,|Hello,}{{/if}}<br><br>{Who handles the cleaning at your center right now?|Quick one - who does your cleaning currently?|Who's doing your nightly cleaning these days?}<br><br>{Asking because we cover a few child care spaces|Reason I ask - we clean several early education spaces|We do a handful of daycares} {{#if informalAddress}}around {{informalAddress}}{{else}}around the city{{/if}}, {and there's room on the evening route.|and we have evening capacity open.|and there's space on the schedule.}<br><br>{If you want a price to compare against, I can send one over.|Happy to send pricing so you have something to compare.|I can put a number together if you want something to measure against.}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>The Clean Cru"
+        },
+        {
+          "label": "C",
+          "archetype": "staff-doing-it-themselves pain",
+          "subject": "{your teachers cleaning|end of day cleanup|after the kids leave}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey,|Hello,}{{/if}}<br><br>{At a lot of centers we pick up, the teachers were doing the cleaning themselves.|Most places we take over, staff had been handling cleanup after a full day.|Half the centers we start with, teachers were mopping after close.}<br><br>{It works until someone calls out, and then it doesn't.|Fine until ratios get tight, then it's the first thing that slips.|Which holds up right until you're short-staffed.}<br><br>{We come in after close and handle it so your people can go home.|We take the evening shift so your staff walks out at close.|We do it after hours so nobody's staying late to mop.}<br><br>{Want a quote for your space?|Want me to send pricing?|Should I put a number together?}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>The Clean Cru"
+        },
+        {
+          "label": "D",
+          "archetype": "inspection / licensing",
+          "subject": "{before your next inspection|inspection prep|health inspection}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey,|Hello,}{{/if}}<br><br>{Where are you at on your next health inspection?|How far out is your next inspection?|When's your next inspection due?}<br><br>{We build the routine around what inspectors actually check.|We set the schedule around what tends to get flagged.|Our child care work follows the inspection checklist.} {Sanitizing logs, bathrooms, food prep areas, floors and mats.|Toy and cot sanitizing, bathrooms, prep areas, floors.|Sanitizing, bathrooms, food areas, mats and floors.}<br><br>{Happy to send pricing if you want to see what it'd run.|Want me to send over a quote?|I can put numbers together if that's useful.}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>The Clean Cru"
+        },
+        {
+          "label": "E",
+          "archetype": "scheduling / after-hours",
+          "subject": "{after 6|evening cleaning|before drop-off}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey,|Hello,}{{/if}}<br><br>{The tricky part with centers is the window.|Child care is a tight window for cleaning.|Scheduling is the hard part with centers.} {Open early, closing late, not much room in between.|Early drop-off, late pickup, no gap.|You're full from 7 to 6.}<br><br>{We work evenings after the last pickup, or early before you open, whichever fits.|We run after close or before the doors open - whatever works with your hours.|We come after the last kid's gone, or first thing before drop-off.}<br><br>{Want me to send a quote based on your hours?|Tell me your hours and I'll put a number together.|Happy to price it around your schedule.}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>The Clean Cru"
+        },
+        {
+          "label": "F",
+          "archetype": "illness season / disinfecting",
+          "subject": "{sick season|hand foot and mouth|keeping bugs down}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey,|Hello,}{{/if}}<br><br>{Every center hits the same stretch.|You know the run.|It always goes the same way.} {One kid goes down, two weeks later half the room is out.|It moves through one classroom, then the next.|One case turns into a classroom, then you're calling parents all week.}<br><br>{We disinfect the high-contact surfaces nightly.|Nightly disinfecting on what hands actually touch.|We hit the contact points every night.} {Tables, cots, door handles, toy bins, bathroom fixtures.|Tables, cots, handles, bins, bathrooms.|Tables, cots, handles and bathrooms.} {Products cleared for use around kids.|All child-safe products.|Nothing you'd worry about around children.}<br><br>{Want me to send pricing?|Want a quote for your center?|Should I work up a number?}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>The Clean Cru"
+        },
+        {
+          "label": "G",
+          "archetype": "parent perception",
+          "subject": "{what parents notice|tour days|pickup at 6}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey,|Hello,}{{/if}}<br><br>{Parents make up their mind on a tour in about ninety seconds.|On a tour, parents look at the bathroom and the floors.|A parent walking through decides fast.} {Usually it's the bathroom and how the place smells.|That's basically the whole thing.|It's usually the bathroom that does it.}<br><br>{We clean for child care spaces around the city and that's the part we're careful about.|That's the piece we focus on with the centers we handle.|We do a number of centers here and that's what we're paid to get right.}<br><br>{Want me to put a quote together?|Happy to send pricing.|Want to see what it'd cost?}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>The Clean Cru"
+        },
+        {
+          "label": "H",
+          "archetype": "between vendors / switching",
+          "subject": "{if your cleaner's been flaky|backup cleaner|second option}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey,|Hello,}{{/if}}<br><br>{If your cleaning is solid, ignore this.|If your current crew is reliable, no need to read on.|If you're happy with your cleaner, disregard.}<br><br>{But if they've been skipping nights, that's usually why centers call us.|But if it depends who they send, that's the call we normally get.|If it's hit or miss depending on the crew, that's typically why people reach out.}<br><br>{Worth having a second number on file either way.|Not a bad thing to have a backup priced out.|Even just as a comparison it's useful.}<br><br>{Want me to send one over?|Should I put pricing together?|Want a quote for the file?}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>The Clean Cru"
+        }
+      ]
+    },
+    {
+      "seq_number": 2,
+      "delay_in_days": 4,
+      "same_thread": true,
+      "variants": [
+        {
+          "label": "A",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Circling back on this one.|Following up on the note below.|Bumping this up.}<br><br>{Still happy to send pricing over if you want it.|Quote's easy enough to put together if you're interested.|I can have numbers to you same day if useful.}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        },
+        {
+          "label": "B",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Just need a yes or no on whether pricing is useful.|One question - do you want the numbers or not?|Simple one - worth sending a quote?}<br><br>{If it's a no, tell me and I'll leave it there.|If not, say so and I'll stop.|A no is a fine answer.}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        },
+        {
+          "label": "C",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Are you under contract right now?|Are you locked into an agreement at the moment?|Do you have a contract running?}<br><br>{If you are, I'll check back when it's closer to renewal.|If so, I'll follow up nearer the end of it.|If yes, tell me roughly when and I'll circle back then.}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        }
+      ]
+    },
+    {
+      "seq_number": 3,
+      "delay_in_days": 6,
+      "same_thread": true,
+      "variants": [
+        {
+          "label": "A",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{If it's easier, I can stop by and walk the space.|Happy to swing by and look at the rooms.|I could come see the space if that's simpler.} {Ten minutes, and the pricing comes out accurate rather than a guess.|Ten minutes, and the number is real instead of an estimate.|Quick walk-through and I can price it properly.}<br><br>{Any morning this week work?|What mornings are you around?|When's a decent time?}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        },
+        {
+          "label": "B",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{How many rooms are you running?|Roughly how many classrooms?|What's the square footage, give or take?}<br><br>{With that and your hours I can get you a number without coming out at all.|That plus your closing time is enough for me to price it remotely.|Give me those two things and I'll send pricing, no visit needed.}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        },
+        {
+          "label": "C",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{We've got a couple of centers nearby already, so adding you to the route wouldn't change much on our end.|We're already running in your area, so the routing works out.|There are a few centers close to you on our schedule, which usually means better pricing.}<br><br>{That usually means a better number than you'd get from someone crossing the city.|Which tends to beat a company driving in from elsewhere.|Generally beats someone driving in from across town.}<br><br>{Want to see it?|Want the number?|Should I send it?}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        },
+        {
+          "label": "D",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Would a trial night make more sense than a quote?|Easier option - want us to just do one night so you can see the work?|Might be simpler to do a single clean and let you judge it.}<br><br>{We do one clean, you look at it in the morning, no commitment either way.|One night, you see it at open, and we go from there.|You see the result before anything gets signed.}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        }
+      ]
+    },
+    {
+      "seq_number": 4,
+      "delay_in_days": 6,
+      "same_thread": true,
+      "variants": [
+        {
+          "label": "A",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Am I talking to the right person on this?|Is this your call, or should I be talking to someone else?|Should this be going to your director instead?}<br><br>{If there's a facilities or operations person, point me at them and I'll take it from there.|Happy to go through whoever handles it - just tell me who.|If it sits with someone else, send me their name.}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        },
+        {
+          "label": "B",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{If you run more than one location, I can price them together.|Do you have other sites? The rate usually improves as a group.|If there's more than one center, the numbers get better across all of them.}<br><br>{Want me to work that up?|Should I put that together?|Want to see it that way?}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        },
+        {
+          "label": "C",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Is budget the sticking point?|Is it a cost thing?|Is the number the issue?}<br><br>{Tell me what you're paying now and I'll tell you straight whether we can beat it.|Say what you're spending and I'll be honest about whether we can do better.|Give me your current rate and I'll tell you if it's worth switching.}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        }
+      ]
+    },
+    {
+      "seq_number": 5,
+      "delay_in_days": 7,
+      "same_thread": true,
+      "variants": [
+        {
+          "label": "A",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{I'll leave this one alone.|Last one from me.|I'll stop here.}<br><br>{If your cleaning changes, or you want a number on file, just reply here.|If things change down the line, reply and I'll pick it back up.|Keep this in your inbox - if the arrangement changes, reply and I'll send pricing.}<br><br>{Thanks,|Best,|All the best,}<br>%sender-firstname%<br>%sender-name%<br>The Clean Cru"
+        },
+        {
+          "label": "B",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Closing this out.|Wrapping this one up.|Taking this off my list.}<br><br>{Should I check back in a few months, or is it a no for good?|Worth a follow-up later in the year, or leave it entirely?|Do you want me to try again down the road or drop it?}<br><br>{Either answer is fine.|Whichever it is, no problem.}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>The Clean Cru"
+        }
+      ]
+    }
+  ]
+}

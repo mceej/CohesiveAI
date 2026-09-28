@@ -1,0 +1,67 @@
+contact_status,business_name,contact_name,title,email,email_type,email_note,phone,website,address,city,state,zip,industry,google_rating,review_count,reason_excluded
+email,Hamby's,,Owner,customersvc@boerne-tx.gov,generic,,(830) 816-5620,ci.boerne.tx.us,437 S Main St,Boerne,TX,78006,restaurant,4.1,402,"wrong entity - City of Boerne, not the restaurant"
+phone only,Flagstop Café,,Owner,,,,,flagstop.com,28425 I-10,Boerne,TX,78006,american restaurant,4,148,no email and no phone - nothing to contact
+email,La Four's Restaurant,,Owner,steely@boerne.org,generic,,(830) 331-4262,lafours.com,1234 S Main St,Boerne,TX,78006,seafood restaurant,4.2,507,"wrong entity - City of Boerne, not the restaurant"
+email,Dairy Queen,,Owner,carolyn@aardvarktx.com,generic,,(830) 249-2714,dqtexas.com,436 W Bandera Rd,Boerne,TX,78006,fast food restaurant,3.9,471,wrong entity - unrelated company
+phone only,The Bevy Brew,,Owner,,,,,thebevyhotel.com,101 Herff Rd,Boerne,TX,78006,coffee shop,4,16,no email and no phone - nothing to contact
+phone only,On The Grind,,Owner,,,,,otgcoffee.com,1357 S Main St,Boerne,TX,78006,coffee stand,4.7,209,no email and no phone - nothing to contact
+email,Shipley Do-Nuts,,Owner,support@5and5.co,generic,,(830) 331-7477,shipleydonuts.com,1560 River Rd,Boerne,TX,78006,donut shop,4.2,95,wrong entity - unrelated agency
+email,Schlotzsky's,,Owner,mcourtoy@schlotzskys.com,generic,,(830) 331-7424,locations.schlotzskys.com,1445 S Main St,Boerne,TX,78006,sandwich shop,4.3,316,"national corporate/role mailbox, not the local operator"
+email,Le Bleu House Events of Boerne,,Owner,info@bleurush.com,generic,,(281) 352-5222,lebleuhousetx.com,4 Hill View Ln,Boerne,TX,78006,event venue,5,2,wrong entity - unrelated company
+email,Boerne Bright,,Owner,communications@fbcboerne.org,generic,,(830) 249-2527,boernebright.com,631 S School St,Boerne,TX,78006,event venue,3.1,7,"wrong entity - First Baptist Church, not the venue"
+phone only,The Legendary Texas Polo Club at Phillip Manor Square,,Owner,,,,,phillipmanor.com,706 S Main St,Boerne,TX,78006,hotel,4.9,28,no email and no phone - nothing to contact
+email,Sealy B&B,,Owner,pm-support@vrbo.com,generic,,(210) 373-1845,vrbo.com,117 Wanda St,Boerne,TX,78006,hotel,5,5,vacation rental
+email,"Motel 6 Boerne, TX",,Owner,guestrelations@g6hospitality.com,generic,,(830) 201-3802,motel6.com,1228 S Main St,Boerne,TX,78006,motel,4.2,478,"national corporate/role mailbox, not the local operator"
+email,Spotted Deer Coffee Company,,Owner,faq@urbancookies.com,generic,,(210) 375-3505,spotteddeercc.com,8000 Fair Oaks Pkwy Ste. 2102,Fair Oaks Ranch,TX,78015,coffee shop,4.6,154,wrong entity - unrelated bakery brand
+email,Beefsteak Kitchen + Bar,,Owner,molly@txbeef.org,generic,,(210) 236-7312,beefsteaktx.com,27650 I-10 Suite 101,Boerne,TX,78015,bar & grill,4.6,112,"wrong entity - Texas Beef Council, not the restaurant"
+phone only,The Shrimp Haus,,Owner,,,,,theshrimphaus.com,462 E Mill St,New Braunfels,TX,78130,restaurant,2.5,4,no email and no phone - nothing to contact
+email,Chicken Express,,Owner,info@bastropchamber.com,generic,,(830) 629-2750,chickene.com,1709 TX-46,New Braunfels,TX,78130,chicken restaurant,4.2,463,"wrong entity - Bastrop Chamber of Commerce, wrong org"
+email,True Texas BBQ,,Owner,derek@northtexassmokebbq.com,generic,,(830) 632-6500,truetxbbq.com,651 S Walnut Ave,New Braunfels,TX,78130,barbecue restaurant,4,131,wrong entity - unrelated BBQ company
+email,Golden City,,Owner,admin@trueflavors.com,generic,,(830) 632-9997,goldencitytx.com,103 S I-35 South Frontage Rd,New Braunfels,TX,78130,asian restaurant,4.5,124,wrong entity - unrelated catering company
+email,Fox's Pizza Den,,Owner,adam@foxspizza.com,generic,,(830) 627-3697,foxspizza.com,1551 N Walnut Ave,New Braunfels,TX,78130,pizza restaurant,3.2,27,"national corporate/role mailbox, not the local operator"
+email,A&W Restaurant,,Owner,quality@awrestaurants.com,generic,,(830) 515-4098,awrestaurants.com,161 I 35 N Frontage Rd,New Braunfels,TX,78130,fast food restaurant,2.9,55,"national corporate/role mailbox, not the local operator"
+email,Long John Silver's | A&W,,Owner,customer.privacy@ljsilvers.com,generic,,(830) 515-4098,ljsilvers.com,161 I 35 N Frontage Rd,New Braunfels,TX,78130,fast food restaurant,3.5,685,"national corporate/role mailbox, not the local operator"
+email,Cantina del Rio,,Owner,mail@gruenetexas.com,generic,,(830) 515-1950,cantinaingruene.com,1299 Gruene Rd,New Braunfels,TX,78130,tex-mex restaurant,4.2,1456,"duplicate email, already listed under Gristmill River Restaurant & Bar"
+email,Mozie's,,Owner,donations@moxies.ca,generic,,(830) 515-1281,mozies.com,1601-A Hunter Rd,New Braunfels,TX,78130,new american restaurant,4.4,1072,"wrong entity - Moxie's Canada, wrong company"
+phone only,Jolt Drive Thru Coffee,,Owner,,,,,joltdrivethrucoffee.com,1509 N Walnut Ave,New Braunfels,TX,78130,coffee shop,4.9,251,no email and no phone - nothing to contact
+email,Cool Beans Coffee Beans,,Owner,webmaster@nbtxhz.com,generic,,(830) 660-7265,coolbeanscoffeebeans.com,708 South Business 35,New Braunfels,TX,78130,coffee shop,4.9,81,"wrong entity - web host, shared across 4 unrelated businesses"
+phone only,Elixir Coffee & Tea,,Owner,,,,,elixircoffeetx.com,1290 Rivercrest Dr,New Braunfels,TX,78130,coffee shop,4.7,90,no email and no phone - nothing to contact
+phone only,Lone Star Lounge Creekside,,Owner,,,,,thelonestarlounges.com,2055 Central Plaza #112,New Braunfels,TX,78130,bar,4.6,103,no email and no phone - nothing to contact
+email,The Watering Hole Saloon,,Owner,webmaster@nbtxhz.com,generic,,(830) 625-0045,wateringholesaloon.com,1390 McQueeney Rd,New Braunfels,TX,78130,bar,4.5,711,"wrong entity - web host, shared across 4 unrelated businesses"
+email,Billy's Ice,,Owner,webmaster@nbtxhz.com,generic,,(830) 609-9133,billysice.com,1193 Loop 337 Ramp,New Braunfels,TX,78130,bar,4.6,557,"wrong entity - web host, shared across 4 unrelated businesses"
+phone only,Lass Café & Cocktails,,Owner,,,,,lasscafe.com,993 TX-337 Loop,New Braunfels,TX,78130,bar,4.7,21,no email and no phone - nothing to contact
+email,Gruene's Last Call,,Owner,webmaster@nbtxhz.com,generic,,,grueneslastcall.com,2348 Gruene Lake Dr Suite A,New Braunfels,TX,78130,cocktail bar,4.8,82,"wrong entity - web host, shared across 4 unrelated businesses"
+phone only,Kleine Zelt,,Owner,,,,,wurstfest.com,Hinman Island Dr,New Braunfels,TX,78130,event venue,,,no email and no phone - nothing to contact
+email,the TCTX urban lodge,,Owner,vacation@skyhousecollection.com,generic,,(214) 815-7862,skyhousecollection.com,1147 N Academy Ave,New Braunfels,TX,78130,hotel,4.8,5,vacation rental
+email,Toes Up Resort,,Owner,toesupresort@gmail.com,generic,,(210) 391-9635,toesupresort.com,683 Albert St,New Braunfels,TX,78130,hotel,4.8,5,vacation rental
+email,Coratel Inn & Suites by Jasper New Braunfels IH-35 EXT 189,,Owner,implementation@jaspermails.com,generic,,,coratelinn.com,979 Interstate 35 Frontage Rd,New Braunfels,TX,78130,hotel,3,493,"wrong entity - vendor mailbox, not the hotel"
+email,Texas River Haus,,Owner,newbraunfelsescapes@gmail.com,generic,,,newbraunfelsescapes.com,1683 Kuehler Ave,New Braunfels,TX,78130,hotel,3.9,11,vacation rental
+email,WorldMark New Braunfels,,Owner,info@extraholidays.com,generic,,(830) 608-8740,extraholidays.com,1546 Gruene Rd,New Braunfels,TX,78130,resort hotel,4.7,691,"national corporate/role mailbox, not the local operator"
+email,The Bandit Golf Club Parking,,Owner,brads@foresightgolf.net,generic,,(830) 609-4665,banditgolfclub.com,"Parking lot, Long Creek Blvd",New Braunfels,TX,78130,golf club,4.6,26,parking-lot listing
+email,The Children's Courtyard on S. Walnut Avenue,,Owner,customerservice@learningcare.com,generic,,(866) 561-3412,childrenscourtyard.com,1429 S Walnut Ave,New Braunfels,TX,78130,day care center,2.7,27,"national corporate/role mailbox, not the local operator"
+email,Betty Lou Coffee Co.,,Owner,bettyloucoffeeco@gmail.com,generic,,(210) 541-2977,bettyloucoffeecotx.com,5441 FM1102,New Braunfels,TX,78132,coffee shop,4.8,24,"duplicate email, already listed under Betty Lou Coffee Co"
+email,Southern Maid New Braunfels,,Owner,information@southernmaiddonuts.com,generic,,(830) 226-7250,southernmaidnb.com,6442 FM306 Suite 1104,New Braunfels,TX,78132,donut shop,4.3,69,"national corporate/role mailbox, not the local operator"
+email,Cappuccino Monk | Donut & Coffee Trailer,,Owner,info@tuscookany.com,generic,,(210) 260-7332,cappuccino-monk.com,35982 FM3159,New Braunfels,TX,78132,donut shop,,,"wrong entity - cooking school in Italy, wrong company"
+email,Auntie Anne's,,Owner,privacy@auntieannes.com,generic,,(210) 272-0515,locations.auntieannes.com,1655 TX-46,New Braunfels,TX,78132,bakery and cake shop,3.1,14,"national corporate/role mailbox, not the local operator"
+phone only,Knolls Crossing Special Event Venue,,Owner,,,,,knollscrossing.com,7250 FM306,New Braunfels,TX,78132,event venue,5,15,no email and no phone - nothing to contact
+phone only,Camp Hideaway - Gruene,,Owner,,,,,camphideaway.com,360 Millies Ln,New Braunfels,TX,78132,hotel,4.7,49,no email and no phone - nothing to contact
+email,Cherry Street Cottage,,Owner,hello@cheriesh.com,generic,,(281) 770-9400,cherrystreettexas.com,1072 Cherry St,New Braunfels,TX,78132,hotel,5,3,vacation rental
+email,Texas Yurt Haus,,Owner,newbraunfelsescapes@gmail.com,generic,,(830) 632-5455,texasyurthaus.com,3515 Hunter Rd,New Braunfels,TX,78132,hotel,4.4,15,vacation rental
+email,Kids 'R' Kids Learning Academy of Westpointe,,Owner,monica@krkfairfield.com,generic,,(830) 856-2727,kidsrkids.com,2230 Independence Dr,New Braunfels,TX,78132,day care center,4.5,63,wrong entity - different franchise location
+email,The Goddard School of New Braunfels,,Owner,pr@goddardsystems.com,generic,,(830) 420-6700,goddardschool.com,582 Geneva St,New Braunfels,TX,78132,day care center,4.8,76,"national corporate/role mailbox, not the local operator"
+phone only,"Carla's Kitchen, TX",,Owner,,,,,carlaskitchentx.menufy.com,18501 FM306,Canyon Lake,TX,78133,restaurant,4.3,35,no email and no phone - nothing to contact
+email,Hill Country Resort Presidential Section,,Owner,complianceofficer@holidayinnclub.com,generic,,(830) 935-4355,members.holidayinnclub.com,549 April Dr,Canyon Lake,TX,78133,hotel,4.4,77,"national corporate/role mailbox, not the local operator"
+email,Vacation Canyon Lake Home Rentals,,Owner,patty@pattyhardy.com,generic,,(210) 313-1010,vacationcanyonlake.com,913 Hillcrest Forest,Canyon Lake,TX,78133,hotel,5,38,"vacation rentals, no commercial kitchen"
+email,Laird's Hideaway RV Park,,Owner,lairdshideaway@gmail.com,generic,,(512) 535-1515,lairdshideaway.com,14181 FM306,Canyon Lake,TX,78133,hotel,5,55,RV park
+phone only,High Bluff Waterfront Chalet,,Owner,,,,(830) 387-5210,1133janet.com,1133 Janet Dr,Canyon Lake,TX,78133,hotel,5,4,vacation rental
+phone only,The Container Retreat @ Canyon Lake,,Owner,,,,(832) 314-9557,containerretreatcanyonlake.lodgify.com,420 Simon Crest,Canyon Lake,TX,78133,hotel,3.8,10,vacation rental
+email,A-Tan Asian Bistro & Sushi Bar,,Owner,atanseguin@gmail.com,generic,,(830) 491-5011,atanseguin.com,320 W Nolte St,Seguin,TX,78155,sushi restaurant,4.6,553,"duplicate email, already listed under A Tan Asian Bistro & Sushi Bar"
+phone only,Burnt Bean Company,,Owner,,,,,burntbeanco.com,108 S Austin St,Seguin,TX,78155,barbecue restaurant,4.7,1406,no email and no phone - nothing to contact
+email,Krispy Krunchy Chicken,,Owner,privacy@krispykrunchy.com,generic,,(830) 379-1201,locations.krispykrunchy.com,2999 TX-123,Seguin,TX,78155,chicken restaurant,3.5,4,"national corporate/role mailbox, not the local operator"
+email,Tyson Foods IncTruck Entrance,Donnie King,Owner,donnie.king@tyson.com,personal,,(830) 379-5151,tyson.com,1200 W Kingsbury St,Seguin,TX,78155,food processing company,2.5,53,"industrial plant gate, not a kitchen"
+email,Seguin Sweet Treats,,Owner,economicdevelopment@seguintexas.gov,generic,,(830) 433-4057,seguinsweettreats.com,1109 N Austin St,Seguin,TX,78155,bakery,4.8,16,"wrong entity - City of Seguin, not the bakery"
+email,Sips & Gulps,,Owner,support@seguingazette.com,generic,,(830) 406-2235,sipsgulps.com,501 N Austin St Suite B,Seguin,TX,78155,wine bar,4.9,17,"wrong entity - local newspaper, shared across 2 businesses"
+email,BS Brewing,,Owner,support@seguingazette.com,generic,,(830) 660-8124,bsbrewingtx.com,1408 Old Lehmann Rd,Seguin,TX,78155,brewery,4.8,150,"wrong entity - local newspaper, shared across 2 businesses"
+email,Windmill Farm Winery,,Owner,info@wscwinery.com,generic,,(830) 360-4334,windmillfarmwinery.com,9111 Huber Rd,Seguin,TX,78155,winery,4.9,95,wrong entity - unrelated winery
+phone only,The Mosheim Mansion,,Owner,,,,,themosheim.com,409 N Austin St,Seguin,TX,78155,event venue,4.3,12,no email and no phone - nothing to contact
+email,Tostengard Activity Center,,Owner,admissions@tlu.edu,generic,,,tlu.edu,University St,Seguin,TX,78155,casino,3.7,3,university activity centre

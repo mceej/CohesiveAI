@@ -1,0 +1,230 @@
+[
+ {
+  "id": 10703488,
+  "created_at": "2026-09-11T21:06:27.989Z",
+  "updated_at": "2026-09-21T16:05:15.957Z",
+  "email_campaign_id": 3863612,
+  "seq_number": 1,
+  "seq_delay_details": {
+   "delayInDays": 4,
+   "delay_in_days": 4
+  },
+  "subject": "",
+  "email_body": "",
+  "sequence_variants": [
+   {
+    "id": 7629991,
+    "created_at": "2026-09-11T21:06:27.989733+00:00",
+    "updated_at": "2026-09-21T16:05:15.957399+00:00",
+    "is_deleted": false,
+    "subject": "winter salt film",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hello} {{first_name}},{{else}}{Hi|Hello} there,{{/if}}</div><div><br></div><div>Your {{#if informalIndustry}}{{informalIndustry}}{{else}}company{{/if}} came up {while I was browsing Google Maps|when I was checking Google Maps for commercial sites}.</div><div><br></div><div>Winter leaves a white salt film on concrete, and it stays there until it is washed off.</div><div><br></div><div>I am with Rolling Suds of Manchester, and washing it off helps keep entryways from pulling in moisture and flaking apart.</div><div><br></div><div>Could I stop by for a quick walkthrough and put a free estimate together?</div><div><br></div><div>{Best regards|Kind regards},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10703488,
+    "variant_label": "A",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 34,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7629992,
+    "created_at": "2026-09-11T21:06:27.989733+00:00",
+    "updated_at": "2026-09-21T16:05:15.957399+00:00",
+    "is_deleted": false,
+    "subject": "expansion joints",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi|Hey} there,{{/if}}</div><div><br></div><div>I {came across|found} your {{#if informalIndustry}}{{informalIndustry}}{{else}}building{{/if}} while looking up commercial properties {{#if informalAddress}}in {{informalAddress}}{{else}}in the area{{/if}}.</div><div><br></div><div>The expansion joints in commercial concrete fill up with weeds and dirt over time.</div><div><br></div><div>Clearing them out makes a real difference in how the concrete looks, and it is part of what we do at Rolling Suds of Manchester.</div><div><br></div><div>Could I walk the site and get a free estimate over to you?</div><div><br></div><div>{Kind regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10703488,
+    "variant_label": "B",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7629993,
+    "created_at": "2026-09-11T21:06:27.989733+00:00",
+    "updated_at": "2026-09-21T16:05:15.957399+00:00",
+    "is_deleted": false,
+    "subject": "wheel stops",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hello|Hey} {{first_name}},{{else}}{Hello|Hey} there,{{/if}}</div><div><br></div><div>Happy {{sl_day_of_week}}. I {came across|found} your {{#if informalIndustry}}{{informalIndustry}}{{else}}property{{/if}} on Google Maps and wanted to reach out.</div><div><br></div><div>Concrete wheel stops in the parking spaces get chipped and stained, and they are easy to overlook.</div><div><br></div><div>I am with Rolling Suds of Manchester, and cleaning them is a small job that helps the whole lot look cared for.</div><div><br></div><div>Would next week be a good time for a quick walkthrough and a free estimate?</div><div><br></div><div>{Best regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10703488,
+    "variant_label": "C",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   }
+  ]
+ },
+ {
+  "id": 10703489,
+  "created_at": "2026-09-11T21:06:27.989Z",
+  "updated_at": "2026-09-21T16:05:15.957Z",
+  "email_campaign_id": 3863612,
+  "seq_number": 2,
+  "seq_delay_details": {
+   "delayInDays": 8,
+   "delay_in_days": 8
+  },
+  "subject": "",
+  "email_body": "",
+  "sequence_variants": [
+   {
+    "id": 7629994,
+    "created_at": "2026-09-11T21:06:27.989733+00:00",
+    "updated_at": "2026-09-21T16:05:15.957399+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hello} {{first_name}},{{else}}{Hi|Hello} there,{{/if}}</div><div><br></div><div>Winter leaves commercial lots covered in salt and road dirt, and it shows most on the concrete.</div><div><br></div><div>Would it make sense to connect this week?</div><div><br></div><div>{Best regards|Kind regards},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10703489,
+    "variant_label": "A",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 34,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7629995,
+    "created_at": "2026-09-11T21:06:27.989733+00:00",
+    "updated_at": "2026-09-21T16:05:15.957399+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi|Hey} there,{{/if}}</div><div><br></div><div>Checking back on my earlier note. I would be glad to walk the lot and entrances with you and point out what stands out.</div><div><br></div><div>Are you available for a quick free estimate tomorrow or the day after?</div><div><br></div><div>{Kind regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10703489,
+    "variant_label": "B",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7629996,
+    "created_at": "2026-09-11T21:06:27.989733+00:00",
+    "updated_at": "2026-09-21T16:05:15.957399+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hello|Hey} {{first_name}},{{else}}{Hello|Hey} there,{{/if}}</div><div><br></div><div>Coming back to this in case now works better. Entrances, joints and parking spaces are usually where concrete shows its age first.</div><div><br></div><div>Could I stop by for a quick walkthrough and put a free estimate together?</div><div><br></div><div>{Best regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10703489,
+    "variant_label": "C",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   }
+  ]
+ },
+ {
+  "id": 10703490,
+  "created_at": "2026-09-11T21:06:27.989Z",
+  "updated_at": "2026-09-21T16:05:15.957Z",
+  "email_campaign_id": 3863612,
+  "seq_number": 3,
+  "seq_delay_details": {
+   "delayInDays": 4,
+   "delay_in_days": 4
+  },
+  "subject": "",
+  "email_body": "",
+  "sequence_variants": [
+   {
+    "id": 7629997,
+    "created_at": "2026-09-11T21:06:27.989733+00:00",
+    "updated_at": "2026-09-21T16:05:15.957399+00:00",
+    "is_deleted": false,
+    "subject": "front door concrete",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hello} {{first_name}},{{else}}{Hi|Hello} there,{{/if}}</div><div><br></div><div>Your {{#if informalIndustry}}{{informalIndustry}}{{else}}company{{/if}} {{#if informalAddress}}in {{informalAddress}}{{else}}nearby{{/if}} came up {when I was pulling a list of local businesses to reach|while I was looking at storefronts on Google Maps}.</div><div><br></div><div>The concrete right outside your door takes the most foot traffic, so it turns gray faster than anything else on the property.</div><div><br></div><div>It is also what visitors look down at on their way in.</div><div><br></div><div>Would it make sense to connect this week?</div><div><br></div><div>{Best regards|Kind regards},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10703490,
+    "variant_label": "A",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 34,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7629998,
+    "created_at": "2026-09-11T21:06:27.989733+00:00",
+    "updated_at": "2026-09-21T16:05:15.957399+00:00",
+    "is_deleted": false,
+    "subject": "showroom glass",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi|Hey} there,{{/if}}</div><div><br></div><div>I {came across|found} your {{#if informalIndustry}}{{informalIndustry}}{{else}}business{{/if}} {while I was searching Google Maps|when I was planning a route for our crew}.</div><div><br></div><div>Showroom glass and the canopies over the front line tend to get overlooked until the grime is obvious.</div><div><br></div><div>At Rolling Suds of Manchester we clean both, so the front of the lot looks sharp from the road.</div><div><br></div><div>Could I stop by for a quick walkthrough and put a free estimate together?</div><div><br></div><div>{Kind regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10703490,
+    "variant_label": "B",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7629999,
+    "created_at": "2026-09-11T21:06:27.989733+00:00",
+    "updated_at": "2026-09-21T16:05:15.957399+00:00",
+    "is_deleted": false,
+    "subject": "dumpster enclosure",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hello|Hey} {{first_name}},{{else}}{Hello|Hey} there,{{/if}}</div><div><br></div><div>Happy {{sl_day_of_week}}, {I was headed to a job|our crew was close by} and {spotted|saw} your {{#if informalIndustry}}{{informalIndustry}}{{else}}building{{/if}} {{#if informalAddress}}in {{informalAddress}}{{else}}along the way{{/if}}.</div><div><br></div><div>We get calls about dumpster enclosures more than most things.</div><div><br></div><div>Usually it is a smell drifting from the trash area, and a thorough wash of the enclosure is the fix.</div><div><br></div><div>Are you available for a quick free estimate tomorrow or the day after?</div><div><br></div><div>{Best regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10703490,
+    "variant_label": "C",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   }
+  ]
+ },
+ {
+  "id": 10703491,
+  "created_at": "2026-09-11T21:06:27.989Z",
+  "updated_at": "2026-09-21T16:05:15.957Z",
+  "email_campaign_id": 3863612,
+  "seq_number": 4,
+  "seq_delay_details": {
+   "delayInDays": 8,
+   "delay_in_days": 8
+  },
+  "subject": "",
+  "email_body": "",
+  "sequence_variants": [
+   {
+    "id": 7630000,
+    "created_at": "2026-09-11T21:06:27.989733+00:00",
+    "updated_at": "2026-09-21T16:05:15.957399+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hello} {{first_name}},{{else}}{Hi|Hello} there,{{/if}}</div><div><br></div><div>Reaching out one more time in case this is useful. If the entrance, the joints or the trash area are on your list, I would be glad to take a look.</div><div><br></div><div>Could I walk the site and get a free estimate over to you?</div><div><br></div><div>{Best regards|Kind regards},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10703491,
+    "variant_label": "A",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 34,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7630001,
+    "created_at": "2026-09-11T21:06:27.989733+00:00",
+    "updated_at": "2026-09-21T16:05:15.957399+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi|Hey} there,{{/if}}</div><div><br></div><div>Concrete tends to look a little worse after each winter it goes without a wash.</div><div><br></div><div>Would next week be a good time for a quick walkthrough and a free estimate?</div><div><br></div><div>{Kind regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10703491,
+    "variant_label": "B",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7630002,
+    "created_at": "2026-09-11T21:06:27.989733+00:00",
+    "updated_at": "2026-09-21T16:05:15.957399+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hello|Hey} {{first_name}},{{else}}{Hello|Hey} there,{{/if}}</div><div><br></div><div>I will not follow up after this one. If someone already cleans your concrete and entrances, just let me know.</div><div><br></div><div>Would it make sense to connect this week?</div><div><br></div><div>{Best regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10703491,
+    "variant_label": "C",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   }
+  ]
+ }
+]

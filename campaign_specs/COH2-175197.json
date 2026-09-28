@@ -1,0 +1,74 @@
+{
+  "_README": [
+    "Every null and every empty list is a HARD STOP - fill it from the onboarding ticket, or set skip:true for campaigns this run should not touch.",
+    "campaign_type must be one of: commercial, repm, movein_moveout, other",
+    "areas use 'City, ST' and are semicolon-joined by the script.",
+    "blocklist_niche is only read for campaign_type 'commercial'; leave null otherwise.",
+    "_campaign_id and _seen_as are hints from the ticket, not authoritative."
+  ],
+  "ticket": "COH2-175197",
+  "ticket_url": "https://linear.app/cohesiveapp/issue/COH2-175197/onboard-new-customer-legi-cleaning-services-gerald-allo-by-09172026",
+  "ticket_title": "Onboard New Customer: LeGi Cleaning Services (Gerald Allo) by 09/17/2026 - RedBird Whitelabel, send over logins to ian@redbirdleads.com and benedicto@redbirdleads.com by 09/16/2026 [7TH EXTENSION \u2014 CLOSE OUT BY 09/25/2026]",
+  "campaigns": [
+    {
+      "campaign_name": null,
+      "campaign_organization": null,
+      "campaign_type": null,
+      "areas": [],
+      "verticals": [],
+      "whitelisted_areas": [],
+      "client_excluded_industries": [],
+      "blocklist_niche": null,
+      "dedup_campaigns": [],
+      "stored_query_campaign": null,
+      "skip": false,
+      "_campaign_id": "3937397",
+      "_seen_as": "Commercial Businesses"
+    },
+    {
+      "campaign_name": null,
+      "campaign_organization": null,
+      "campaign_type": null,
+      "areas": [],
+      "verticals": [],
+      "whitelisted_areas": [],
+      "client_excluded_industries": [],
+      "blocklist_niche": null,
+      "dedup_campaigns": [],
+      "stored_query_campaign": null,
+      "skip": false,
+      "_campaign_id": "3937398",
+      "_seen_as": "Property Management & Real Estate"
+    },
+    {
+      "campaign_name": null,
+      "campaign_organization": null,
+      "campaign_type": null,
+      "areas": [],
+      "verticals": [],
+      "whitelisted_areas": [],
+      "client_excluded_industries": [],
+      "blocklist_niche": null,
+      "dedup_campaigns": [],
+      "stored_query_campaign": null,
+      "skip": false,
+      "_campaign_id": "3937400",
+      "_seen_as": "Construction"
+    },
+    {
+      "campaign_name": null,
+      "campaign_organization": null,
+      "campaign_type": null,
+      "areas": [],
+      "verticals": [],
+      "whitelisted_areas": [],
+      "client_excluded_industries": [],
+      "blocklist_niche": null,
+      "dedup_campaigns": [],
+      "stored_query_campaign": null,
+      "skip": false,
+      "_campaign_id": "3937402",
+      "_seen_as": "Medical, Schools & Childcare"
+    }
+  ]
+}

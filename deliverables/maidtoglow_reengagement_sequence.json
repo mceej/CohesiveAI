@@ -1,0 +1,112 @@
+{
+  "campaign": "Maid To Glow - Commercial (Re-engagement, non-responders)",
+  "purpose": "Valley Premier approach: separate campaign for leads who never responded, copy written to have low cosine similarity to the original sequence.",
+  "avoided_from_original": [
+    "I was in the area / noticed your location / out in the neighborhood / came across your spot",
+    "family-owned / owner-operated / trusted cleaning business",
+    "cleans for others nearby / works with others nearby",
+    "Want me to put a price together for the space? / Want me to send a price?",
+    "Wanted to check-in, as I was in the area again",
+    "the two-vending-machines analogy",
+    "Hope this finds you well"
+  ],
+  "steps": [
+    {
+      "seq_number": 1,
+      "delay_in_days": 1,
+      "variants": [
+        {
+          "label": "A",
+          "archetype": "frequency-led",
+          "subject": "{how often|cleaning schedule|nights per week}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey,|Hello,}{{/if}}<br><br>{How many nights a week does your space get cleaned right now?|What does your cleaning schedule look like - nightly, or a couple of nights a week?|Is your space cleaned nightly or a few times a week?}<br><br>{Most places we take on were on the wrong frequency.|A lot of what we pick up was mis-scheduled.|Most spaces we take over were over- or under-serviced.} {Paying for five nights and needing three, or the reverse.|Wrong frequency for the actual traffic in the building.|It rarely matched how busy the place was.}<br><br>{Happy to tell you what we'd suggest for a space your size.|I can tell you what frequency would actually fit.|Worth a quick sanity check if you're not sure.}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>Maid To Glow"
+        },
+        {
+          "label": "B",
+          "archetype": "scope / what's-included led",
+          "subject": "{what's included|scope question|restrooms and floors}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey there,|Hello,}{{/if}}<br><br>{Does your current cleaning cover restrooms, break room, floors and trash - or just the basics?|What's actually in scope with your current cleaner?|Is the break room and the restrooms part of your current scope, or just trash and vacuuming?}<br><br>{The gap we usually find is restrooms and break rooms.|Break rooms and restrooms are what gets left out.|Those two rooms are where complaints come from.} {They get skipped, and they're the two people notice.|They're the first things cut from a cheap scope.}<br><br>{I can send you what a full scope looks like if you want to compare.|Happy to send our scope list so you can see the difference.|Want to see what we'd include?}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>Maid To Glow"
+        },
+        {
+          "label": "C",
+          "archetype": "reliability / walked-off",
+          "subject": "{if your cleaner stopped showing|reliability|no-shows}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey,|Hello,}{{/if}}<br><br>{Has your cleaning crew ever just stopped turning up?|Ever had a cleaner go quiet on you mid-contract?|Had a crew stop showing without warning?}<br><br>{That's the most common reason a building calls us.|It's the number one reason we get called.|That's most of our inbound.} {Usually a one-person operation that took on too much.|Almost always an operator who overcommitted.|Somebody's crew vanished and nobody answered the phone.}<br><br>{We're set up with cover so a call-out doesn't mean a missed night.|We run cover shifts, so someone calling in sick doesn't mean your building gets skipped.|We staff for absence, which is the whole point.}<br><br>{Worth having a second option lined up.|Not a bad thing to have a backup on file.}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>Maid To Glow"
+        },
+        {
+          "label": "D",
+          "archetype": "access / after-hours logistics",
+          "subject": "{after hours access|who locks up|alarm codes}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey,|Hello,}{{/if}}<br><br>{Who handles lock-up and alarm codes for your cleaning crew?|How does your cleaner get in after hours - keys, code, or somebody waits?|Does someone have to stay back to let the cleaners in?}<br><br>{Sounds small, but it's why buildings stay with a crew they dislike.|That's often what keeps a building with a cleaner they've outgrown.|Access is the friction that stops people switching.} {Swapping means re-doing keys and codes.|Changing over means sorting access again.}<br><br>{We sort keys, codes and insurance paperwork before the first night, so it's not your problem.|We handle the access and insurance side before we start.}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>Maid To Glow"
+        },
+        {
+          "label": "E",
+          "archetype": "consumables / supplies",
+          "subject": "{who buys the paper towels|supplies|consumables}",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey|Hello} {{first_name}},{{else}}{Hi,|Hey,|Hello,}{{/if}}<br><br>{Are you buying your own paper towels, soap and liners, or does your cleaner supply them?|Who covers consumables at your place - you or the cleaning company?|Does your cleaner bring supplies, or are you ordering them yourself?}<br><br>{Most buildings are paying for both separately without realising it adds up to a line item of its own.|It's usually a hidden cost - the cleaning invoice looks cheap and the supply orders sit somewhere else.|Split across two invoices it's easy to miss what it actually costs.}<br><br>{We include consumables, so it's one number.|We roll supplies in, so there's one invoice rather than two.}<br><br>{Want me to work out what that looks like for your space?|Happy to break that down for your square footage.}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>Maid To Glow"
+        }
+      ]
+    },
+    {
+      "seq_number": 2,
+      "delay_in_days": 4,
+      "same_thread": true,
+      "variants": [
+        {
+          "label": "A",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Bumping this once.|Following up on the note below.|Coming back to this.}<br><br>{Simplest version - send square footage and nights per week.|If it's easier, just send the size and the nights.} {I'll come back with numbers.|I'll do the rest.}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        },
+        {
+          "label": "B",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Are you locked into a contract at the moment?|Under agreement with someone right now?|Is there a contract running?}<br><br>{If so, tell me roughly when it ends and I'll come back nearer the time rather than pestering you now.|If yes, give me a month and I'll circle back then.}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        },
+        {
+          "label": "C",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Is cleaning even your call, or should I be talking to someone else?|Am I in the right inbox for this?|Does this sit with you or with facilities?}<br><br>{If it's someone else, send me a name and I'll stop filling your inbox.|Point me at the right person and I'll leave you alone.}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        }
+      ]
+    },
+    {
+      "seq_number": 3,
+      "delay_in_days": 6,
+      "same_thread": true,
+      "variants": [
+        {
+          "label": "A",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Different offer - want us to do one night so you can judge the work instead of the pitch?|Easier route: we clean once, you look at it in the morning, and you decide.|Might be simpler to just do a single night and let the result speak.}<br><br>{No commitment either way.|Nothing signed, nothing owed.}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        },
+        {
+          "label": "B",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Open to a ten-minute walkthrough?|Worth me walking the space for ten minutes?|Happy to walk through and see it properly.}<br><br>{Seeing the space is the difference between a guess and a real number.|I'd rather give you an accurate figure than an estimate off square footage.}<br><br>{What mornings are you around?|When suits?}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        },
+        {
+          "label": "C",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Straight question - is it cost?|Is the number the sticking point?|Is this a budget thing?}<br><br>{Tell me what you pay now and I'll say if we can beat it.|Send your current rate and I'll be straight about it.} {If we can't, I'll say so.|If it isn't worth moving, I'll tell you.}<br><br>{Thanks,|Best,}<br>%sender-firstname%"
+        }
+      ]
+    },
+    {
+      "seq_number": 4,
+      "delay_in_days": 7,
+      "same_thread": true,
+      "variants": [
+        {
+          "label": "A",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{I'll stop here.|Last one from me.|Closing this out.}<br><br>{If your cleaning arrangement changes, reply to this and I'll pick it straight back up.|Keep this in the inbox - if it changes, one reply is enough.}<br><br>{Thanks,|Best,|All the best,}<br>%sender-firstname%<br>%sender-name%<br>Maid To Glow"
+        },
+        {
+          "label": "B",
+          "subject": "",
+          "email_body": "{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi,|Hey,}{{/if}}<br><br>{Should I try again in a few months, or drop it entirely?|Worth a note later in the year, or leave it?}<br><br>{Either answer is fine.|Whichever it is, no problem.}<br><br>{Thanks,|Best,}<br>%sender-firstname%<br>%sender-name%<br>Maid To Glow"
+        }
+      ]
+    }
+  ]
+}

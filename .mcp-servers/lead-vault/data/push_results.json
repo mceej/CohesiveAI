@@ -1,0 +1,73 @@
+{
+  "executed": false,
+  "total": 179,
+  "results": [
+    {
+      "ticket": "COH2-172821",
+      "client": "W&S Quality Cleaning Service (Wica Victoriana da Silva) — Modern Edge whitelabel",
+      "pushed": 90,
+      "attempted": 90,
+      "targets": 2
+    },
+    {
+      "ticket": "COH2-173075",
+      "client": "Anago Miami & Anago St. Louis (Modern Edge)",
+      "pushed": 63,
+      "attempted": 63,
+      "targets": 10
+    },
+    {
+      "ticket": "COH2-173083",
+      "client": "Master Seal Craft (Emman Limos)",
+      "pushed": 12,
+      "attempted": 12,
+      "targets": 4
+    },
+    {
+      "ticket": "COH2-167747",
+      "client": "Task Force Cleaning",
+      "pushed": 4,
+      "attempted": 4,
+      "targets": 1
+    },
+    {
+      "ticket": "COH2-173349",
+      "client": "Rolling Suds of San Diego - La Jolla (Jane Tann)",
+      "pushed": 4,
+      "attempted": 4,
+      "targets": 2
+    },
+    {
+      "ticket": "COH2-173347",
+      "client": "Stratus Clean (Steve Turner)",
+      "pushed": 3,
+      "attempted": 3,
+      "targets": 1
+    },
+    {
+      "ticket": "COH2-171248",
+      "client": "Allred HVAC and Electrical + all HVAC customers",
+      "pushed": 3,
+      "attempted": 3,
+      "targets": 3
+    },
+    {
+      "ticket": "COH2-172119",
+      "pushed": 0,
+      "targets": 0,
+      "note": "no vertical-aligned campaign"
+    },
+    {
+      "ticket": "COH2-171824",
+      "pushed": 0,
+      "targets": 0,
+      "note": "no vertical-aligned campaign"
+    },
+    {
+      "ticket": "COH2-171873",
+      "pushed": 0,
+      "targets": 0,
+      "note": "no campaign matches \"we tidy toledo\""
+    }
+  ]
+}

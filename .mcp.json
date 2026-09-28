@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "linear-john": {
+      "command": "node",
+      "args": [
+        "/Users/johncarlomorre/Desktop/Clode COHAI/.mcp-servers/linear-john/node_modules/linear-mcp-server/build/index.js"
+      ],
+      "env": {
+        "LINEAR_API_KEY": "${LINEAR_API_KEY}"
+      }
+    },
+    "lead-vault": {
+      "command": "node",
+      "args": [
+        "--experimental-sqlite",
+        "/Users/johncarlomorre/Desktop/Clode COHAI/.mcp-servers/lead-vault/src/index.js"
+      ]
+    },
+    "obsidian-cohai": {
+      "command": "node",
+      "args": [
+        "/Users/johncarlomorre/Desktop/Clode COHAI/.mcp-servers/obsidian-cohai/src/index.js"
+      ],
+      "env": {
+        "OBSIDIAN_COHAI_ROOT": "/Users/johncarlomorre/Documents/Obsidian Vault/COHAI"
+      }
+    }
+  }
+}

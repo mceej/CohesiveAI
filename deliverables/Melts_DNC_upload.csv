@@ -1,0 +1,20 @@
+client,company,contact_name,email,domain,block_type,block_value,notes
+Melts (Sam Bregman),Medi Mate,dscardina (primary),dscardina@medi-mate.com,medi-mate.com,domain,medi-mate.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Medi Mate,Orders / Support,orders@medi-mate.com,medi-mate.com,domain,medi-mate.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Medi Mate,Orders / Support,support@medi-mate.com,medi-mate.com,domain,medi-mate.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Modern Aminos,Admin,admin@modernaminos.com,modernaminos.com,domain,modernaminos.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Simple Peptides,Rebeka (primary),Rebeka@simplepeptide.com,simplepeptide.com,domain,simplepeptide.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Simple Peptides,Melissa,melissa@simplepeptide.com,simplepeptide.com,domain,simplepeptide.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Simple Peptides,Alex,alex@simplepeptide.com,simplepeptide.com,domain,simplepeptide.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Simple Peptides,Mario,mario@simplepeptide.com,simplepeptide.com,domain,simplepeptide.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Simple Peptides,Francis,francis@simplepeptide.com,simplepeptide.com,domain,simplepeptide.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Simple Peptides,Autumn,autumn@simplepeptide.com,simplepeptide.com,domain,simplepeptide.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Alpha Omega Peptides,Carissa,carissa@alphaomegapeptide.com,alphaomegapeptide.com,domain,alphaomegapeptide.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Alpha Omega Peptides,Support,support@alphaomegapeptide.com,alphaomegapeptide.com,domain,alphaomegapeptide.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),CrossFit Shokunin,Joe (Owner & Coach),staff@crossfitshokunin.com,crossfitshokunin.com,domain,crossfitshokunin.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),SoWal Pharmacy,Brian & Sonia Petrucci,sowalpharmacy@gmail.com,gmail.com,email,sowalpharmacy@gmail.com,"FREEMAIL - block this exact address ONLY, never the domain"
+Melts (Sam Bregman),Prime Health Associates,Dr. Kevin White,kevinmd@primehealthassociates.com,primehealthassociates.com,domain,primehealthassociates.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Prime Health Associates,Jan (staff),jan@primehealthassociates.com,primehealthassociates.com,domain,primehealthassociates.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Hammer Institute,Dr. Eli Hammer,elihammermd@hammerinstitute.com,hammerinstitute.com,domain,hammerinstitute.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),Hammer Institute,Barb Alexander,BarbAlexander@hammerinstitute.com,hammerinstitute.com,domain,hammerinstitute.com,existing wholesale customer - safe to block at domain level
+Melts (Sam Bregman),PWR Livewell (Dr. Neely),Dr. Micole Neely,drmneely@pwrlivewell.com,pwrlivewell.com,domain,pwrlivewell.com,existing wholesale customer - safe to block at domain level

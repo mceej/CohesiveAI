@@ -1,0 +1,116 @@
+{
+  "_note": "Verticals flagged for scrape across John's in-progress Linear tickets, mapped to lead-vault taxonomy slugs. Source of truth is the Linear ticket; this file records the mapping used for the vault import on 2026-07-30.",
+  "generated": "2026-07-30",
+  "tickets": [
+    {
+      "id": "COH2-172119",
+      "client": "Bliss Cleaning (Eric Ruiz) — Local Comets whitelabel",
+      "flag": "explicit: title says Scrape and onboard",
+      "verticals_requested": ["dental offices", "law offices", "warehouses", "church cleaning"],
+      "slugs": ["medical_dental", "legal", "trucking_logistics", "religious"],
+      "geo": { "states": ["UT"], "note": "Salt Lake, Utah, Davis, Summit/Tooele counties" },
+      "exclude": ["residential"]
+    },
+    {
+      "id": "COH2-172821",
+      "client": "W&S Quality Cleaning Service (Wica Victoriana da Silva) — Modern Edge whitelabel",
+      "flag": "explicit: title says Scrape and onboard",
+      "verticals_requested": ["property management companies", "medical/dental offices", "office buildings", "law/accounting firms", "private schools", "commercial buildings"],
+      "slugs": ["re_pm", "medical_dental", "commercial_general", "legal", "finance_accounting", "education"],
+      "geo": {
+        "states": ["NY"],
+        "note": "Manhattan / Long Island / Westchester / Queens / Bronx — explicit ZIP list in ticket",
+        "zips": [
+          "10003", "10004", "10005", "10006", "10007", "10010", "10011", "10014", "10016", "10017",
+          "10018", "10019", "10020", "10022", "10036", "10038",
+          "11501", "11530", "11553", "11568", "11747", "11753", "11788", "11797",
+          "10523", "10538", "10543", "10580", "10583", "10591", "10601", "10603", "10605", "10606",
+          "10701", "10702", "10704", "10705", "10709", "10710", "10801", "10805",
+          "11101", "11102", "11103", "11109", "11354", "11355", "11360", "11361", "11365", "11375",
+          "11432", "11433", "11435",
+          "10461", "10462", "10463", "10465", "10471"
+        ]
+      },
+      "exclude": ["residential", "home cleaning", "maid service", "food truck", "restaurant", "bar", "salon", "spa", "studio", "supermarket", "deli"]
+    },
+    {
+      "id": "COH2-167747",
+      "client": "Task Force Cleaning",
+      "flag": "explicit: description says scrape more before unpausing",
+      "verticals_requested": ["(unspecified — replenish existing targeting)"],
+      "slugs": ["cleaning", "commercial_general"],
+      "geo": { "states": [], "note": "not specified in ticket" }
+    },
+    {
+      "id": "COH2-173349",
+      "client": "Rolling Suds of San Diego - La Jolla (Jane Tann)",
+      "flag": "new verticals to add + new RE/PM/HOA campaign",
+      "verticals_requested": ["private schools", "universities", "public schools", "government facilities", "apartments", "hotels", "inns", "motels", "senior living", "churches", "gyms", "playgrounds", "daycare", "vet clinics", "dental clinics", "RE/PM/HOA"],
+      "slugs": ["education", "government", "re_pm", "hospitality", "senior_living", "religious", "fitness", "medical_dental"],
+      "geo": { "states": ["CA"], "note": "San Diego / La Jolla" },
+      "canonical_list_ref": "COH2-172716 (Kevin's standing vertical request for cleaning companies)"
+    },
+    {
+      "id": "COH2-173347",
+      "client": "Stratus Clean (Steve Turner)",
+      "flag": "new verticals to add",
+      "verticals_requested": ["small/medium offices", "medical", "legal", "warehouses"],
+      "slugs": ["commercial_general", "medical_dental", "legal", "trucking_logistics"],
+      "geo": { "states": [], "note": "existing territory" },
+      "exclude": ["hotels", "apartments", "schools", "universities", "government facilities"],
+      "exclude_slugs": ["hospitality", "re_pm", "education", "government"]
+    },
+    {
+      "id": "COH2-173083",
+      "client": "Master Seal Craft (Emman Limos)",
+      "flag": "territory switch Sacramento -> Stockton, same industries",
+      "verticals_requested": ["restaurants", "convenience stores", "grocery stores"],
+      "slugs": ["restaurant_food", "retail"],
+      "geo": {
+        "states": ["CA"],
+        "note": "Stockton area — client-supplied ZIPs",
+        "zips": ["95202", "95203", "95204", "95205", "95206", "95207", "95209", "95210", "95212", "95215", "95219", "95220", "95231", "95240", "95242", "95258", "95304", "95330", "95336", "95337", "95366", "95376", "95377", "95391", "95632"]
+      },
+      "priority": "Urgent"
+    },
+    {
+      "id": "COH2-171248",
+      "client": "Allred HVAC and Electrical + all HVAC customers",
+      "flag": "new maintenance campaigns for two verticals",
+      "verticals_requested": ["commercial", "RE/PM"],
+      "slugs": ["commercial_general", "re_pm"],
+      "geo": { "states": [], "note": "all HVAC customers — multi-territory" },
+      "priority": "Urgent"
+    },
+    {
+      "id": "COH2-171824",
+      "client": "Rolling Suds of Greensboro - Winston-Salem (Amy & Mark Reeder)",
+      "flag": "new hood vent cleaning campaign — restaurant/food targeting",
+      "verticals_requested": ["restaurants / commercial kitchens (hood vent)"],
+      "slugs": ["restaurant_food", "hospitality"],
+      "geo": { "states": ["NC"], "note": "Greensboro / Winston-Salem" }
+    },
+    {
+      "id": "COH2-173075",
+      "client": "Anago Miami & Anago St. Louis (Modern Edge)",
+      "flag": "new subcontracting campaign per location",
+      "verticals_requested": ["cleaning subcontractors"],
+      "slugs": ["cleaning", "commercial_general"],
+      "geo": { "states": ["FL", "MO"], "note": "Miami and St. Louis" }
+    },
+    {
+      "id": "COH2-171873",
+      "client": "We Tidy Toledo (Zachary Gill)",
+      "flag": "suspected contact-pool exhaustion — replenishment candidate, not an explicit scrape order",
+      "verticals_requested": ["(existing targeting)"],
+      "slugs": ["commercial_general", "cleaning"],
+      "geo": { "states": ["OH"], "note": "Toledo" }
+    }
+  ],
+  "union_slugs": [
+    "commercial_general", "medical_dental", "re_pm", "education", "government",
+    "hospitality", "senior_living", "religious", "fitness", "legal",
+    "finance_accounting", "trucking_logistics", "restaurant_food", "retail",
+    "cleaning", "hvac", "automotive", "painting", "construction"
+  ]
+}

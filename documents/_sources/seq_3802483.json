@@ -1,0 +1,230 @@
+[
+ {
+  "id": 10702088,
+  "created_at": "2026-09-11T19:57:54.708Z",
+  "updated_at": "2026-09-21T16:05:13.120Z",
+  "email_campaign_id": 3802483,
+  "seq_number": 1,
+  "seq_delay_details": {
+   "delayInDays": 4,
+   "delay_in_days": 4
+  },
+  "subject": "",
+  "email_body": "",
+  "sequence_variants": [
+   {
+    "id": 7627317,
+    "created_at": "2026-09-11T19:57:54.708419+00:00",
+    "updated_at": "2026-09-21T16:05:13.120717+00:00",
+    "is_deleted": false,
+    "subject": "building exterior",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hello} {{first_name}},{{else}}{Hi|Hello} there,{{/if}}</div><div><br></div><div>Your {{#if informalIndustry}}{{informalIndustry}}{{else}}property{{/if}} came up {while I was looking on Google Maps|when I was going through Google Maps for buildings nearby}.</div><div><br></div><div>I am with Rolling Suds of Manchester, and we power wash commercial buildings, from siding and brick to walkways and entrances.</div><div><br></div><div>One spot that rarely gets cleaned is the housing around the electrical intake, and the buildup there is easy to see from the street.</div><div><br></div><div>Could I stop by for a quick walkthrough and put a free estimate together?</div><div><br></div><div>{Best regards|Kind regards},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10702088,
+    "variant_label": "A",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 34,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7627318,
+    "created_at": "2026-09-11T19:57:54.708419+00:00",
+    "updated_at": "2026-09-21T16:05:13.120717+00:00",
+    "is_deleted": false,
+    "subject": "utility cabinets",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi|Hey} there,{{/if}}</div><div><br></div><div>I {came across|found} your {{#if informalIndustry}}{{informalIndustry}}{{else}}building{{/if}} on Google Maps and wanted to reach out.</div><div><br></div><div>The utility and meter cabinets along the side of a building pick up road dirt all year, and they tend to get skipped when the rest is cleaned.</div><div><br></div><div>We take care of them as part of a regular exterior wash at Rolling Suds of Manchester.</div><div><br></div><div>Could I walk the site and get a free estimate over to you?</div><div><br></div><div>{Kind regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10702088,
+    "variant_label": "B",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7627319,
+    "created_at": "2026-09-11T19:57:54.708419+00:00",
+    "updated_at": "2026-09-21T16:05:13.120717+00:00",
+    "is_deleted": false,
+    "subject": "steel tanks",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hello|Hey} {{first_name}},{{else}}{Hello|Hey} there,{{/if}}</div><div><br></div><div>Happy {{sl_day_of_week}}. I {came across|found} your {{#if informalIndustry}}{{informalIndustry}}{{else}}property{{/if}} {{#if informalAddress}}in {{informalAddress}}{{else}}nearby{{/if}} on Google Maps and wanted to reach out.</div><div><br></div><div>Tanks and other upright steel start to streak and stain long before anyone thinks to have them washed.</div><div><br></div><div>I am with Rolling Suds of Manchester, and a proper wash brings them back without harming the finish.</div><div><br></div><div>Would next week be a good time for a quick walkthrough and a free estimate?</div><div><br></div><div>{Best regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10702088,
+    "variant_label": "C",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   }
+  ]
+ },
+ {
+  "id": 10702089,
+  "created_at": "2026-09-11T19:57:54.708Z",
+  "updated_at": "2026-09-21T16:05:13.120Z",
+  "email_campaign_id": 3802483,
+  "seq_number": 2,
+  "seq_delay_details": {
+   "delayInDays": 8,
+   "delay_in_days": 8
+  },
+  "subject": "",
+  "email_body": "",
+  "sequence_variants": [
+   {
+    "id": 7627320,
+    "created_at": "2026-09-11T19:57:54.708419+00:00",
+    "updated_at": "2026-09-21T16:05:13.120717+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hello} {{first_name}},{{else}}{Hi|Hello} there,{{/if}}</div><div><br></div><div>We can wash the outside of your building around tenant hours, and most properties are done in one visit.</div><div><br></div><div>Would it make sense to connect this week?</div><div><br></div><div>{Best regards|Kind regards},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10702089,
+    "variant_label": "A",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 34,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7627321,
+    "created_at": "2026-09-11T19:57:54.708419+00:00",
+    "updated_at": "2026-09-21T16:05:13.120717+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi|Hey} there,{{/if}}</div><div><br></div><div>Coming back to this in case the timing is better now. Whether you want a one time wash or a regular schedule, I can price it either way.</div><div><br></div><div>Are you available for a quick free estimate tomorrow or the day after?</div><div><br></div><div>{Kind regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10702089,
+    "variant_label": "B",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7627322,
+    "created_at": "2026-09-11T19:57:54.708419+00:00",
+    "updated_at": "2026-09-21T16:05:13.120717+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hello|Hey} {{first_name}},{{else}}{Hello|Hey} there,{{/if}}</div><div><br></div><div>Checking back on the note below. We bring our own water and equipment, so nothing is needed from your team on the day.</div><div><br></div><div>Could I walk the site and get a free estimate over to you?</div><div><br></div><div>{Best regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10702089,
+    "variant_label": "C",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   }
+  ]
+ },
+ {
+  "id": 10702090,
+  "created_at": "2026-09-11T19:57:54.708Z",
+  "updated_at": "2026-09-21T16:05:13.120Z",
+  "email_campaign_id": 3802483,
+  "seq_number": 3,
+  "seq_delay_details": {
+   "delayInDays": 4,
+   "delay_in_days": 4
+  },
+  "subject": "",
+  "email_body": "",
+  "sequence_variants": [
+   {
+    "id": 7627323,
+    "created_at": "2026-09-11T19:57:54.708419+00:00",
+    "updated_at": "2026-09-21T16:05:13.120717+00:00",
+    "is_deleted": false,
+    "subject": "walkways and entrances",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hello} {{first_name}},{{else}}{Hi|Hello} there,{{/if}}</div><div><br></div><div>Your {{#if informalIndustry}}{{informalIndustry}}{{else}}building{{/if}} {{#if informalAddress}}in {{informalAddress}}{{else}}nearby{{/if}} came up {when I was pulling a list of commercial properties|while I was looking at buildings on Google Maps}.</div><div><br></div><div>Walkways and entrances get the most foot traffic, so gum and staining along the edges show up there first.</div><div><br></div><div>We clean those areas regularly for property managers around Manchester.</div><div><br></div><div>Could I stop by for a quick walkthrough and put a free estimate together?</div><div><br></div><div>{Best regards|Kind regards},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10702090,
+    "variant_label": "A",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 34,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7627324,
+    "created_at": "2026-09-11T19:57:54.708419+00:00",
+    "updated_at": "2026-09-21T16:05:13.120717+00:00",
+    "is_deleted": false,
+    "subject": "service area gates",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi|Hey} there,{{/if}}</div><div><br></div><div>I {found|came across} your {{#if informalIndustry}}{{informalIndustry}}{{else}}property{{/if}} while looking up businesses {{#if informalAddress}}in {{informalAddress}}{{else}}in our service area{{/if}}.</div><div><br></div><div>The gates into a service area sit right next to the traffic and the bins, so grime and rust marks build up faster there than anywhere else on site.</div><div><br></div><div>I am with Rolling Suds of Manchester, and it is one of the things property managers ask us about most.</div><div><br></div><div>Would it make sense to connect this week?</div><div><br></div><div>{Kind regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10702090,
+    "variant_label": "B",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7627325,
+    "created_at": "2026-09-11T19:57:54.708419+00:00",
+    "updated_at": "2026-09-21T16:05:13.120717+00:00",
+    "is_deleted": false,
+    "subject": "below the windows",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hello|Hey} {{first_name}},{{else}}{Hello|Hey} there,{{/if}}</div><div><br></div><div>Happy {{sl_day_of_week}}. Your {{#if informalIndustry}}{{informalIndustry}}{{else}}building{{/if}} came up when I was searching Google Maps for businesses {{#if informalAddress}}in {{informalAddress}}{{else}}in our area{{/if}}.</div><div><br></div><div>On most storefronts, the panel below the display windows has never been washed, and it stands out next to clean glass.</div><div><br></div><div>It is a quick job for us at Rolling Suds of Manchester, and the whole front of the building looks better for it.</div><div><br></div><div>Are you available for a quick free estimate tomorrow or the day after?</div><div><br></div><div>{Best regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10702090,
+    "variant_label": "C",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   }
+  ]
+ },
+ {
+  "id": 10702091,
+  "created_at": "2026-09-11T19:57:54.708Z",
+  "updated_at": "2026-09-21T16:05:13.120Z",
+  "email_campaign_id": 3802483,
+  "seq_number": 4,
+  "seq_delay_details": {
+   "delayInDays": 8,
+   "delay_in_days": 8
+  },
+  "subject": "",
+  "email_body": "",
+  "sequence_variants": [
+   {
+    "id": 7627326,
+    "created_at": "2026-09-11T19:57:54.708419+00:00",
+    "updated_at": "2026-09-21T16:05:13.120717+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hello} {{first_name}},{{else}}{Hi|Hello} there,{{/if}}</div><div><br></div><div>I am happy to look at one building or every property you manage, whichever is easier.</div><div><br></div><div>Would next week be a good time for a quick walkthrough and a free estimate?</div><div><br></div><div>{Best regards|Kind regards},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10702091,
+    "variant_label": "A",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 34,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7627327,
+    "created_at": "2026-09-11T19:57:54.708419+00:00",
+    "updated_at": "2026-09-21T16:05:13.120717+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}},{{else}}{Hi|Hey} there,{{/if}}</div><div><br></div><div>Coming back to this in case it is a better time. Spring and fall are busy for us, so it helps to get a date on the calendar early.</div><div><br></div><div>Could I stop by for a quick walkthrough and put a free estimate together?</div><div><br></div><div>{Kind regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10702091,
+    "variant_label": "B",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7627328,
+    "created_at": "2026-09-11T19:57:54.708419+00:00",
+    "updated_at": "2026-09-21T16:05:13.120717+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hello|Hey} {{first_name}},{{else}}{Hello|Hey} there,{{/if}}</div><div><br></div><div>If exterior washing is already handled, just say so and I will leave it there.</div><div><br></div><div>Would it make sense to connect this week?</div><div><br></div><div>{Best regards|Best},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Manchester</div>",
+    "email_campaign_seq_id": 10702091,
+    "variant_label": "C",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": 33,
+    "year": 2024,
+    "user_id": 21050
+   }
+  ]
+ }
+]

@@ -1,0 +1,5 @@
+email,first_name,last_name,company_name,website,phone,city,state,zip,location_raw,vertical,industry_raw
+info@chalfontborough.com,Rosa,Jimenez,Chalfont Tavern Pizza & Restaurant,chalfonttavern.com,12158225445,Chalfont,PA,18914,"4 N Main St, Chalfont, PA 18914, United States",restaurant_food,pizza delivery
+boxmktg@yahoo.com,,,Basilico's Pizza,basilicopizza.net,(215) 453-1000,Perkasie,PA,18944,"2301 N 5th St, Perkasie, PA 18944",restaurant_food,pizza restaurant
+contact@hgcoalfiredpizza.com,Hector,Guerra,HG Coal Fired Pizza (Warrington),hgwarringtonpizza.com,1 215-343-4550,Warrington,PA,18976,"626 Easton Rd, Warrington, PA 18976, United States",restaurant_food,pizza restaurant
+anticapizzainfo@gmail.com,,,Antica Pizza Co.,anticapizzaco.com,(267) 489-3021,Warrington,PA,18976,"116 Easton Rd, Warrington, PA 18976",restaurant_food,italian restaurant

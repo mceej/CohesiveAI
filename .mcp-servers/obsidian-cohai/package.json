@@ -1,0 +1,16 @@
+{
+  "name": "obsidian-cohai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server exposing the COHAI folder of the local Obsidian vault as readable/writable notes.",
+  "bin": { "obsidian-cohai": "src/index.js" },
+  "scripts": {
+    "start": "node src/index.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  }
+}

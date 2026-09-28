@@ -1,0 +1,72 @@
+email,first_name,last_name,company_name,website,phone,city,state,zip,location_raw,vertical,industry_raw
+corporate@superchix.com,,,Super Chix,superchix.com,(205) 538-5217,Hoover,AL,35244,"1024 Marble Ter Suite 102, Hoover, AL 35244",restaurant_food,chicken restaurant
+info@plazaresortclub.com,,,Plaza 550,theplaza550.com,,Phoenix,AZ,85012,"550 E Earll Dr #27, Phoenix, AZ 85012",re_pm,apartment rental agency
+eat@pizzafactory.biz,,,Pizza Factory,pizzafactory.com,(714) 853-5922,Anaheim,CA,92805,"1131 W Lincoln Ave Unit130, Anaheim, CA 92805",restaurant_food,pizza restaurant
+support@drivepos.us,,,CH Cafe & Grill,chcafe.hrpos.heartland.us,+1 916-721-0670,Citrus Heights,CA,95610,"6215 Sunrise Blvd, Citrus Heights, CA 95610, United States",restaurant_food,american restaurant
+info@discoverymgt.com,,,Coastal Heights Senior Living,coastalheightsseniorliving.com,19496466300,Costa Mesa,CA,92627,"2283 Fairview Rd, Costa Mesa, CA 92627, United States",senior_living,retirement village
+crazydshotchicken@gmail.com,,,Crazy D’s Hot Chicken,crazydshotchicken.com,15307465066,Davis,CA,95616,"219 G St, Davis, CA 95616, United States",restaurant_food,restaurant
+ap@skipolinis.net,Kent,Ipsen,Skipolini's Pizza,skipolinispizza.com,19163558555,Folsom,CA,95630,"191 Blue Ravine Rd, Folsom, CA 95630",restaurant_food,italian restaurant
+jamie.danforth@carrington.edu,Jamie,Danforth,Carrington College Fresno,carrington.edu,15593885999,Fresno,CA,93710,"295 E Sierra Ave, Fresno, CA 93710, United States",education,college
+cbritt@mountainmikespizza.com,Chris,Britt,Mountain Mike's Pizza,mountainmikespizza.com,15592770777,Fresno,CA,93711,"3842 W Shaw Ave, Fresno, CA 93711, United States",restaurant_food,pizza restaurant
+aortega2020@hotmail.com,,,,El Paisano Services,,Gardena,CA,,"HVAC Contractor in 90248, Gardena, CA",restaurant_food,el-ps.com
+burritobanditosparks@gmail.com,,,Burrito Bandito,tryburritobandito.com,(657) 837-5898,Huntington Beach,CA,92647,"17801 Sampson Ln STE 1, Huntington Beach, CA 92647",restaurant_food,delivery restaurant
+divadebscupcakery@gmail.com,Debra,Muniz,Diva Deb's Cupcakery,divadebscupcakery.com,19497691872,Irvine,CA,92620,"180 Great Lawn, Irvine, CA 92620, United States",restaurant_food,bakery
+clubbaja@kahalamgmt.com,,,Baja Fresh,bajafresh.com,1 310-659-9500,Los Angeles,CA,90048,"8495 W 3rd St Suite C, Los Angeles, CA 90048, United States",restaurant_food,mexican restaurant
+shila@squeezein.com,Shila,Morris,Squeeze In,squeezein.com,(209) 846-0719,Modesto,CA,95355,"3020 Floyd Ave #101, Modesto, CA 95355",restaurant_food,restaurant
+catering@puertoricanstreetcuisine.com,Eric,Rivera,Puerto Rican Street Cuisine,puertoricanstreetcuisine.com,15106032906,Oakland,CA,94606,"1430 23rd Ave, Oakland, CA 94606, United States",restaurant_food,restaurant
+jed@firetrailpizza.com,Jed,Tukman,Firetrail Pizza,firetrailpizza.com,(707) 720-3410,Petaluma,CA,94952,"20 Grey St, Petaluma, CA 94952",restaurant_food,pizza restaurant
+krissy@firetrailpizza.com,Krissy,Tukman,Firetrail Pizza,firetrailpizza.com,(707) 720-3410,Petaluma,CA,94952,"20 Grey St, Petaluma, CA 94952",restaurant_food,pizza restaurant
+jgoodhouse@bhdtigard.com,Troy,Feist,Beach Hut Deli,beachhutdeli.com,1 530-748-2211,Placerville,CA,95667,"1440 Broadway, Placerville, CA 95667, United States",restaurant_food,restaurant
+franchises@jimboystacos.com,Joel,Perez,Jimboy's Tacos,jimboystacos.com,(916) 652-5300,Rocklin,CA,95677,"5410 Crossings Dr Suite 101, Rocklin, CA 95677",restaurant_food,mexican restaurant
+coco11street@gmail.com,,,The Coconut On T,thecoconuttogo.com,(916) 822-4665,Sacramento,CA,95811,"1110 T St, Sacramento, CA 95811",restaurant_food,thai restaurant
+thesandwichspot@yahoo.com,,,The Sandwich Spot,thesandwichspotmidtown.com,19164922613,Sacramento,CA,95814,"1630 18th St, Sacramento, CA 95814, United States",retail,sandwich shop
+john.brisco@originalmels.com,,,The Original Mels Diner,originalmels.com,19164446357,Sacramento,CA,95816,"3000 J St, Sacramento, CA 95816, United States",restaurant_food,diner
+jdoe@unitekcollege.edu,,,Unitek College of Nursing - Sacramento Campus,unitekcollege.edu,18885186601,Sacramento,CA,95821,"4330 Watt Ave 4th Floor, Sacramento, CA 95821, United States",education,college
+momosushi951@gmail.com,,,Onigiri Burgers,onigiriburgers.com,19168224599,Sacramento,CA,95822,"4001 Freeport Blvd #110, Sacramento, CA 95822, United States",restaurant_food,japanized western restaurant
+contactus@togos.com,,,TOGO'S Sandwiches,togos.com,19169204941,Sacramento,CA,95825,"2334 Arden Wy, Sacramento, CA 95825, United States",retail,sandwich shop
+tastypotusa@gmail.com,,,Tasty Pot Natomas,tastypotusa.com,12793450006,Sacramento,CA,95835,"2731 Del Paso Rd STE 110, Sacramento, CA 95835",restaurant_food,taiwanese restaurant
+info@nautilusgeneral.com,,,Nautilus General Contractors,nautilusgeneral.com,18589391344,San Diego,CA,92111,"8033 Vickers St, San Diego, CA 92111, United States",construction,general contractor
+ntsigaris@nickthegreek.com,,,Nick the Greek,nickthegreek.com,1 909-305-0075,San Dimas,CA,91773,"1045 W Arrow Hwy, San Dimas, CA 91773, United States",restaurant_food,greek restaurant
+sushi@kumasf.com,,,Kuma on Valencia,kumasf.com,(415) 520-8621,San Francisco,CA,94103,"198 Valencia St, San Francisco, CA 94103",restaurant_food,sushi restaurant
+ariane.coldiron@pra.com,Ariane,Coldiron,PRA Northern California,pra.com,1 415-397-6300,San Francisco,CA,94107,"290 King St # 11, San Francisco, CA 94107, United States",commercial_general,event management company
+support@itex.com,,,Itex,itex.com,1 408-504-8405,San Jose,CA,95120,"1108 Allston Way, San Jose, CA 95120, United States",restaurant_food,business development service
+nick@drinkcoffeedostuff.com,Nick,Visconti,Drink Coffee Do Stuff,drinkcoffeedostuff.com,,South Lake Tahoe,CA,96150,"3894 Pioneer Trail, South Lake Tahoe, CA 96150",restaurant_food,coffee shop
+mbgrill81@gmail.com,,,Mr. B Mediterranean Grill,mrbgrill.com,(650) 770-5722,Venice,CA,90291,"1809 Ocean Front Walk, Venice, CA 90291",restaurant_food,mediterranean restaurant
+sanene@gojicreativellc.com,,,Los Reyes Del Taco,orderlosreyesdeltaco.mobile-webview2.com,1 720-260-2744,Denver,CO,80227,"2215 S Sheridan Blvd, Denver, CO 80227, United States",restaurant_food,restaurant
+faithquilling@vinovolo.com,,,Vino Volo,vinovolo.com,(303) 342-6775,Denver,CO,80249,"8500 Peña Blvd, Denver, CO 80249",restaurant_food,wine bar
+steve@sourdoughandco.com,Steve,Presson,Sourdough & Co.,sourdoughandco.com,17196983270,Fountain,CO,80817,"6235 Sawcut Pt suite 120, Fountain, CO 80817, United States",retail,sandwich shop
+info@clearwaterservices.com,,,ClearwaterJ.H. & Property ServicesLLC,clearwaterproperty-services.com,+17272000293,Clearwater,FL,33755,"1729 Apache Trail, Clearwater, FL 33755",re_pm,handyman/handywoman/handyperson
+dennis@krispykrunchy.com,Dennis,Payton,Krispy Krunchy Chicken,krispykrunchy.com,19415526901,Sarasota,FL,34231,"6104 S Tamiami Trl, Sarasota, FL 34231, United States",restaurant_food,fast food restaurant
+info@cravecookies.com,,,Crave Cookies,cravecookies.com,1 708-696-1125,Orland Park,IL,60462,"15625 LaGrange Rd, Orland Park, IL 60462, United States",retail,dessert shop
+yardfond@gmail.com,,,Thai Corner Cuisine Randall,thaicorner38.com,1 331-286-3130,St. Charles,IL,60174,"615 S Randall Rd Suite 115, St. Charles, IL 60174, United States",restaurant_food,thai restaurant
+help@nears.me,,,Kellogg Heating & Cooling,kelloggheatingallston.com,16177410583,Allston,MA,02134,"500 Lincoln St suite 777, Allston, MA 02134, United States",restaurant_food,salvadoran restaurant
+hello@paintnite.com,,,PHINIX LOUNGE,phinixlounge.com,(978) 808-3629,Lynn,MA,01901,"56 Central Square, Lynn, MA 01901",restaurant_food,restaurant
+lee.bradley@blytheconstruction.com,,,Five Guys Plumbing Warren,fiveguysplumbingwarren.com,15863829378,Warren,MI,48089,"22867 Sharrow Ave, Warren, MI 48089, United States",plumbing,plumber
+contactus@eclgaming.com,,,The Streets Arcade,eclgamingoperators.com,,St Charles,MO,63303,"1650 Beale St Ste 130, St Charles, MO 63303, United States",insurance,amusement center
+groupsalesm6@g6reservations.com,,,"Studio 6 Wilmington, NC",studio6.com,1 910-226-7605,Wilmington,NC,28403,"4118 Market St, Wilmington, NC 28403, United States",hospitality,extended stay hotel
+info@chopstixgroup.com,,,ChopStix,chopstixnj.com,,Newark,NJ,07103,"305 S Orange Ave, Newark, NJ 07103, United States",restaurant_food,chinese restaurant
+privacy@leisurecare.com,,,Fairwinds - Rio Rancho,leisurecare.com,15058963000,Rio Rancho,NM,87124,"920 Riverview Dr SE, Rio Rancho, NM 87124",senior_living,assisted living facility
+contact@pickcel.com,Rajesh,Bhattacharjee,Pickcel Digital Signage Software,pickcel.com,1 917-795-8262,New York,NY,10013,"SoHo, 101 6th Ave, New York, NY 10013, United States",it_services,software company
+lacarretatri1990@gmail.com,,,Sunshine Chicken Roaster and Mexican grill,lacarretadelosshucos.com,1 405-985-8595,Oklahoma City,OK,73117,"1149 N Martin Luther King Ave, Oklahoma City, OK 73117, United States",restaurant_food,restaurant
+rjoshi@raverg.com,,,Pizza Inn,pizzainn.com,1 405-681-7581,Oklahoma City,OK,73119,"2916 SW 59th St, Oklahoma City, OK 73119, United States",restaurant_food,pizza restaurant
+dalez@cascadeliving.com,Dale,Zulauf,Waterford Grand,cascadeliving.com,15416363329,Eugene,OR,97401,"600 Waterford Way, Eugene, OR 97401, United States",senior_living,retirement community
+matt@sizzlepie.com,Matt,Jacobson,Sizzle Pie Eugene,sizzlepie.com,,Eugene,OR,97401,"910 Willamette St, Eugene, OR 97401",restaurant_food,pizza restaurant
+brian@pinestatebiscuits.com,Brian,Snyder,Pine State Biscuits | NW 23rd,pinestatebiscuits.com,(971) 407-3621,Portland,OR,97210,"1717 NW 23rd Ave, Portland, OR 97210",restaurant_food,breakfast restaurant
+franz@laughingplanet.com,Franz,Spielvogel,Laughing Planet,laughingplanet.com,(503) 235-6472,Portland,OR,97214,"3320 SE Belmont St, Portland, OR 97214",restaurant_food,health food restaurant
+soledolcecaffe@gmail.com,Calogero,Zito,Dolce&Caffè,dolceandcaffe.com,12156271130,Philadelphia,PA,19123,"708 N 2nd St, Philadelphia, PA 19123, United States",restaurant_food,espresso bar
+grp.us.az.franchising@mtygroup.com,,,Pinkberry,pinkberry.com,1 412-472-0525,Pittsburgh,PA,15231,"Pittsburg International Airport, Ladside Terminal/Mezzanine level, Pittsburgh, PA 15231, United States",retail,frozen yogurt shop
+indiaspicefrisco@gmail.com,,,7 Spices Indian Cuisine & Bar,the7spices.com,1 803-661-7257,Columbia,SC,29210,"1704 Bush River Rd, Columbia, SC 29210, United States",restaurant_food,restaurant
+peter@chowfoods.com,,,Chow Daddy's,chowdaddys.com,1 843-842-2469,Hilton Head Island,SC,29928,"71 Lighthouse Rd Suite 412, Hilton Head Island, SC 29928, United States",restaurant_food,american restaurant
+oliviaoysterbar@gmail.com,Nick,Guidry,Olivia Cocktail & Oyster Bar,oliviaoysterbar.com,+1 615-437-1622,Lebanon,TN,37087,"114 E Main St, Lebanon, TN 37087, United States",restaurant_food,restaurant
+aubrey@perennbakery.com,Aubrey,O'Laskey,Perenn - Oak Hill,perennbakery.com,,Nashville,TN,37204,"2934 Sidco Dr #130, Nashville, TN 37204",restaurant_food,bakery
+sms@wienerschnitzel.com,,,Wienerschnitzel,wienerschnitzel.com,14698546464,Allen,TX,75002,"415 E Bethany Dr, Allen, TX 75002, United States",restaurant_food,fast food restaurant
+dining@bsd.ufl.edu,,,TEACo.,dineoncampus.com,,Arlington,TX,76010,"300 W 1st St, Arlington, TX 76010",retail,bubble tea store
+john@wander.com,John,Entwistle,Wander,wander.com,,Austin,TX,78701,"98 San Jacinto Blvd Suite 400, Austin, TX 78701, United States",hospitality,resort hotel
+careers@innout.com,,,In-N-Out Burger,locations.in-n-out.com,(800) 786-1000,Austin,TX,78705,"2700 Guadalupe St, Austin, TX 78705",restaurant_food,hamburger restaurant
+amandapopken@gmail.com,,,ATR Corinth Partners,atrdallas.com,(214) 273-3600,Dallas,TX,75251,"12700 Park Central Dr Suite 110, Dallas, TX 75251",construction,construction company
+dmorgan@clearwaterliving.com,,,Clearwater at The Heights,clearwaterattheheights.com,18325394592,Houston,TX,77008,"1245 W 18th St, Houston, TX 77008",senior_living,assisted living facility
+info@unitedtribes.com,,,Prasunas Kitchen,prasunaskitchen.com,1 972-455-8129,Irving,TX,75063,"9400 N MacArthur Blvd #140, Irving, TX 75063, United States",restaurant_food,indian restaurant
+bread@houseofbread.com,,,Houso Bread,housobread.com,12148428066,McKinney,TX,75070,"7551 Eldorado Pkwy, McKinney, TX 75070, United States",restaurant_food,bakery
+hello@theroost.com,,,,The Roost - Conference Room & Offices,11,Draper,UT,,"Event Venues with Dining in 84020, Draper, UT",restaurant_food,theroostut.com
+roman.pedan@kasa.com,Roman,Pedan,Kasa Del Ray Alexandria,kasa.com,(571) 570-9997,Alexandria,VA,22301,"2415 Mt Vernon Ave, Alexandria, VA 22301",re_pm,apartment building
+nvrealtyservices@gmail.com,,,Real Estate Services,nvproperties.com,1 703-883-2020,Reston,VA,20190,"11480 Sunset Hills Rd, Reston, VA 20190, United States",re_pm,real estate agency

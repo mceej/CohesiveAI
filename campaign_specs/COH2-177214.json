@@ -1,0 +1,207 @@
+{
+  "_README": [
+    "Every null and every empty list is a HARD STOP - fill it from the onboarding ticket, or set skip:true for campaigns this run should not touch.",
+    "campaign_type must be one of: commercial, repm, movein_moveout, other",
+    "areas use 'City, ST' and are semicolon-joined by the script.",
+    "blocklist_niche is only read for campaign_type 'commercial'; leave null otherwise.",
+    "_campaign_id and _seen_as are hints from the ticket, not authoritative."
+  ],
+  "ticket": "COH2-177214",
+  "ticket_url": "https://linear.app/cohesiveapp/issue/COH2-177214/onboard-new-customer-true-north-craftsmen-taylor-by-09232026-workhorse",
+  "ticket_title": "Onboard New Customer: True North Craftsmen (Taylor) by 09/23/2026 - Workhorse GP Whitelabel, send over templates and logins to cj@olify.co by 09/22/2026 [3RD EXTENSION \u2014 CLOSE OUT BY 09/25/2026]",
+  "campaigns": [
+    {
+      "campaign_name": "True North Craftsmen (Taylor) - Real Estate Agents (Pre-Listing Painting)",
+      "campaign_organization": "True North Craftsmen (Taylor) (workhorse gp)",
+      "campaign_type": "repm",
+      "areas": [
+        "Westfield, IN",
+        "Carmel, IN",
+        "Fishers, IN",
+        "Zionsville, IN",
+        "Indianapolis, IN",
+        "Sheridan, IN",
+        "Cicero, IN",
+        "Whitestown, IN",
+        "McCordsville, IN"
+      ],
+      "verticals": [
+        "real estate agent",
+        "real estate agency",
+        "real estate broker"
+      ],
+      "whitelisted_areas": [
+        "Westfield, IN",
+        "Carmel, IN",
+        "Fishers, IN",
+        "Zionsville, IN",
+        "Indianapolis, IN",
+        "Sheridan, IN",
+        "Cicero, IN",
+        "Whitestown, IN",
+        "McCordsville, IN"
+      ],
+      "client_excluded_industries": [],
+      "blocklist_niche": null,
+      "dedup_campaigns": [
+        "True North Craftsmen (Taylor) - Real Estate Agents (Pre-Listing Painting)",
+        "True North Craftsmen (Taylor) - Property Managers",
+        "True North Craftsmen (Taylor) - General Contractors & Custom Builders",
+        "True North Craftsmen (Taylor) - Healthcare, Dental & Nursing Homes"
+      ],
+      "stored_query_campaign": "True North Craftsmen (Taylor) - Real Estate Agents (Pre-Listing Painting)",
+      "skip": false,
+      "_campaign_id": "3995000",
+      "_seen_as": "Real Estate Agents (Pre-Listing Painting)",
+      "dedup_search": "True North Craftsmen",
+      "stored_search": "Real Estate Agents (Pre-Listing Painting)"
+    },
+    {
+      "campaign_name": "True North Craftsmen (Taylor) - Property Managers",
+      "campaign_organization": "True North Craftsmen (Taylor) (workhorse gp)",
+      "campaign_type": "repm",
+      "areas": [
+        "Westfield, IN",
+        "Carmel, IN",
+        "Fishers, IN",
+        "Zionsville, IN",
+        "Indianapolis, IN",
+        "Sheridan, IN",
+        "Cicero, IN",
+        "Whitestown, IN",
+        "McCordsville, IN"
+      ],
+      "verticals": [
+        "property management company",
+        "property manager"
+      ],
+      "whitelisted_areas": [
+        "Westfield, IN",
+        "Carmel, IN",
+        "Fishers, IN",
+        "Zionsville, IN",
+        "Indianapolis, IN",
+        "Sheridan, IN",
+        "Cicero, IN",
+        "Whitestown, IN",
+        "McCordsville, IN"
+      ],
+      "client_excluded_industries": [],
+      "blocklist_niche": null,
+      "dedup_campaigns": [
+        "True North Craftsmen (Taylor) - Real Estate Agents (Pre-Listing Painting)",
+        "True North Craftsmen (Taylor) - Property Managers",
+        "True North Craftsmen (Taylor) - General Contractors & Custom Builders",
+        "True North Craftsmen (Taylor) - Healthcare, Dental & Nursing Homes"
+      ],
+      "stored_query_campaign": "True North Craftsmen (Taylor) - Property Managers",
+      "skip": false,
+      "_campaign_id": "3995001",
+      "_seen_as": "Property Managers",
+      "dedup_search": "True North Craftsmen",
+      "stored_search": "Property Managers"
+    },
+    {
+      "campaign_name": "True North Craftsmen (Taylor) - General Contractors & Custom Builders",
+      "campaign_organization": "True North Craftsmen (Taylor) (workhorse gp)",
+      "campaign_type": "other",
+      "areas": [
+        "Westfield, IN",
+        "Carmel, IN",
+        "Fishers, IN",
+        "Zionsville, IN",
+        "Indianapolis, IN",
+        "Sheridan, IN",
+        "Cicero, IN",
+        "Whitestown, IN",
+        "McCordsville, IN"
+      ],
+      "verticals": [
+        "general contractor",
+        "custom home builder",
+        "home builder",
+        "construction company"
+      ],
+      "whitelisted_areas": [
+        "Westfield, IN",
+        "Carmel, IN",
+        "Fishers, IN",
+        "Zionsville, IN",
+        "Indianapolis, IN",
+        "Sheridan, IN",
+        "Cicero, IN",
+        "Whitestown, IN",
+        "McCordsville, IN"
+      ],
+      "client_excluded_industries": [],
+      "blocklist_niche": null,
+      "dedup_campaigns": [
+        "True North Craftsmen (Taylor) - Real Estate Agents (Pre-Listing Painting)",
+        "True North Craftsmen (Taylor) - Property Managers",
+        "True North Craftsmen (Taylor) - General Contractors & Custom Builders",
+        "True North Craftsmen (Taylor) - Healthcare, Dental & Nursing Homes"
+      ],
+      "stored_query_campaign": "True North Craftsmen (Taylor) - General Contractors & Custom Builders",
+      "skip": false,
+      "_campaign_id": "3995002",
+      "_seen_as": "General Contractors & Custom Builders",
+      "dedup_search": "True North Craftsmen",
+      "stored_search": "General Contractors & Custom Builders"
+    },
+    {
+      "campaign_name": "True North Craftsmen (Taylor) - Healthcare, Dental & Nursing Homes",
+      "campaign_organization": "True North Craftsmen (Taylor) (workhorse gp)",
+      "campaign_type": "other",
+      "areas": [
+        "Westfield, IN",
+        "Carmel, IN",
+        "Fishers, IN",
+        "Zionsville, IN",
+        "Indianapolis, IN",
+        "Sheridan, IN",
+        "Cicero, IN",
+        "Whitestown, IN",
+        "McCordsville, IN"
+      ],
+      "verticals": [
+        "dental office",
+        "dentist",
+        "general practice",
+        "medical clinic",
+        "nursing home"
+      ],
+      "whitelisted_areas": [
+        "Westfield, IN",
+        "Carmel, IN",
+        "Fishers, IN",
+        "Zionsville, IN",
+        "Indianapolis, IN",
+        "Sheridan, IN",
+        "Cicero, IN",
+        "Whitestown, IN",
+        "McCordsville, IN"
+      ],
+      "client_excluded_industries": [],
+      "blocklist_niche": null,
+      "dedup_campaigns": [
+        "True North Craftsmen (Taylor) - Real Estate Agents (Pre-Listing Painting)",
+        "True North Craftsmen (Taylor) - Property Managers",
+        "True North Craftsmen (Taylor) - General Contractors & Custom Builders",
+        "True North Craftsmen (Taylor) - Healthcare, Dental & Nursing Homes"
+      ],
+      "stored_query_campaign": "True North Craftsmen (Taylor) - Healthcare, Dental & Nursing Homes",
+      "skip": false,
+      "_campaign_id": "3995003",
+      "_seen_as": "Healthcare, Dental & Nursing Homes",
+      "dedup_search": "True North Craftsmen",
+      "stored_search": "Healthcare, Dental & Nursing Homes"
+    }
+  ],
+  "_note": "Areas and verticals taken verbatim from the onboarding brief in the ticket. The brief lists 'Camel' which is not a place; read as Carmel, IN - the Hamilton County city - CONFIRM BEFORE SUBMIT. campaign_organization must be the PLATFORM org string exactly as it appears left of the em dash in the picker, including any whitelabel suffix such as '(workhorse gp)' - the org check compares it verbatim.",
+  "_submitted": {
+    "date": "2026-09-28",
+    "assignments": 4,
+    "stage_at_submit": "uploading_leads",
+    "check_scrape_posted": true
+  }
+}

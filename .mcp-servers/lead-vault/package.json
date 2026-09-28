@@ -1,0 +1,17 @@
+{
+  "name": "lead-vault",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server that stores and sorts Smartlead leads by vertical + geo, and exports them into other campaigns.",
+  "bin": { "lead-vault": "src/index.js" },
+  "scripts": {
+    "start": "node --experimental-sqlite src/index.js",
+    "smoke": "node --experimental-sqlite scripts/smoke.js",
+    "validate": "node --experimental-sqlite scripts/validate_classifier.js"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  }
+}

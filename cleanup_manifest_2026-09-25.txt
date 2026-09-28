@@ -1,0 +1,45 @@
+Folder cleanup 2026-09-25 11:22
+
+MOVED (35):
+  Alden_Capital_Advisors_Interested_Replies.csv  ->  deliverables/Alden_Capital_Advisors_Interested_Replies.csv
+  Camerons_Carpet_Responders.csv  ->  data/Camerons_Carpet_Responders.csv
+  Certus AI - Takeout Spots - 2625 unresponsive leads.csv  ->  data/Certus AI - Takeout Spots - 2625 unresponsive leads.csv
+  Elf_Pros_3726071_leads_paused_or_removed_0922.csv  ->  data/Elf_Pros_3726071_leads_paused_or_removed_0922.csv
+  Enviro-Master_SWFL_DNC.csv  ->  deliverables/Enviro-Master_SWFL_DNC.csv
+  Enviro-Master_SWFL_Email_Templates.docx  ->  documents/Enviro-Master_SWFL_Email_Templates_earlier_draft.docx
+  EnviroMaster_LA_SouthBay_out_of_area_removed.csv  ->  data/EnviroMaster_LA_SouthBay_out_of_area_removed.csv
+  Evergreen_3747412_non_ICP_removed.csv  ->  data/Evergreen_3747412_non_ICP_removed.csv
+  GreenCoast_Janitorial_vault_refill.csv  ->  data/GreenCoast_Janitorial_vault_refill.csv
+  KitchenGuard_Corporate_78xxx_Restaurant_Leads.csv  ->  data/KitchenGuard_Corporate_78xxx_Restaurant_Leads.csv
+  KitchenGuard_Houston_Lead_List.csv  ->  data/KitchenGuard_Houston_Lead_List.csv
+  KitchenGuard_Molly_Lombardo_Client_List.csv  ->  data/KitchenGuard_Molly_Lombardo_Client_List.csv
+  KitchenGuard_Molly_Lombardo_Review.csv  ->  data/KitchenGuard_Molly_Lombardo_Review.csv
+  KitchenGuard_Sacramento_out_of_area_leads_removed.csv  ->  data/KitchenGuard_Sacramento_out_of_area_leads_removed.csv
+  MasterSealCraft_NV_out_of_area_leads_to_remove.csv  ->  data/MasterSealCraft_NV_out_of_area_leads_to_remove.csv
+  Melts_DNC.csv  ->  deliverables/Melts_DNC.csv
+  Melts_DNC_Wholesale_Customers.csv  ->  deliverables/Melts_DNC_Wholesale_Customers.csv
+  Mopzilla_Florence_vault_refill.csv  ->  data/Mopzilla_Florence_vault_refill.csv
+  Mopzilla_Louisville_vault_refill.csv  ->  data/Mopzilla_Louisville_vault_refill.csv
+  Patriot_Epoxy_high_risk_queued_leads.csv  ->  data/Patriot_Epoxy_high_risk_queued_leads.csv
+  Rolling Suds Central RI - Hood Vent Cleaning Email Templates.docx  ->  documents/Rolling Suds Central RI - Hood Vent Cleaning Email Templates.docx
+  Rolling_Suds_Central_RI_DNC_Blocklist.csv  ->  deliverables/Rolling_Suds_Central_RI_DNC_Blocklist.csv
+  Stonewall_NewEngland_Museums.csv  ->  data/Stonewall_NewEngland_Museums.csv
+  Transworld_AllBusinesses_non_ICP_removed.csv  ->  data/Transworld_AllBusinesses_non_ICP_removed.csv
+  Transworld_Pizza_vault_refill.csv  ->  data/Transworld_Pizza_vault_refill.csv
+  Transworld_Trades_vault_refill.csv  ->  data/Transworld_Trades_vault_refill.csv
+  alden_rob_janitorial_706.csv  ->  data/alden_rob_janitorial_706.csv
+  alden_sam_hvac_114.csv  ->  data/alden_sam_hvac_114.csv
+  dnc.csv  ->  deliverables/Melts_DNC_upload.csv
+  generic_emails_ri_targets.csv  ->  data/generic_emails_ri_targets.csv
+  greg_tomita_contacted_to_date.csv  ->  data/greg_tomita_contacted_to_date.csv
+  paused_campaigns_past_month.csv  ->  data/paused_campaigns_past_month.csv
+  rima_similar_leads.csv  ->  data/rima_similar_leads.csv
+  mccarthy_cleanup/mccarthy_flagged_all.csv  ->  data/mccarthy_flagged_all.csv
+  mccarthy_cleanup/mccarthy_removable_not_sent.csv  ->  data/mccarthy_removable_not_sent.csv
+
+DELETED (regenerable only) (5):
+  ./.DS_Store
+  ./__pycache__/
+  ./scripts/__pycache__/
+  ./scripts/smartlead_helpers/copy_2026-09-22/__pycache__/
+  ./scripts/restart_scrape_slack/__pycache__/

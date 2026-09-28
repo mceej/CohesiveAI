@@ -1,0 +1,80 @@
+[
+ {
+  "campaign": "Roofing companies nationwide",
+  "client": "Shift (Roofing)",
+  "steps": [
+   {
+    "seq_number": 1,
+    "subject": "{roofing ops|booked jobs vs. capacity|scaling the office side|your roofing pipeline}",
+    "email_body": "{{#if emailType '==' \"personal\"}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{first_name}} {{else}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{/if}}- {I work with|I partner with|I help} roofing companies on the operations side - {lead gen, appointment setting, and the systems behind them|turning more estimates into booked jobs without adding office staff}.<br><br>{The pattern I see most with growing roofers|What slows most roofing crews down} is {leads coming in faster than the office can follow up|good crews sitting idle while scheduling and follow-up lag}.<br><br>{Worth a quick call to find where jobs are leaking?|Open to a short call to walk through your setup?} {No pitch - just a look at where the bottleneck is.|Happy to keep it to 15 minutes.}<br><br>{Best,|Thanks,|Talk soon,}<br>%sender-name%<br>Shift"
+   },
+   {
+    "seq_number": 2,
+    "subject": "",
+    "email_body": "{{#if emailType '==' \"personal\"}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{first_name}} {{else}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{/if}}- {circling back on this|following up here}. {Most roofing teams we help|A lot of the contractors I work with} were {buried in follow-up|losing jobs to slow callbacks} before we {tightened their intake-to-booking flow|put systems around lead follow-up}.<br><br>{Want me to send a couple of examples relevant to your size?|Worth a quick call to see if it maps to your setup?}<br><br>{Best,|Thanks,|Talk soon,}<br>%sender-name%<br>Shift"
+   },
+   {
+    "seq_number": 3,
+    "subject": "",
+    "email_body": "{{#if emailType '==' \"personal\"}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{first_name}} {{else}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{/if}}- {here's what Shift actually does|to be concrete about it}: a revenue system for roofing companies - {lead generation, appointment setting, and operational automation|the SOPs and AI workflows that keep jobs moving} so {growing crews scale without the chaos|the office isn't the thing holding you back}.<br><br>{Would 15 minutes this week work to see if it fits?|Open to a short call to see where it'd help most?}<br><br>{Best,|Thanks,|Talk soon,}<br>%sender-name%<br>Shift"
+   },
+   {
+    "seq_number": 4,
+    "subject": "",
+    "email_body": "{{#if emailType '==' \"personal\"}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{first_name}} {{else}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{/if}}- {I'll close the loop here|last note from me} so I'm not crowding your inbox. {If scaling the operations side is on your radar|Whenever booked-job volume becomes the priority}, {I'm one reply away|just reply and I'll set up a time}.<br><br>{Best,|Thanks,|Talk soon,}<br>%sender-name%<br>Shift"
+   }
+  ]
+ },
+ {
+  "campaign": "Business Insurance for Restaurants & Bars",
+  "client": "Aegis Insurance and Financial Services",
+  "steps": [
+   {
+    "seq_number": 1,
+    "subject": "{your restaurant's coverage|liquor liability, done right|are you overpaying on premiums?|restaurant + bar insurance}",
+    "email_body": "{{#if emailType '==' \"personal\"}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{first_name}} {{else}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{/if}}- {I handle business insurance for restaurants and bars|I work with restaurant and bar owners} {{#if informalAddress}}around {{informalAddress}}{{else}}across Texas{{/if}}, {from liquor liability to property and workers' comp|covering liquor liability, property, and the day-to-day risks}.<br><br>{A lot of owners I talk to are either overpaying or carrying gaps they don't know about|Most places I review are either paying too much or missing coverage they'd want if something happened} - {especially on liquor liability|particularly around alcohol-related claims}.<br><br>{Open to a quick look at your current policy?|Want me to run a no-obligation comparison on your coverage?} {I can usually tell within a few minutes if you're set up right.|Happy to keep it quick.}<br><br>{Best,|Regards,|Thanks,}<br>%sender-name%<br>Senior Vice President<br>Aegis Insurance and Financial Services"
+   },
+   {
+    "seq_number": 2,
+    "subject": "",
+    "email_body": "{{#if emailType '==' \"personal\"}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{first_name}} {{else}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{/if}}- {following up on this|circling back}. {Even if you're happy with your current broker|Even if you renewed recently}, {a second set of eyes on liquor liability and property rarely hurts|it's worth knowing if you're over-covered or exposed}.<br><br>{Want me to take a quick look?|Open to a 10-minute review?}<br><br>{Best,|Regards,|Thanks,}<br>%sender-name%<br>Senior Vice President<br>Aegis Insurance and Financial Services"
+   },
+   {
+    "seq_number": 3,
+    "subject": "",
+    "email_body": "{{#if emailType '==' \"personal\"}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{first_name}} {{else}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{/if}}- {one thing worth flagging for restaurants and bars|a common gap I see in hospitality}: {liquor liability claims can run well into six figures|assault-and-battery and liquor liability exclusions catch a lot of bars off guard}, and {a lot of policies quietly exclude them|standard policies often don't cover what owners assume}.<br><br>{Worth 10 minutes to make sure {{#if informalIndustry}}your {{informalIndustry}}{{else}}your business{{/if}} is actually covered?|Happy to review your policy and point out any gaps.}<br><br>{Best,|Regards,|Thanks,}<br>%sender-name%<br>Senior Vice President<br>Aegis Insurance and Financial Services"
+   },
+   {
+    "seq_number": 4,
+    "subject": "",
+    "email_body": "{{#if emailType '==' \"personal\"}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{first_name}} {{else}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{/if}}- {I'll leave it here for now|last note from me}. {Whenever your renewal comes up|If coverage ever moves up your list}, {I'm glad to run a no-obligation review|just reply and I'll put together a comparison} for {{#if informalIndustry}}your {{informalIndustry}}{{else}}your business{{/if}}.<br><br>{Best,|Regards,|Thanks,}<br>%sender-name%<br>Senior Vice President<br>Aegis Insurance and Financial Services"
+   }
+  ]
+ },
+ {
+  "campaign": "Business Insurance for Contractors",
+  "client": "Aegis Insurance and Financial Services",
+  "steps": [
+   {
+    "seq_number": 1,
+    "subject": "{your crew's coverage|general liability + workers' comp|are you overpaying on premiums?|contractor insurance done right}",
+    "email_body": "{{#if emailType '==' \"personal\"}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{first_name}} {{else}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{/if}}- {I handle business insurance for contractors|I work with contractors and trades} {{#if informalAddress}}around {{informalAddress}}{{else}}across Texas{{/if}}, {mostly general liability and workers' comp|from general liability to workers' comp and tools/equipment}.<br><br>{A lot of the crews I talk to are either overpaying or carrying gaps|Most contractors I review are paying too much or missing coverage} - {especially on workers' comp as they add guys|particularly when headcount changes job to job}.<br><br>{Open to a quick look at your current policy?|Want a no-obligation comparison on your coverage?} {I can usually spot within a few minutes if you're set up right.|Happy to keep it quick.}<br><br>{Best,|Regards,|Thanks,}<br>%sender-name%<br>Senior Vice President<br>Aegis Insurance and Financial Services"
+   },
+   {
+    "seq_number": 2,
+    "subject": "",
+    "email_body": "{{#if emailType '==' \"personal\"}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{first_name}} {{else}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{/if}}- {following up here|circling back on this}. {Even if you renewed recently|Even if you're happy with your current carrier}, {workers' comp and liability are easy to overpay on|it's worth knowing if you're over-covered or exposed} - {especially if your crew size moves around|particularly with subcontractors in the mix}.<br><br>{Want me to take a quick look?|Open to a 10-minute review?}<br><br>{Best,|Regards,|Thanks,}<br>%sender-name%<br>Senior Vice President<br>Aegis Insurance and Financial Services"
+   },
+   {
+    "seq_number": 3,
+    "subject": "",
+    "email_body": "{{#if emailType '==' \"personal\"}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{first_name}} {{else}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{/if}}- {one thing worth flagging for contractors|a gap I see a lot in the trades}: {a workers' comp audit can hit you with a surprise bill|misclassified payroll and subs can blow up your comp premium at audit}, and {most owners don't catch it until renewal|it's avoidable with the policy set up right}.<br><br>{Worth 10 minutes to make sure {{#if informalIndustry}}your {{informalIndustry}}{{else}}your business{{/if}} is set up correctly?|Happy to review your policy and flag anything off.}<br><br>{Best,|Regards,|Thanks,}<br>%sender-name%<br>Senior Vice President<br>Aegis Insurance and Financial Services"
+   },
+   {
+    "seq_number": 4,
+    "subject": "",
+    "email_body": "{{#if emailType '==' \"personal\"}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{first_name}} {{else}}{Hi |Hello |Hey |Good {{sl_time_of_day}} }{{/if}}- {I'll leave it here for now|last note from me}. {Whenever your renewal comes up|If coverage ever moves up your list}, {I'm glad to run a no-obligation review|just reply and I'll put together a comparison} for {{#if informalIndustry}}your {{informalIndustry}}{{else}}your business{{/if}}.<br><br>{Best,|Regards,|Thanks,}<br>%sender-name%<br>Senior Vice President<br>Aegis Insurance and Financial Services"
+   }
+  ]
+ }
+]

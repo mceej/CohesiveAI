@@ -1,0 +1,29 @@
+id,created,name,sent,uniq,bounce,bounce_rate_pct,replies,blocks,leads_total,completed,notStarted,inferred_reason
+3606551,2026-07-08,Accredited Roofing - GC/Architects/Engineers,1332,905,49,5.4,9,0,942,24,32,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3609635,2026-07-08,K2E - General Contractors (Home Renovators),2356,1046,24,2.3,12,0,1217,418,171,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3611491,2026-07-09,Cohesive Insurance | Liquor License Renewals | NY,203,120,0,0.0,6,0,387,4,175,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3616664,2026-07-09,Cohesive Insurance | Beauty & Wellness | NY,809,530,3,0.6,15,0,1878,10,1334,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3640340,2026-07-14,Cohesive Insurance | Broker Book Acquisition | NY,618,350,19,5.4,24,0,396,133,46,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3642043,2026-07-15,Coat That LLC (Idaho) - subcontractor outreach,2,2,0,0.0,0,0,347,0,343,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3645170,2026-07-15,Rolling Suds of Central Rhode Island - Hood Vent Cleaning,484,484,8,1.5,7,0,4336,13,3819,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3647685,2026-07-15,Cohesive Insurance | Restaurants | PA+NC+TX+NJ,3417,3023,30,1.0,72,0,15032,72,11969,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3647888,2026-07-15,Evermaid Cleaners - Link exchange outreach (Home service businesses in Tampa) ,701,572,4,0.7,9,0,1467,138,873,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3649512,2026-07-16,Champion Cleaning Service  - PM/RE,83,83,0,0.0,4,0,187,3,103,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3649513,2026-07-16,Champion Cleaning Service - commercial,386,386,7,1.8,22,0,2094,17,1706,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3653200,2026-07-16,All Clean - Industrial & Warehouses [PAUSED],273,272,4,1.5,20,0,1099,19,827,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3653211,2026-07-16,All Clean - Medical Facilities [PAUSED],118,118,1,0.8,7,0,2212,4,2091,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3675588,2026-07-17,Focus Handyman - RE/PM (PAUSED),22,22,0,0.0,1,0,75,1,53,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3676829,2026-07-17,Dream Build Services (Roofing) - RE/PM,317,316,89,27.7,4,0,931,92,610,HIGH BOUNCE 27.7% — likely deliverability auto-pause / manual pause for bounces
+3687254,2026-07-19,Cohesive Insurance | Professional Services | NY+PA+TX+NC,378,378,13,2.3,5,0,39117,362,38543,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3691655,2026-07-20,J Ortiz Cleaning Services - RE/PM,378,209,35,16.7,9,0,518,25,313,HIGH BOUNCE 16.7% — likely deliverability auto-pause / manual pause for bounces
+3691657,2026-07-20,J Ortiz Cleaning Services - Commercial Businesses,2489,1905,89,4.6,71,0,4421,123,2503,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3694143,2026-07-20,Cohesive Insurance | Roofing | NY+TX+NJ+IL+OH+PA+NC+GA,1680,1680,3,0.1,21,0,15472,1565,13301,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3711134,2026-07-23,Cohesive Insurance | Religious | Multi-State,1560,1560,1,0.0,58,0,70433,5056,59683,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3719547,2026-07-25,J Ortiz Cleaning Services - Construction Companies,365,365,2,0.5,8,0,797,8,431,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3726070,2026-07-27,American Cleaning Company (Chad Ennes) - Commercial Businesses,0,0,0,0.0,0,0,862,0,862,"Never launched — 0 sends (paused before/at launch: onboarding hold, awaiting leads/inboxes/approval)"
+3727315,2026-07-28,Aztec Facility Services - Commercial Businesses,474,381,3,0.8,18,0,2399,18,2018,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3727316,2026-07-28,Aztec Facility Services - RE/PM,152,120,3,2.5,3,0,418,2,298,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3727673,2026-07-28,Cohesive Insurance | Auto Repair | Multi-State,448,448,0,0.0,1,0,17448,0,16969,Metrics look healthy — likely MANUAL pause (client request / held / replaced by another campaign)
+3759837,2026-08-04,Rolling Suds of Cranberry McKnight - Commercial Businesses,0,0,0,0.0,0,0,515,0,515,"Never launched — 0 sends (paused before/at launch: onboarding hold, awaiting leads/inboxes/approval)"
+3760988,2026-08-04,Valera Cleaning - Direct Commercial (Orange County),0,0,0,0.0,0,0,0,0,0,"Never launched — 0 sends (paused before/at launch: onboarding hold, awaiting leads/inboxes/approval)"
+3760989,2026-08-04,Valera House Cleaning - PM/RE Outreach (Orange County),0,0,0,0.0,0,0,0,0,0,"Never launched — 0 sends (paused before/at launch: onboarding hold, awaiting leads/inboxes/approval)"

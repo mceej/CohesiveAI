@@ -1,0 +1,23 @@
+client_supplied_name,matched_business,match_status,block_value,block_type,already_blocked,location,notes
+"St. John Neumann catholic school, Columbia","St. John Neumann Catholic School",MATCHED,info@sjncatholic.org,email,yes,"721 Polo Rd, Columbia, SC 29223",Removed from Schools & Churches campaign
+"St. John Neumann catholic school, Columbia","St. John Neumann Catholic School",MATCHED,fbarry@sjncatholic.com,email,yes,"721 Polo Rd, Columbia, SC 29223",Removed from Schools & Churches campaign
+"St. John Neumann catholic school, Columbia","St. John Neumann Catholic School",MATCHED,hargetsinger@sjncatholic.com,email,yes,"721 Polo Rd, Columbia, SC 29223",Removed from Schools & Churches campaign
+"St. John Neumann catholic school, Columbia","St. John Neumann Catholic School",MATCHED,sjnadmin@sjncatholic.com,email,yes,"721 Polo Rd, Columbia, SC 29223",Removed from Schools & Churches campaign
+"St. John Neumann catholic school, Columbia","St. John Neumann Catholic Church",MATCHED_RELATED,info@sjnchurch.com,email,yes,"Columbia, SC",Same parish - confirm with Corey whether church is also in scope
+"St. John Neumann catholic school, Columbia","St. John Neumann Catholic Church",MATCHED_RELATED,mparre@sjnchurch.com,email,yes,"Columbia, SC",Same parish - confirm with Corey whether church is also in scope
+"Midlands orthopedic surgery center","The Surgery Center at Midlands Orthopaedics & Neurosurgery",MATCHED,scawebaccessibility@scasurgery.com,email,no,"1930 Blanding St, Columbia, SC 29201",Email is on SCA Health national domain - block email only NOT domain
+"Midlands orthopedic surgery center","Midlands Orthopaedics (Dr. Conor Salvino record)",MATCHED,annmargaret@midorthoneuro.com,email,yes,"record shows Chicago IL - data defect",Website midlandortho.com confirms Midlands Orthopaedics
+"Chapin Baptist church","Chapin Baptist Church",MATCHED,info@chapinbaptist.com,email,yes,"950 Old Lexington Hwy, Chapin, SC",Removed from Schools & Churches campaign
+"Chapin Community church","Chapin Christian Community Church",MATCHED_LIKELY,info@chapinccc.org,email,yes,"415 Lexington Ave, Chapin, SC 29036",Only Chapin church of this name - confirm wording with Corey
+"Elite logistics rock hill","VPG @ Elite Logistix",MATCHED,matt@elitelogistix.com,email,yes,"Legacy Park West 335 E Springdale Rd, Rock Hill, SC 29730",Removed from Commercial campaign
+"Su surgical center",,NOT_FOUND,,,no,"Columbia SC area",Not in any Corey campaign - need domain or email from Corey
+"Sandhills school, Columbia",,NOT_FOUND,,,no,"Columbia SC",Not in any Corey campaign - need domain or email from Corey
+"Cutler Jewish school",,NOT_FOUND,,,no,"Columbia SC area",Not in any Corey campaign - need domain or email from Corey
+"Beth sholom synagogue",,NOT_FOUND,,,no,"Columbia SC",Not in any Corey campaign - need domain or email from Corey
+"Southern urology",,NOT_FOUND,,,no,"SC",Not in any Corey campaign - need domain or email from Corey
+"Tree of life synagogue",,NOT_FOUND,,,no,"Columbia SC",Not in any Corey campaign - need domain or email from Corey
+"Reality link",,NOT_FOUND,,,no,"SC",Not in any Corey campaign - need domain or email from Corey
+"Goddard school of fort mill / gold hill rd",,NOT_FOUND_NATIONAL_BRAND,,,no,"Fort Mill SC","DO NOT block goddardschool.com - national franchise, would block every Goddard School for all clients. Need the local location email."
+"Goddard school of rock hill",,NOT_FOUND_NATIONAL_BRAND,,,no,"Rock Hill SC","DO NOT block goddardschool.com - national franchise, would block every Goddard School for all clients. Need the local location email."
+"Weima America",,NOT_FOUND,,,no,"Fort Mill SC",Not in any Corey campaign - need domain or email from Corey
+"Light bridge academy - Indian land",,NOT_FOUND_NATIONAL_BRAND,,,no,"Indian Land SC","DO NOT block lightbridgeacademy.com - national franchise, would block every Lightbridge for all clients. Need the local location email."

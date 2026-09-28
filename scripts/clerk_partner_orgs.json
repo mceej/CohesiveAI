@@ -1,0 +1,63 @@
+{
+  "_README": [
+    "Partner -> Clerk application mapping for scripts/clerk_onboarding.py.",
+    "app_id/instance_id were read live from the Clerk application switcher on 2026-09-27.",
+    "The script navigates by ID and THEN verifies the rendered application name matches",
+    "display_name, because ONBOARDING/spec rule 6 forbids proceeding on a similar-looking name.",
+    "aliases are matched case-insensitively against the onboarding ticket + connected ticket text.",
+    "needs_confirmation: true means the script refuses to use this entry until a human confirms it."
+  ],
+  "partners": {
+    "Cohesive Direct": {
+      "display_name": "Cohesive AI",
+      "app_id": "app_2jO3S7hpxCARwcgNjHapxvn1SdG",
+      "instance_id": "ins_2jOQHblka6UzHbxkXRhd5JoRdOh",
+      "aliases": ["cohesive direct", "direct client", "cohesive ai client"],
+      "note": "This is the 'Cohesive AI' WITHOUT a logo icon, per the spec. A SECOND app also named 'Cohesive AI' exists (app_3GotMgWpermwfb4i6zWAXSk8Lb5) and has a blue logo - that one is NOT this. Navigating by app_id is what keeps them apart.",
+      "needs_confirmation": false
+    },
+    "RedBird": {
+      "display_name": "Redbird Leads",
+      "app_id": "app_3E0bF5S3lIcglbrHW4WvEX8wMVN",
+      "instance_id": "ins_3E0bPTSpAKXGFVfgXRlWFFA9rv7",
+      "aliases": ["redbird", "red bird", "redbirdleads.com", "redbirdleads.co"],
+      "needs_confirmation": false
+    },
+    "Simplex360": {
+      "display_name": "Simplex360",
+      "app_id": "app_3IVgi30U6yWPAf66VFQBDiIQvTX",
+      "instance_id": "ins_3IVgkjQvTHpkR1zO3OcGVoQ6AcX",
+      "aliases": ["simplex360", "simplex 360", "simplex360.com"],
+      "needs_confirmation": false
+    },
+    "Workhorse GP": {
+      "display_name": "Work Horse",
+      "app_id": "app_3Ag0Q1lYfilCRt7HsGYq8HZ1x5r",
+      "instance_id": "ins_3Al4OpDR6oOYLIzPu7dxFJlihPo",
+      "aliases": ["workhorse", "work horse", "workhorse gp", "olify.co"],
+      "needs_confirmation": false
+    },
+    "Local Comets": {
+      "display_name": "Local Comets",
+      "app_id": "app_3Eum0lDmshoohL99x91UkIAZG8B",
+      "instance_id": "ins_3Eum3McjDTqzmeqZo2wJBf5YzZc",
+      "aliases": ["local comets"],
+      "needs_confirmation": false
+    },
+    "House Pro Digital": {
+      "display_name": "House Pro Digital",
+      "app_id": "app_2sacfHGAHUB5LTPBndkNDcdheEZ",
+      "instance_id": "ins_2sad3TBVtQNIJldbS9hajhEH0zU",
+      "aliases": ["house pro digital", "house pro version"],
+      "needs_confirmation": false
+    },
+    "ModernEdge": {
+      "display_name": "Prospex",
+      "app_id": "app_32hth7kJnWWH1h2HfIsSDK4Sib0",
+      "instance_id": "ins_32htni6mk0fRLkCceGCJP5y5yJl",
+      "aliases": ["modernedge", "modern edge", "prospex", "propex"],
+      "note": "UNCONFIRMED. The written spec maps ModernEdge to an organization spelled 'Propex'. No Clerk application by that spelling exists. The closest is 'Prospex' (app_32hth7k...), which memory note project_prospectr_april_order.md also describes as the Modern Edge whitelabel. That is strong evidence but it is still a one-letter difference on a name, which spec rule 6 says never to act on. A human must confirm and set needs_confirmation to false.",
+      "needs_confirmation": true
+    }
+  }
+}

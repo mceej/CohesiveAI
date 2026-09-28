@@ -1,0 +1,258 @@
+[
+ {
+  "id": 9639422,
+  "created_at": "2026-07-15T14:12:44.100Z",
+  "updated_at": "2026-09-22T13:18:53.288Z",
+  "email_campaign_id": 3645170,
+  "seq_number": 1,
+  "seq_delay_details": {
+   "delayInDays": 1,
+   "delay_in_days": 1
+  },
+  "subject": "",
+  "email_body": "",
+  "sequence_variants": [
+   {
+    "id": 6831817,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "{cleaning your kitchen hood|kitchen exhaust cleaning|hood and duct cleaning}",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><br><div>We're a local kitchen exhaust hood cleaning crew here in {{#if informalAddress}}{{informalAddress}}{{else}}the Central Rhode Island area{{/if}}. Reaching out because grease buildup in the hood, filters, and ductwork is the top cause of commercial kitchen fires, and it is the first thing an inspector checks.</div><br><div>We clean the whole system, hood, filters, ducts, and rooftop fan, and leave you with the certification sticker and report your fire inspector wants to see. We also carry out kitchen exhaust inspections to NFPA Code 96, and we are MFS certified to NFPA Code 96 standards.</div><br><div>Want me to put together an estimate? The inspection is on us.</div><br><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><br><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639422,
+    "variant_label": "A",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 6831818,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "{kitchen hood cleaning nearby|your exhaust system|hood cleaning for your kitchen}",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><div><br></div><div>When did your kitchen exhaust hood last get a full cleaning? We are a local hood cleaning crew working with restaurants and commercial kitchens around {{#if informalAddress}}{{informalAddress}}{{else}}the Central Rhode Island area{{/if}}.</div><div><br></div><div>We handle the hood, filters, ductwork, and rooftop fan, degrease it back to bare metal, and give you a certificate of cleaning for your records and your insurer. We are MFS certified to NFPA Code 96 standards.</div><div><br></div><div>Happy to swing by for a quick look and get you a quote. What day works?</div><div><br></div><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639422,
+    "variant_label": "B",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 6831819,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "{grease and fire safety|hood cleaning and certification|your kitchen exhaust}",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><br><div>We are a local kitchen exhaust hood cleaning crew, and we work with a lot of the restaurants and commercial kitchens around {{#if informalAddress}}{{informalAddress}}{{else}}the Central Rhode Island area{{/if}}.</div><br><div>We also handle NFPA Code 96 inspections, and most places we visit are overdue for a deep clean without realizing it. We are MFS certified to NFPA Code 96 standards. The grease that builds up past the filters is exactly what turns a small flare-up into a real fire, and what fails an inspection.</div><br><div>Can I get you an estimate, or come take a look first? No charge for the walk-through.</div><br><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><br><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639422,
+    "variant_label": "C",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 6831820,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "{when is your next hood cleaning|kitchen exhaust cleaning|hood, ducts, and fan}",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><br><div>We're a local hood cleaning company that keeps commercial kitchens around {{#if informalAddress}}{{informalAddress}}{{else}}the Central Rhode Island area{{/if}} up to code.</div><br><div>We degrease the full exhaust system, hood, filters, ducts, and fan, and hand you the certification and photos your fire marshal and insurer expect. We are MFS certified to NFPA Code 96 standards. Clean work, off-hours if you need it, no disruption to service.</div><br><div>Want a quick estimate for your kitchen? The inspection is on us.</div><br><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><br><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639422,
+    "variant_label": "D",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 7740641,
+    "created_at": "2026-09-18T21:19:39.170442+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "{NFPA Code 96 inspection|hood inspection and cleaning|your kitchen exhaust inspection}",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><div>Rolling Suds of Central Rhode Island provides commercial kitchen exhaust hood cleaning and NFPA Code 96 inspections for restaurants throughout Rhode Island.</div><div>We are MFS certified to NFPA Code 96 standards, so we can inspect your kitchen exhaust system, identify any compliance or fire-safety concerns, and clean the hood, ducts and exhaust fan when it is needed.</div><div>If you have an inspection coming up or a hood cleaning due, I can put together a complimentary assessment and quote.</div><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639422,
+    "variant_label": "E",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   }
+  ]
+ },
+ {
+  "id": 9639423,
+  "created_at": "2026-07-15T14:12:44.100Z",
+  "updated_at": "2026-09-22T13:18:53.288Z",
+  "email_campaign_id": 3645170,
+  "seq_number": 2,
+  "seq_delay_details": {
+   "delayInDays": 4,
+   "delay_in_days": 4
+  },
+  "subject": "",
+  "email_body": "",
+  "sequence_variants": [
+   {
+    "id": 6831821,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><br><div>If it has been more than a few months since your last hood cleaning, there is a good chance the ductwork is past due. That is the part most crews skip and inspectors flag.</div><br><div>We clean the whole system and certify it. We are MFS certified to NFPA Code 96 standards. Want me to send an estimate or set up a quick look? The inspection is on us.</div><br><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><br><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639423,
+    "variant_label": "A",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 6831822,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "{will be in the area|hood cleaning near you}",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><br><div>We will have a crew working near {{#if informalAddress}}{{informalAddress}}{{else}}the Central Rhode Island area{{/if}} soon, so if you would like your kitchen exhaust cleaned and certified while we are close, the timing is easy.</div><br><div>Thursday 2-4 or Friday 9-11 are open if you'd like a quote. No charge for the walk-through.</div><br><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><br><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639423,
+    "variant_label": "B",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 6831823,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><br><div>Quick reason this matters: most commercial kitchen fires start in the hood and ducts, and a clean, certified system is what keeps your insurance and your fire inspection in good standing.</div><br><div>We are MFS certified to NFPA Code 96 standards. Happy to handle it and keep you on a schedule so it is never a scramble. Want an estimate?</div><br><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><br><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639423,
+    "variant_label": "C",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   }
+  ]
+ },
+ {
+  "id": 9639424,
+  "created_at": "2026-07-15T14:12:44.100Z",
+  "updated_at": "2026-09-22T13:18:53.288Z",
+  "email_campaign_id": 3645170,
+  "seq_number": 3,
+  "seq_delay_details": {
+   "delayInDays": 5,
+   "delay_in_days": 5
+  },
+  "subject": "",
+  "email_body": "",
+  "sequence_variants": [
+   {
+    "id": 6831824,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "{the part crews skip|hood, ducts, and fan}",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><div><br></div><div>One thing that surprises a lot of kitchen owners, the hood and filters look clean, but the grease that matters is up in the ductwork and the rooftop fan where you cannot see it.</div><div><br></div><div>We clean the full run back to bare metal and certify the work, and we are MFS certified to NFPA Code 96 standards, so you are covered for the inspection and the insurer. If you would rather start with an inspection, we do those too. Want me to take a look and price it out?</div><div><br></div><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639424,
+    "variant_label": "A",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 6831825,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "{off-hours hood cleaning|no disruption to service}",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><div><br></div><div>We know a kitchen cannot shut down mid-service, so we work around you, early mornings, late nights, or whatever keeps your line running.</div><div><br></div><div>Full exhaust cleaning, certification, and photos, done cleanly and on schedule. We are MFS certified to NFPA Code 96 standards. Want a quote for your kitchen? The inspection is on us.</div><div><br></div><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639424,
+    "variant_label": "B",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 6831826,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><div><br></div><div>If you would rather not think about hood cleaning again, we can put you on a recurring schedule, monthly, quarterly, or semi-annual depending on how much you cook, and just handle it.</div><div><br></div><div>Want me to put together pricing for a one-time clean or a schedule?</div><div><br></div><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><div><br></div><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639424,
+    "variant_label": "C",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   }
+  ]
+ },
+ {
+  "id": 9639425,
+  "created_at": "2026-07-15T14:12:44.100Z",
+  "updated_at": "2026-09-22T13:18:53.288Z",
+  "email_campaign_id": 3645170,
+  "seq_number": 4,
+  "seq_delay_details": {
+   "delayInDays": 6,
+   "delay_in_days": 6
+  },
+  "subject": "",
+  "email_body": "",
+  "sequence_variants": [
+   {
+    "id": 6831827,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "{last note|hood cleaning, whenever}",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><br><div>If your kitchen exhaust is due for a cleaning or an NFPA Code 96 inspection, or you want to get on a schedule, we are a local crew that does this all day and would be glad to help.</div><br><div>We are MFS certified to NFPA Code 96 standards. Just reply whenever the timing is right and I will get you an estimate. The inspection is on us.</div><br><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><br><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639425,
+    "variant_label": "A",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 6831828,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><br><div>No worries if the timing is not right.</div><br><div>Whenever your hood, ducts, and fan are due for a cleaning and certification, we are one reply away. Happy to take a look at no cost.</div><br><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><br><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639425,
+    "variant_label": "B",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   },
+   {
+    "id": 6831829,
+    "created_at": "2026-07-15T14:12:44.100187+00:00",
+    "updated_at": "2026-09-22T13:18:53.288936+00:00",
+    "is_deleted": false,
+    "subject": "{keeping the door open|your hood cleaning crew}",
+    "email_body": "<div>{{#if emailType '==' \"personal\"}}{Hi|Hey} {{first_name}}{{else}}{Hi|Hey} there{{/if}},</div><br><div>If you would like a local hood cleaning crew you can count on, one that inspects and certifies the work and keeps you inspection-ready, I would love to earn your kitchen. We are MFS certified to NFPA Code 96 standards.</div><br><div>Send me a note whenever it helps and I will get you a quote and a no-cost walk-through.</div><br><div>{Best|Thanks|Let me know},</div><div>%sender-firstname%</div><br><div>%sender-name%</div><div>Rolling Suds of Central Rhode Island</div><div>{401-600-2667|(401) 600-2667|401.600.2667}</div>",
+    "email_campaign_seq_id": 9639425,
+    "variant_label": "C",
+    "optional_email_body_1": null,
+    "variant_distribution_percentage": null,
+    "year": 2024,
+    "user_id": 21050
+   }
+  ]
+ }
+]

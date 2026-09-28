@@ -1,0 +1,75 @@
+ticket,campaign,job,name,age_days,dataSource,stage,args,rows,emails,logs
+COH2-177821,3473543,cmu6a6l8y005fo50s85oh5c5n,"(triage) 26/09/18 - Refill ""Rivera's Janitorial Services - Direct Comm",7,BRIGHTDATA,Restart from enrichment,"{""startRow"": 0}",22252,0,166
+COH2-177829,3172653,cmu7zgyhi00cto50sg2koqxc7,"(triage) 26/09/19 - Refill ""eMaids of Cobb County - RE/PM""",5,COHESIVE,Restart from enrichment,"{""startRow"": 0}",2727,0,218
+COH2-177829,3209746,cmu7zgyqj00d7o50s4sdraear,"(triage) 26/09/19 - Refill ""eMaids of Cobb County - Restaurants""",5,COHESIVE,Restart from enrichment,"{""startRow"": 0}",4155,0,65
+COH2-177832,2465809,cmrpjcci201o6mo0skcdlx1xv,"26/07/17 - Refill ""Sterling Custodian Services - Commercial""",69,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-177835,2889816,cmu7xivdp007ns00sfb7nvl2o,"(triage) 26/09/19 - Refill ""White Fox Clean - Commercial Businesses""",6,COHESIVE,Restart from enrichment,"{""startRow"": 0}",6985,0,134
+COH2-177835,2889818,cmu7xivnl007ps00suru7mmip,"(triage) 26/09/19 - Refill ""White Fox Clean - RE/PM""",6,BRIGHTDATA,Restart from enrichment,"{""startRow"": 0}",755,0,66
+COH2-177840,1899360,cmqbyctk1009fp50sz6iuteli,"(triage) 26/06/13 - Refill ""Voyage Acquisitions - Business owners in T",103,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-177873,2968102,cmqho5251008ok90r72l1ijq8,"(triage) 26/06/17 - Refill ""Roof systems inc.  - RE/PM""",99,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-177879,3483493,cmr5ypofr00l1mo0s5ayjbm6f,"(triage) 26/07/04 - Refill ""Verspace Cleaning - Post-construction Clea",82,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-177884,2813172,cmmplpg8w01cxnx0sc45d45vs,"(triage) 26/03/14 - Refill ""RS Andrews - HVAC""",195,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-177884,2813173,cmmplp7xi01btnx0s1dneme7f,"(triage) 26/03/14 - Refill ""RS Andrews - Electrical""",195,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-177884,3005370,cmmplp5fa01bdnx0stlxjbajn,"(triage) 26/03/14 - Refill ""RS Andrews - HVAC & Plumbing""",195,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-177902,3029646,cmu63xwp7004to50syztoqj0k,"(triage) 26/09/17 - Refill ""Paula's Cleaning Services - Direct Commerc",7,BRIGHTDATA,Restart from enrichment,"{""startRow"": 0}",7473,0,91
+COH2-177923,2680993,cmu8z0iwd00izo50st3bgy9zp,"(triage) 26/09/19 - Refill ""Shiny Go Clean - Commercial Businesses""",5,COHESIVE,Restart from enrichment,"{""startRow"": 0}",21751,0,301
+COH2-177929,2812672,cmmzxjz2a0047s60sg2x5bpxa,"26/03/21 - Refill ""Mint Maid NYC - Commercial Businesses""",187,COHESIVE,Restart from the beginning,{},0,0,130
+COH2-177929,2812674,cmu95x1fb00brs00savtqpqa1,"(triage) 26/09/20 - Refill ""Mint Maid NYC - Real Estate/PM""",5,BRIGHTDATA,Restart from enrichment,"{""startRow"": 0}",261,0,16
+COH2-177937,3503978,cmu5wx2h00020s00sqvv1kgmq,"(triage) 26/09/17 - Refill ""MilliCare Ann Arbor / Detroit - Educationa",7,COHESIVE,Restart from the beginning,"{""startQuery"": "" ""}",656,0,325
+COH2-177937,3503984,cmu5wx2sa0024s00svzs7eprj,"(triage) 26/09/17 - Refill ""MilliCare Ann Arbor / Detroit - Medical""",7,COHESIVE,Restart from enrichment,"{""startRow"": 0}",2265,0,137
+COH2-177937,3503989,cmu5wx2ui0026s00soaipjibi,"(triage) 26/09/17 - Refill ""MilliCare Ann Arbor / Detroit - General Of",7,COHESIVE,Restart from enrichment,"{""startRow"": 0}",4978,0,1600
+COH2-177964,3548261,cmu7zgx3100bjo50s3u642sde,"(triage) 26/09/19 - Refill ""Patriot Pro Solutions - RE/PM (updated)""",5,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-177992,1384718,cmqbycm2k002zp50sp277vyxr,"(triage) 26/06/13 - Refill ""Major Maids - Stores/Offices/Salons/School",103,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-177996,2518344,cmqavm6d5000dp50soupd5xt0,"26/06/12 - Refill ""MaidThis (Jersey) - Commercial Businesses""",104,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-177996,2518353,cmqavm6jk000fp50swsfzra1n,"26/06/12 - Refill ""MaidThis (Jersey) - Real Estate/PM""",104,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-177999,2747740,cmqho519g007uk90rp7vil22u,"(triage) 26/06/17 - Refill ""Maid Sailors - small to mid size commercia",99,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178000,3680887,cmttp3dz00019qc0sxzs4bx3d,"(triage) 26/09/09 - Refill ""Maid Manifest - PM/RE Outreach""",15,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178000,3680888,cmrux2bo6004gs00s95l8ho9b,(CJ) Maid Manifest - GCs,65,COHESIVE,Restart from the beginning,{},0,0,17
+COH2-178007,2352665,cms9yz67e00het80sj05an9h6,"(triage) 26/08/01 - Refill ""Leak Geek Plumbers - Commercial businesses",54,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178012,3896170,cmu9ipgxj00dfs00sn1idis3p,"(triage) 26/09/20 - Refill ""Kitchen Guard (Renee Onesti and Jason Robi",4,COHESIVE,Restart from enrichment,"{""startRow"": 0}",730,0,56
+COH2-178022,2773508,cmm11xtl100cjsc0seoauk1d0,"(triage) 26/02/24 - Refill ""Karter's Cleaning Company - Real estate""",212,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178029,2454358,cms532zjd00bkt80st9wfrifb,"(triage) 26/07/28 - Refill ""JanitorsPro - Commercial Businesses""",58,BRIGHTDATA,Restart from enrichment,"{""startRow"": 0}",10525,0,111
+COH2-178029,2715799,cmu7w95rf009to50sg751lsqd,"(triage) 26/09/19 - Refill ""JanitorsPro - Restaurant""",6,COHESIVE,Restart from enrichment,"{""startRow"": 3}",3,3,108
+COH2-178036,3313906,cmu8p3oad00a5s00s9o043jjf,"(triage) 26/09/19 - Refill ""Ivander Capital - Construction""",5,COHESIVE,Restart from enrichment,"{""startRow"": 0}",1296,0,139
+COH2-178036,3313907,cmu8p3obm00a9s00shg7shqa6,"(triage) 26/09/19 - Refill ""Ivander Capital - Realtors""",5,BRIGHTDATA,Restart from enrichment,"{""startRow"": 0}",3110,0,85
+COH2-178036,3313908,cmu8p3ntb00a3s00sv0dpvkhg,"(triage) 26/09/19 - Refill ""Ivander Capital - Insurance""",5,COHESIVE,Restart from enrichment,"{""startRow"": 0}",3252,0,130
+COH2-178036,3313909,cmu8p3ob000a7s00syh5gazph,"(triage) 26/09/19 - Refill ""Ivander Capital - Restoration""",5,BRIGHTDATA,Restart from enrichment,"{""startRow"": 0}",2051,0,89
+COH2-178041,1842551,cmsjkdmye01hpnv0sphw43eu8,"(triage) 26/08/07 - Refill ""IFC Food Service & Catering - Commercial B",48,COHESIVE,Restart from the beginning,"{""startQuery"": ""X""}",2,0,59
+COH2-178044,2331020,cmppx55q700luo60sz33dueow,"(triage) 26/05/28 - Refill ""High Level Service (Roofing) - Commercial ",119,COHESIVE,Restart from the beginning,"{""startQuery"": ""A""}",2,0,1
+COH2-178044,2331022,cmmplqdlj01f4nx0sjv4se0i6,"(triage) 26/03/14 - Refill ""High Level Service (All-in-One) - Real Est",195,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178044,2331027,cmu7zgzeq00e3o50s6bhoo6g4,"(triage) 26/09/19 - Refill ""High Level Service (Networking) - Construc",5,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178044,2371204,cmmplqtk701glnx0siw4hm292,"(triage) 26/03/14 - Refill ""High Level Service (Pool Maintenance) - Re",195,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178044,2371205,cmmpluehq01kznx0sagn4y5fr,"(triage) 26/03/14 - Refill ""High Level Service (Pool Maintenance) - Di",195,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178048,2521529,cmt3z4zj400g4pj0s6y52kz61,"(triage) 26/08/22 - Refill ""Harmony Painting - Real estate and Propert",33,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178051,2045689,cmmtvdbfb00l9mj0s3yr66zj5,"(triage) 26/03/17 - Refill ""GotFlow Services - Commercial Businesses""",192,COHESIVE,Restart from the beginning,{},0,0,120
+COH2-178055,2987498,cmu8lhtcl00gno50sfg3dkru2,"(triage) 26/09/19 - Refill ""Gleaming Gutters - RE/PM """,5,COHESIVE,Restart from enrichment,"{""startRow"": 0}",335,0,47
+COH2-178067,2865493,cmu8xpm2700ino50s8k35fwp5,"(triage) 26/09/19 - Refill ""Floor Coverings International - RE/PM""",5,BRIGHTDATA,Restart from enrichment,"{""startRow"": 0}",7404,0,107
+COH2-178071,3190652,cmrg039db00j0o30srk40vaan,"(triage) 26/07/11 - Refill ""Falcon Roofing - RE/PM""",75,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178071,3358061,cmu3p7mw100haqz0s3kbf8ozo,"(triage) 26/09/16 - Refill ""Falcon Roofing - Referral Campaign""",8,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178071,3596458,cms5ole5y00d4nv0s5i27jhxf,"(triage) 26/07/29 - Refill ""Falcon Roofing - GC/Architects/Engineers""",57,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178079,3103804,cmqbycmby003bp50s6qge3ckp,"(triage) 26/06/13 - Refill "" Enviromaster of South Orange County - Loc",103,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178082,3230263,cmu660jve0053o50swfjmjmpx,"(triage) 26/09/17 - Refill ""EnviroMaster of North Bay - Commercial""",7,COHESIVE,Restart from the beginning,{},0,0,11
+COH2-178082,3295988,cmu77qt3v005cs00secp61hvq,(Jesper) EnviroMaster North Bay - restaurant,6,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178091,2223478,cmu7zgwv000b1o50safybqa38,"(triage) 26/09/19 - Refill ""Enamored Cleaning - Larger Facilities """,5,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178091,2420735,cmp4pgfk1000mqi0svmtyxnmm,"(triage) 26/05/13 - Refill ""Enamored Cleaning - Larger Facilities  - L",134,COHESIVE,Restart from the beginning,{},0,0,100
+COH2-178091,3005554,cmu776luh0056s00synysossy,"(triage) 26/09/18 - Refill ""Enamored Cleaning - Larger Facilities - La",6,COHESIVE,Restart from the beginning,{},0,0,107
+COH2-178098,2655168,cmmpl959w00mxnx0s82uycjqk,"(triage) 26/03/14 - Refill ""ED PRO Cleaning Services - Direct Commerci",195,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178098,2908889,cmu8ibh4b009hs00sx52v62mf,"(triage) 26/09/19 - Refill ""ED PRO Cleaning Services - Direct Commerci",5,COHESIVE,Restart from enrichment,"{""startRow"": 0}",10330,0,930
+COH2-178098,2908895,cmqlyqqcy009yoj0s3w6hmeqf,"(triage) 26/06/20 - Refill ""ED PRO Cleaning Services - Restaurant Busi",96,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178116,3331917,cmqho53ql00aqk90ritbkiupi,"(triage) 26/06/17 - Refill ""Clutch Cleaning - Construction Companies""",99,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178122,1829697,cmu896vic008xs00si0y0632t,"(triage) 26/09/19 - Refill ""Clean Tech Solutions - Commercial Business",5,BRIGHTDATA,Restart from enrichment,"{""startRow"": 0}",3125,0,127
+COH2-178132,3159979,cmps208r700n5mp0swt2rrgev,"(triage) 26/05/30 - Refill ""CT Maintenance Services Corp - RE/PM""",117,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178132,3159980,cmu7zgyfp00cpo50smmu4etbp,"(triage) 26/09/19 - Refill ""CT Maintenance Services Corp - Post Constr",5,COHESIVE,Restart from enrichment,"{""startRow"": 0}",17303,0,497
+COH2-178132,3159987,cmps209oh00nxmp0syxea8zh2,"(triage) 26/05/30 - Refill ""CT Maintenance Services Corp - Local Busin",117,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178141,2813231,cmubr8rzr00gps00sywfqcw6c,(CJ) BrightWorks Facility Services - Commercial,3,COHESIVE,Restart from the beginning,"{""startQuery"": ""multifamily communities in 78613, Cedar Park, TX""}",2,0,93
+COH2-178153,2905450,cmqho502w006sk90rrlmpj89s,"(triage) 26/06/17 - Refill ""Baysides Finest Construction - Epoxy floor",99,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178164,2787784,cmmplnbx90175nx0swoy58mta,"(triage) 26/03/14 - Refill ""Americharge Energy - Direct Property Outre",195,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178164,2787786,cmqho51wm008ek90r95jcfm0x,"(triage) 26/06/17 - Refill ""Americharge Energy - Referral Partners (RE",99,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178165,3235934,cmu7spa3q0071s00sgxwhi4ey,"(triage) 26/09/19 - Refill ""ATP Alarms - Fire Alarms - Commercial (Fai",6,COHESIVE,Restart from enrichment,"{""startRow"": 0}",9406,0,798
+COH2-178165,3236002,cmu7spa4a0073s00s5jsdh07y,"(triage) 26/09/19 - Refill ""ATP Alarms - Fire Alarms - PM (Fairfield C",6,COHESIVE,Restart from enrichment,"{""startRow"": 0}",1009,0,121
+COH2-178165,3242686,cmu7spaf00075s00sa4anveca,"(triage) 26/09/19 - Refill ""ATP Alarms - Fire Alarms - Commercial (Bre",6,COHESIVE,Restart from enrichment,"{""startRow"": 0}",12936,0,237
+COH2-178172,3541428,cmu3p7m7800geqz0siftup8vw,"(triage) 26/09/16 - Refill ""Aegis Insurance and Financial Services - B",8,COHESIVE,Restart from the beginning,{},0,0,0
+COH2-178192,3513889,cmu7xw6st007ts00s5wptbrz7,"(triage) 26/09/19 - Refill ""MilliCare of SF Bay Area (David Copeland) ",6,COHESIVE,Restart from enrichment,"{""startRow"": 0}",2120,0,138
+COH2-178194,1594784,cmmtvdx0f00mbmj0s2l6w44fl,"(triage) 26/03/17 - Refill ""Mason Crew - Chicago Center (excluding res",192,COHESIVE,Restart from the beginning,"{""startQuery"": "" Driving Range in 60653, Chicago, IL""}",3942,0,73
+COH2-178194,2443545,cmt0gtd6100aapj0sm08o8rcx,"(triage) 26/08/19 - Refill ""Mason Crew - Construction""",36,COHESIVE,Restart from the beginning,{},0,0,64
+COH2-178198,1987712,cmu8zqphm00j3o50s6iir5xn8,"(triage) 26/09/19 - Refill ""House Pro Digital - Business Brokers""",5,BRIGHTDATA,Restart from enrichment,"{""startRow"": 0}",371,0,92

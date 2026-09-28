@@ -1,0 +1,74 @@
+{
+  "_README": [
+    "Every null and every empty list is a HARD STOP - fill it from the onboarding ticket, or set skip:true for campaigns this run should not touch.",
+    "campaign_type must be one of: commercial, repm, movein_moveout, other",
+    "areas use 'City, ST' and are semicolon-joined by the script.",
+    "blocklist_niche is only read for campaign_type 'commercial'; leave null otherwise.",
+    "_campaign_id and _seen_as are hints from the ticket, not authoritative."
+  ],
+  "ticket": "COH2-175443",
+  "ticket_url": "https://linear.app/cohesiveapp/issue/COH2-175443/scrape-and-onboard-paul-stanislaus-star-summit-services-by-09232026",
+  "ticket_title": "Scrape and onboard Paul Stanislaus (Star Summit Services) by 09/23/2026 - RedBird Whitelabel, send over logins to ian@redbirdleads.com and benedicto@redbirdleads.com by 09/22/2026 [3RD EXTENSION \u2014 CLOSE OUT BY 09/25/2026]",
+  "campaigns": [
+    {
+      "campaign_name": null,
+      "campaign_organization": null,
+      "campaign_type": null,
+      "areas": [],
+      "verticals": [],
+      "whitelisted_areas": [],
+      "client_excluded_industries": [],
+      "blocklist_niche": null,
+      "dedup_campaigns": [],
+      "stored_query_campaign": null,
+      "skip": false,
+      "_campaign_id": "3916985",
+      "_seen_as": "Commercial Businesses (Mount Pocono, PA)"
+    },
+    {
+      "campaign_name": null,
+      "campaign_organization": null,
+      "campaign_type": null,
+      "areas": [],
+      "verticals": [],
+      "whitelisted_areas": [],
+      "client_excluded_industries": [],
+      "blocklist_niche": null,
+      "dedup_campaigns": [],
+      "stored_query_campaign": null,
+      "skip": false,
+      "_campaign_id": "3916986",
+      "_seen_as": "RE/PM & HOA (Mount Pocono, PA)"
+    },
+    {
+      "campaign_name": null,
+      "campaign_organization": null,
+      "campaign_type": null,
+      "areas": [],
+      "verticals": [],
+      "whitelisted_areas": [],
+      "client_excluded_industries": [],
+      "blocklist_niche": null,
+      "dedup_campaigns": [],
+      "stored_query_campaign": null,
+      "skip": false,
+      "_campaign_id": "3916987",
+      "_seen_as": "Restaurants & Bars (Mount Pocono, PA)"
+    },
+    {
+      "campaign_name": null,
+      "campaign_organization": null,
+      "campaign_type": null,
+      "areas": [],
+      "verticals": [],
+      "whitelisted_areas": [],
+      "client_excluded_industries": [],
+      "blocklist_niche": null,
+      "dedup_campaigns": [],
+      "stored_query_campaign": null,
+      "skip": false,
+      "_campaign_id": "3916988",
+      "_seen_as": "Schools, Childcare & Churches (Mount Pocono, PA)"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "generated": "2026-07-30",
+  "days": 120,
+  "perVertical": 2,
+  "campaign_ids": [
+    3727673,
+    3631972,
+    3680888,
+    3645170,
+    3732813,
+    3730625,
+    3729917,
+    3728852,
+    3503978,
+    3472363,
+    3548295,
+    3442545,
+    3540408,
+    3462002,
+    3377667,
+    3515260,
+    3736626,
+    3594527,
+    3572678,
+    3728440,
+    3680412,
+    3736625,
+    3709295,
+    3730626,
+    3729915,
+    2949535,
+    2754883,
+    3713682,
+    3680659,
+    3728446,
+    3548036,
+    3734169,
+    3506855,
+    3591376,
+    3584048
+  ],
+  "campaigns": [
+    {
+      "id": 3727673,
+      "name": "Cohesive Insurance | Auto Repair | Multi-State",
+      "vertical": "automotive",
+      "status": "PAUSED",
+      "created": "2026-07-28"
+    },
+    {
+      "id": 3631972,
+      "name": "Black Optix Tint (Lehi, UT) - Dealership Referral",
+      "vertical": "automotive",
+      "status": "ACTIVE",
+      "created": "2026-07-13"
+    },
+    {
+      "id": 3680888,
+      "name": "Maid Manifest - GCs",
+      "vertical": "cleaning",
+      "status": "ACTIVE",
+      "created": "2026-07-17"
+    },
+    {
+      "id": 3645170,
+      "name": "Rolling Suds of Central Rhode Island - Hood Vent Cleaning",
+      "vertical": "cleaning",
+      "status": "PAUSED",
+      "created": "2026-07-15"
+    },
+    {
+      "id": 3732813,
+      "name": "Clover Cleaning Services - Commercial",
+      "vertical": "commercial_general",
+      "status": "ACTIVE",
+      "created": "2026-07-28"
+    },
+    {
+      "id": 3730625,
+      "name": "Rolling Suds Greenville - Commercial Businesses",
+      "vertical": "commercial_general",
+      "status": "PAUSED",
+      "created": "2026-07-28"
+    },
+    {
+      "id": 3729917,
+      "name": "The Brothers That Just Do Gutters Coastal North Bay  - general contractors",
+      "vertical": "construction",
+      "status": "ACTIVE",
+      "created": "2026-07-28"
+    },
+    {
+      "id": 3728852,
+      "name": "The Brothers That Just Do Gutters Coastal North Coast  - general contractors",
+      "vertical": "construction",
+      "status": "ACTIVE",
+      "created": "2026-07-28"
+    },
+    {
+      "id": 3503978,
+      "name": "MilliCare Ann Arbor / Detroit - Educational",
+      "vertical": "education",
+      "status": "ACTIVE",
+      "created": "2026-06-16"
+    },
+    {
+      "id": 3472363,
+      "name": "MilliCare MD/DC - Educational Facilities",
+      "vertical": "education",
+      "status": "ACTIVE",
+      "created": "2026-06-09"
+    },
+    {
+      "id": 3548295,
+      "name": "Kevin Bookkeeping - Service Companies",
+      "vertical": "finance_accounting",
+      "status": "PAUSED",
+      "created": "2026-06-25"
+    },
+    {
+      "id": 3442545,
+      "name": "Arthur Kwok(Transworld) - Accounting firms in Austin, TX",
+      "vertical": "finance_accounting",
+      "status": "ACTIVE",
+      "created": "2026-06-02"
+    },
+    {
+      "id": 3540408,
+      "name": "Axi Clean - Fitness Facilities",
+      "vertical": "fitness",
+      "status": "ACTIVE",
+      "created": "2026-06-23"
+    },
+    {
+      "id": 3462002,
+      "name": "Extreme Cleaning NY - Fitness/Gym",
+      "vertical": "fitness",
+      "status": "ACTIVE",
+      "created": "2026-06-06"
+    },
+    {
+      "id": 3377667,
+      "name": "Ladybug Defense LLC - Government Facilities",
+      "vertical": "government",
+      "status": "ACTIVE",
+      "created": "2026-05-22"
+    },
+    {
+      "id": 3515260,
+      "name": "MilliCare AA - Hospitality & Facilities",
+      "vertical": "hospitality",
+      "status": "ACTIVE",
+      "created": "2026-06-18"
+    },
+    {
+      "id": 3736626,
+      "name": "ModernEdge - HVAC",
+      "vertical": "hvac",
+      "status": "ACTIVE",
+      "created": "2026-07-29"
+    },
+    {
+      "id": 3594527,
+      "name": "Professional Heating & Air - Direct Commercial (HVAC)",
+      "vertical": "hvac",
+      "status": "ACTIVE",
+      "created": "2026-07-05"
+    },
+    {
+      "id": 3572678,
+      "name": "Partner Systems - Law Firm",
+      "vertical": "legal",
+      "status": "ACTIVE",
+      "created": "2026-06-30"
+    },
+    {
+      "id": 3728440,
+      "name": "Allora Cleaning Chicago - medical facilities",
+      "vertical": "medical_dental",
+      "status": "ACTIVE",
+      "created": "2026-07-28"
+    },
+    {
+      "id": 3680412,
+      "name": "LogicClean WA - Medical & Dental Clinics",
+      "vertical": "medical_dental",
+      "status": "ACTIVE",
+      "created": "2026-07-17"
+    },
+    {
+      "id": 3736625,
+      "name": "Redbird Services - Painting",
+      "vertical": "painting",
+      "status": "ACTIVE",
+      "created": "2026-07-29"
+    },
+    {
+      "id": 3709295,
+      "name": "BrightWorks Facility Services - Suite Painting & Refresh",
+      "vertical": "painting",
+      "status": "ACTIVE",
+      "created": "2026-07-23"
+    },
+    {
+      "id": 3730626,
+      "name": "Rolling Suds Greenville  - RE/PM ",
+      "vertical": "re_pm",
+      "status": "PAUSED",
+      "created": "2026-07-28"
+    },
+    {
+      "id": 3729915,
+      "name": "The Brothers That Just Do Gutters Coastal North Bay  - PM/RE",
+      "vertical": "re_pm",
+      "status": "ACTIVE",
+      "created": "2026-07-28"
+    },
+    {
+      "id": 2949535,
+      "name": "ABS Cleaning - Church/Religious focused",
+      "vertical": "religious",
+      "status": "ACTIVE",
+      "created": "2026-02-18"
+    },
+    {
+      "id": 2754883,
+      "name": "LaundryConnect (Orleans Metro, Louisiana) - Banquet, Caterers, Church, Clubs",
+      "vertical": "religious",
+      "status": "PAUSED",
+      "created": "2025-12-09"
+    },
+    {
+      "id": 3713682,
+      "name": "Rolling Suds - Alexandria (Nick Heye) - restaurants",
+      "vertical": "restaurant_food",
+      "status": "ACTIVE",
+      "created": "2026-07-24"
+    },
+    {
+      "id": 3680659,
+      "name": "EnviroMaster of Boise - Restaurants",
+      "vertical": "restaurant_food",
+      "status": "ACTIVE",
+      "created": "2026-07-17"
+    },
+    {
+      "id": 3728446,
+      "name": "Allora Cleaning Chicago -  Retail",
+      "vertical": "retail",
+      "status": "ACTIVE",
+      "created": "2026-07-28"
+    },
+    {
+      "id": 3548036,
+      "name": "P & P Cleaning Solutions - Retail (updated)",
+      "vertical": "retail",
+      "status": "PAUSED",
+      "created": "2026-06-24"
+    },
+    {
+      "id": 3734169,
+      "name": "EnviroMaster of North Orange County - senior living/hospice/ assisted living facilities",
+      "vertical": "senior_living",
+      "status": "ACTIVE",
+      "created": "2026-07-29"
+    },
+    {
+      "id": 3506855,
+      "name": "Upwards Insurance Group - Senior Living",
+      "vertical": "senior_living",
+      "status": "ACTIVE",
+      "created": "2026-06-17"
+    },
+    {
+      "id": 3591376,
+      "name": "Final Touch Construction (Roofing) - Warehouse/Industrial",
+      "vertical": "trucking_logistics",
+      "status": "ACTIVE",
+      "created": "2026-07-04"
+    },
+    {
+      "id": 3584048,
+      "name": "SUPPLY POINTe Logistics",
+      "vertical": "trucking_logistics",
+      "status": "ACTIVE",
+      "created": "2026-07-02"
+    }
+  ]
+}

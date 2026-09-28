@@ -1,0 +1,459 @@
+contact_status,business_name,contact_name,title,email,email_type,email_note,phone,website,address,city,state,zip,industry,google_rating,review_count
+email,Ambleside School of Boerne,,Owner,info@amblesideboerne.com,generic,,(830) 388-8865,amblesideboerne.com,210 Turner St,Boerne,TX,78006,school,5,8
+email,Avir at Boerne,,Owner,info@avirhg.com,generic,,(830) 249-2799,avirhg.com,1102 River Rd,Boerne,TX,78006,nursing home,3.9,14
+email,Bakery Lorraine at Boerne,,Owner,hello@bakerylorraine.com,generic,,(830) 357-5060,bakerylorraine.com,134 Oak Park Dr,Boerne,TX,78006,bakery,4.4,225
+email,Bergheim Pizza Company,,Owner,bergheimpizzaco@gmail.com,generic,,(830) 336-2577,bergheimpizzacompany.com,1 FM 3351 Suite 100,Boerne,TX,78006,pizza restaurant,4.5,261
+email,Boerne Taco House,,Owner,boernetacohouse@gmail.com,generic,,(830) 331-2874,boernetacohouse.com,470 S Main St Suite 200,Boerne,TX,78006,mexican restaurant,4.6,583
+email,Boerne Turn Verein,,Owner,btv@gvtc.com,generic,,(830) 249-2271,boerneturnverein.com,221 E Theissen St,Boerne,TX,78006,bowling alley,4.5,73
+email,Brevity Coffee Co.,Nick Corpening,Owner,nick@brevitycoffee.com,personal,,,brevitycoffee.com,428 W Bandera Rd,Boerne,TX,78006,coffee shop,4.8,78
+email,Bumdoodlers Lunch Co,Jana Bezet,Owner,jana@bumdoodlers.com,personal,,(830) 249-8826,bumdoodlers.com,929 N Main St,Boerne,TX,78006,sandwich shop,4.5,774
+email,Bush's Chicken,,Owner,info@bushschicken.com,generic,,(830) 816-5308,bushschicken.com,1550 TX-46,Boerne,TX,78006,chicken restaurant,3.5,453
+email,Care Choice,,Owner,info@charlestonhcgroup.com,generic,,(830) 249-2594,charlestonhcgroup.com,200 Ryan St,Boerne,TX,78006,nursing home,4.3,47
+email,Cheezy G's Grill,,Owner,cheezysgrilledcheeses@gmail.com,generic,,(830) 388-9027,cheezygsgrill.com,31007 I-10,Boerne,TX,78006,grill,4.7,42
+email,Darkside Brick Oven Pizza Co,,Owner,darksidebrickovenpizzaco@gmail.com,generic,,(830) 336-2207,darksidebrickovenpizza.com,25 Truss Dr,Boerne,TX,78006,pizza restaurant,4.3,714
+email,Demolition Ranch at the Desperado Resort,,Owner,desperadogameco@gmail.com,generic,,(210) 441-1791,desperadooutdoors.com,161 Fawn Dr,Boerne,TX,78006,resort hotel,5,48
+email,El Rio Mexican Restaurant,,Owner,elriomexrest@gmail.com,generic,,(830) 249-9555,elriomexicanrestaurants.com,1361 S Main St #600,Boerne,TX,78006,mexican restaurant,4.1,724
+email,Free Roam Brewing Company,,Owner,info@freeroambrewing.com,generic,,(830) 582-9741,freeroambrewing.com,325 S Main St,Boerne,TX,78006,brewery,4.7,192
+email,Hummingbird Assisted Living and Memory Care,,Owner,thehummingbirdfamily@gmail.com,generic,,(830) 532-7004,thehummingbirdassistedliving.com,8602 Flint Rock Dr,Boerne,TX,78006,assisted living facility,4.9,38
+email,Indulge Wine Bar,,Owner,info@indulgetx.com,generic,,(830) 336-4727,indulgetx.com,21 Truss Dr,Boerne,TX,78006,bar,4.9,28
+email,Ironwood Events at Von Erich Ranch,,Owner,info@vonerichranch.com,generic,,(830) 331-5204,vonerichranch.com,1637 Ranch Rd 473,Boerne,TX,78006,event venue,5,37
+email,Joshua Creek Ranch Main Lodge,Ann Kercheville,Owner,ann@joshuacreek.com,personal,,(830) 537-4765,joshuacreek.com,132 Cravey Rd,Boerne,TX,78006,resort hotel,4.8,56
+email,Klein Smokehaus,Clayton Klein,Owner,clayton@kleinsmokehaus.com,personal,,(830) 249-8063,kleinsmokehaus.com,342 N Main St,Boerne,TX,78006,barbecue restaurant,4.6,176
+email,La Cascada Table & Bar,,Owner,info@tapatio.com,generic,,(855) 627-2243,tapatiosprings.com,1 Resort Way,Boerne,TX,78006,american restaurant,4.2,153
+email,Las Guitarras Restaurant Breakfast-Mexican-Steaks-Seafood,,Owner,info@lasguitarrascocinamexicana.com,generic,,(830) 331-8787,lasguitarrascocinamexicana.com,911 S Main St,Boerne,TX,78006,mexican restaurant,4.7,1967
+email,Limestone Bistro,,Owner,info@limestonebistrotx.com,generic,,(830) 331-2182,limestonebistrotx.com,946 N School St,Boerne,TX,78006,restaurant,4.8,21
+email,Longhorn Cafe,Paul Weir,Owner,paul.weir@thelonghorncafe.com,personal,,(830) 331-4011,thelonghorncafe.com,369 S Esser Rd,Boerne,TX,78006,hamburger restaurant,4.2,1402
+email,Lost Oak Cellars,Roxanne Myers,Owner,roxanne@lostoakwinery.com,personal,,(830) 929-7300,lostoakwinery.com,111 Rosewood Ave,Boerne,TX,78006,winery,4.6,61
+email,lovekolaches,,Owner,cmkolaches@gmail.com,generic,,(210) 279-0175,lovekolaches.com,512 River Rd #101,Boerne,TX,78006,bakery and cake shop,4.5,2
+email,Mike-Ro-Brewery,Mike Hagan,Owner,mike@mike-ro-brewery.com,personal,,(830) 431-0630,mike-ro-brewery.com,103 Oak Haven Ln,Boerne,TX,78006,bar,,
+email,Mikey's Chicken & Tavern,,Owner,dawn@mikeyschicken.com,generic,,(210) 698-6672,mikeyschicken.com,25930 I-10,Boerne,TX,78006,american restaurant,4.4,377
+email,Mini Texans,Leigh-Ellen Louie,Owner,leigh-ellen.louie@cadence-education.com,personal,,(830) 308-7049,cadence-education.com,104 Woods of Boerne Blvd,Boerne,TX,78006,day care center,4.9,15
+email,Morningside at Menger Springs Health Care,,Owner,morningsideteam@mmliving.org,generic,,(830) 816-4100,mmliving.org,1050 Grand Blvd,Boerne,TX,78006,nursing home,4.2,72
+email,Opal & Onyx Cookie Co.,,Owner,opalandonyxtx@gmail.com,generic,,,opalandonyxcookies.com,31007 I-10 Suite 102,Boerne,TX,78006,bakery,4.9,70
+email,Peggy's on the Green,,Owner,info@peggysonthegreen.com,generic,,(830) 572-5000,peggysonthegreen.com,128 W Blanco Rd,Boerne,TX,78006,american restaurant,4.5,957
+email,PoPo Family Restaurant,,Owner,popofamilyrestaurant@gmail.com,generic,,(830) 537-4194,poporestaurant.co,829 FM 289,Boerne,TX,78006,family restaurant,4.3,1092
+email,Pure Country BBQ & Grill,,Owner,purecountryboerne@gmail.com,generic,,(830) 816-7669,purecountryboerne.com,1481 S Main St,Boerne,TX,78006,restaurant,3.8,88
+email,Roc-N-Ritas,,Owner,rocnritas@gmail.com,generic,,(830) 331-2170,rocnritas.com,112 E San Antonio Ave,Boerne,TX,78006,bar,4.6,54
+email,Saint Tryphon Farm & Vineyards,Silouan Bradford,Owner,silouan@sainttryphon.com,personal,,(830) 777-6704,sainttryphon.com,24 Wasp Creek Rd,Boerne,TX,78006,winery,4.8,113
+email,Salty & Sweet,,Owner,boernesands@gmail.com,generic,,(830) 331-1330,saltysweetboerne.com,123 N Main St,Boerne,TX,78006,ice cream shop,4.5,191
+email,Salvador DOBBS,,Owner,salvadordobbs@gmail.com,generic,,(830) 249-5508,salvadordobbs.com,512 River Rd,Boerne,TX,78006,bar,4.5,243
+email,St. Helena's Episcopal School Boerne,,Owner,heather@sthelenas.net,generic,,(830) 249-8084,sthelenasepiscopalschool.com,410 N Main St,Boerne,TX,78006,school,5,2
+email,Sunny's: All Day Brunch & Bar,,Owner,sunnysbrunch@gmail.com,generic,,(830) 331-7455,sunnysbrunch.com,518 River Rd,Boerne,TX,78006,brunch restaurant,4.6,81
+email,Tacos VIP Boerne,,Owner,tacosvipllc@gmail.com,generic,,(830) 331-0629,tacos-vip.com,849 Johns Rd,Boerne,TX,78006,taco restaurant,4.1,8
+email,Taylor Made Bakery,Ben Klenk,Owner,ben@hotplate.com,personal,,(830) 446-0570,hotplate.com,"Boerne, TX 78006",Boerne,TX,78006,bakery,5,4
+email,Texan House,,Owner,info@texanhouse.com,generic,,(830) 249-1234,texanhouse.com,137 Old San Antonio Rd,Boerne,TX,78006,retirement home,5,9
+email,The Cup at Bergheim,,Owner,info@bergheimcup.com,generic,,(830) 216-8788,bergheimcup.com,919 TX-46 Ste 103,Boerne,TX,78006,coffee shop,4.9,75
+email,The Dienger Trading Co.,,Owner,events@thediengertradingco.com,generic,,(830) 331-2225,thediengertradingco.com,210 N Main St,Boerne,TX,78006,restaurant,4.4,1002
+email,The Kendall,,Owner,sales@thekendalltx.com,generic,,(830) 249-2138,thekendalltx.com,128 W Blanco Rd,Boerne,TX,78006,hotel,4.6,344
+email,The Meltdown,,Owner,contactus@themeltdown.com,generic,,(830) 816-2300,themeltdown.com,435 W Bandera Rd,Boerne,TX,78006,restaurant,3.4,33
+email,The Pasture,,Owner,thepastureboerne@gmail.com,generic,,(830) 321-0252,thepastureboerne.com,10254 Johns Rd,Boerne,TX,78006,event venue,,
+email,Top of the Hill RV Resort & Cabins,,Owner,tohmanagers@gmail.com,generic,,(830) 537-3666,topofthehillrvresort.com,12 Green Cedar Rd,Boerne,TX,78006,resort hotel,4.3,343
+email,Tusculum Brewing Company,,Owner,paige@tusculum.beer,generic,,(830) 428-0596,tusculum.beer,236 S Main St,Boerne,TX,78006,brewpub,4.6,267
+email,Valeria Restaurant,,Owner,keith_kuhn@hotmail.com,generic,,(830) 331-1393,valeriarestaurant.com,109 Waterview Pkwy STE 105,Boerne,TX,78006,restaurant,4.3,310
+email,Wayland Baptist University - Boerne,,Owner,andrew.marquez@wbu.edu,generic,,(210) 618-7093,wbu.edu,201 Charger Blvd,Boerne,TX,78006,university,,
+email,Z's Wood Fired Pizza,,Owner,zswoodfiredpizza@gmail.com,generic,,(830) 331-1212,zswoodfiredpizza.com,118 Old San Antonio Rd,Boerne,TX,78006,pizza restaurant,4.5,1043
+email,Conroy's Irish Pub,,Owner,greenoakstavern@gmail.com,generic,,(210) 845-1106,conroysusa.com,9091 Fair Oaks Pkwy,Boerne,TX,78015,restaurant,4,690
+email,El Mirasol At Napa Oaks,,Owner,verso.elpaso@gmail.com,generic,,(210) 957-1930,elmirasolsa.com,27650 I-10 Suite 115,Boerne,TX,78015,restaurant,4.4,234
+email,Luv Bugs Daycare,,Owner,courtney@luvbugsdaycare.com,generic,,(210) 818-3385,luvbugsdaycare.com,Ralph Fair Rd,Boerne,TX,78015,day care center,,
+email,El poblano,,Owner,raulalexander1985@gmail.com,generic,,(830) 714-5300,elpoblanofairoaksranch.com,29202 Ralph Fair Rd #100,Fair Oaks Ranch,TX,78015,mexican restaurant,4.1,99
+email,"Sugar and Spice Desserts, LLC.",,Owner,sugarandspicedessertsllc@gmail.com,generic,,(817) 996-1596,sugarandspicedessertsllc.com,Texas 78130,,TX,78130,bakery,,
+email,2tarts Bakery,April Landerman,Owner,april@2tarts.com,personal,,(830) 387-4606,2tarts.com,139 N Castell Ave #300,New Braunfels,TX,78130,bakery,4.4,1433
+email,A Tan Asian Bistro & Sushi Bar,,Owner,atanseguin@gmail.com,generic,,(830) 620-1888,atansushibar.com,1528 E Common St #15,New Braunfels,TX,78130,japanese restaurant,4.3,839
+email,Adobe Cafe,Fred Valdez,Owner,fvaldez@adobecafenb.com,personal,,(830) 620-4433,adobecafenb.com,124 S Business IH 35,New Braunfels,TX,78130,mexican restaurant,4.5,3160
+email,Arlan's Market,,Owner,info@arlansmarket.com,generic,,(830) 625-3714,arlansmarket.com,559 W San Antonio St,New Braunfels,TX,78130,grocery store,4.4,110
+email,Art House Cakery,,Owner,arthousecakery@gmail.com,generic,,(830) 481-7717,arthousecakery.com,343 W Bridge St,New Braunfels,TX,78130,bakery,4.8,52
+email,Avery's Kitchen LLC,,Owner,averyskitchen@outlook.com,generic,,(830) 214-0506,averyskitchentx.com,2063 Central Plaza Ste 107,New Braunfels,TX,78130,american restaurant,4.6,909
+email,Bella Sera New Braunfels,,Owner,bellaseranb@gmail.com,generic,,(830) 214-0406,bellaseranewbraunfels.com,259 TX-337 Loop,New Braunfels,TX,78130,pizza restaurant,4.3,406
+email,Betty Lou Coffee Co,,Owner,bettyloucoffeeco@gmail.com,generic,,(830) 387-0525,bettyloucoffeeco.com,231 Landa St,New Braunfels,TX,78130,coffee shop,4.9,104
+email,Big Bib BBQ,Stanley Shropshire,Owner,stanley@thebigbib.com,personal,,(830) 608-0422,thebigbib.com,508 Landa St,New Braunfels,TX,78130,barbecue restaurant,4.4,173
+email,Birria Haus,,Owner,jcskitchenandcatering@gmail.com,generic,,(830) 387-1056,birria-haus.square.site,1760 S Business 35,New Braunfels,TX,78130,taco restaurant,4.5,33
+email,Bonzai Steak and Sushi Restaurant,,Owner,bonzainewbraunfels@gmail.com,generic,,(830) 625-2628,bonzaitexas.com,606 S Walnut Ave # 110,New Braunfels,TX,78130,japanese restaurant,4.2,1147
+email,Calvary Baptist Academy,,Owner,office@cbctexas.org,generic,,(830) 629-0049,cbatexas.org,177 W Klein Rd,New Braunfels,TX,78130,school,3.4,13
+email,Cation on the Guadalupe,,Owner,events@cationontheguadalupe.com,generic,,(830) 402-4886,cationontheguadalupe.com,760 E Mather St,New Braunfels,TX,78130,hotel,4.8,27
+email,"Cody's Restaurant, Bar, & Patio NB",,Owner,codysnb188south@gmail.com,generic,,(830) 609-9194,codyssmtx.com,188 S Castell Ave,New Braunfels,TX,78130,restaurant,4.5,211
+email,Columbus Club,Teri Taylor,Owner,teri@columbusclubhall.com,personal,,(830) 625-2279,columbusclubhall.com,111 Landa St,New Braunfels,TX,78130,event venue,4.5,35
+email,Comal Crawfish Company,,Owner,3ccrawfish@gmail.com,generic,,(830) 643-5939,comalcrawfishnbtx.com,311 FM306 #1B,New Braunfels,TX,78130,seafood restaurant,4.1,843
+email,Coopers Old Time Pit Bar-B-Que,Terry Wootan,Owner,terry@coopersbbq.com,personal,,(830) 627-0627,coopersbbq.com,1125 TX-337 Loop,New Braunfels,TX,78130,barbecue restaurant,4.4,3721
+email,Cravings,,Owner,cravingsnb6s@gmail.com,generic,,(830) 626-2728,cravingsnb.com,712 W San Antonio St,New Braunfels,TX,78130,sandwich shop,4.7,452
+email,Crust Pizza Co. - New Braunfels,Carl Comeaux,Owner,carl@crustpizzaco.com,personal,,(830) 830-5188,crustpizzaco.com,2955 Town Center Dr #400,New Braunfels,TX,78130,pizza restaurant,4.6,350
+email,Dollar Taco Food Truck and Catering,,Owner,dollartacofoodtruck@gmail.com,generic,,,dollartaconb.com,1390 McQueeney Rd,New Braunfels,TX,78130,mexican restaurant,4.1,28
+email,Dos Rios Mexican Bar & Grill,,Owner,contact@dosriosnb.com,generic,,(830) 609-9556,dosriosnb.com,1281 N Academy Ave,New Braunfels,TX,78130,mexican restaurant,4.2,1610
+email,Downtown Social,,Owner,brooklyn.dtsevents@gmail.com,generic,,(830) 214-6650,downtownsocialnb.com,386 W San Antonio St,New Braunfels,TX,78130,restaurant,4.3,1094
+email,El Tapatio Mexican Restaurant,,Owner,info.eltapatiorestaurant@gmail.com,generic,,(830) 608-8036,eltapatiorestaurantnb.com,220 S Seguin Ave,New Braunfels,TX,78130,mexican restaurant,4.1,1230
+email,emerald Whisk,,Owner,info@emeraldwhisktx.com,generic,,(830) 358-6623,emeraldwhisktx.com,1130 Merge Ln,New Braunfels,TX,78130,bakery,4.7,23
+email,Faust Brewing Company,,Owner,brandiwhite@faustbrewing.com,generic,,(830) 609-9086,faustbrewing.com,499 S Castell Ave,New Braunfels,TX,78130,brewery,4.6,144
+email,Fork and Spoon,,Owner,alexis@frgllc.com,generic,,(830) 626-6999,forkandspoontexas.com,651 N Business Interstate Hwy 35 Suite 1150,New Braunfels,TX,78130,restaurant,4.4,1848
+email,Freddy C's Bar & Patio,,Owner,nbtxfreddyc@gmail.com,generic,,(830) 358-7050,freddycnbtx.com,2031 Central Plaza #101,New Braunfels,TX,78130,bar & grill,4.5,164
+email,Freiheit Country Store,,Owner,events.freiheitcs@gmail.com,generic,,(830) 358-7148,freiheitcountrystore.net,2157 FM1101,New Braunfels,TX,78130,country food restaurant,4.4,3053
+email,Garcia's Mexican Food Restaurant New Braunfels,,Owner,garciasbastrop16@gmail.com,generic,,(830) 226-7047,garciasrestaurants.org,1050 FM306 Suite 101,New Braunfels,TX,78130,restaurant,4.2,145
+email,Giza Egyptian Eatery,,Owner,gizaegyptianeatery@gmail.com,generic,,(830) 318-5043,gizaegyptianeatery.com,255 N Business Interstate Hwy 35,New Braunfels,TX,78130,mediterranean restaurant,4.7,143
+email,Gristmill River Restaurant & Bar,,Owner,mail@gruenetexas.com,generic,,(830) 625-0684,gristmillrestaurant.com,1287 Gruene Rd,New Braunfels,TX,78130,american restaurant,4.6,12900
+email,Gruene Coffee Haus,,Owner,gruenebeans@gruenecoffee.com,generic,,(830) 625-5527,gruenecoffee.com,1720 Hunter Rd,New Braunfels,TX,78130,coffee shop,4.7,1037
+email,Gruene River Grill,,Owner,grg@gruenerivergrill.com,generic,,(830) 624-2300,gruenerivergrill.com,1259 Gruene Rd,New Braunfels,TX,78130,american restaurant,4.6,4516
+email,Gruene River Hotel & Retreat,,Owner,info@grueneriverhotel.com,generic,,(830) 643-1234,grueneriverhotel.com,1235 Gruene Rd,New Braunfels,TX,78130,hotel,4.9,286
+email,Guadalajara Mexican Restaurant,,Owner,info.guadalajararestaurant@gmail.com,generic,,(830) 608-1664,guadalajararestaurantnb.com,105 S I-35 South Frontage Rd,New Braunfels,TX,78130,mexican restaurant,4.1,1582
+email,Happy Cow Bar and Grill,,Owner,management@happycowbar.com,generic,,(512) 667-7510,happycowbar.com,9103 FM1102,New Braunfels,TX,78130,bar & grill,4.4,479
+email,Happy Dragon,,Owner,happydragondelivery@gmail.com,generic,,(830) 609-9709,happydragondelivery.com,1671 I-35 Ste 311,New Braunfels,TX,78130,chinese restaurant,3.7,855
+email,Hill Country Inn & Suites,,Owner,hillcountry.nbtx@gmail.com,generic,,(830) 629-1155,hillcountrynb.com,510 TX-46,New Braunfels,TX,78130,hotel,3.2,369
+email,Holy Grounds Coffee Truck,,Owner,holygroundscoffeehousefb@gmail.com,generic,,,holygroundscoffeeshop.com,1171 Gruene Rd,New Braunfels,TX,78130,coffee stand,5,6
+email,HTeaO,Justin Howe,Owner,justin@hteao.com,personal,,,hteao.com,1042 FM306,New Braunfels,TX,78130,coffee shop,5,7
+email,Iron Horse Bar & Grill,,Owner,ironhorsenbtx@gmail.com,generic,,(830) 606-1610,ironhorsegrillnbtx.com,1030 N Business Interstate Hwy 35,New Braunfels,TX,78130,american restaurant,4.3,1137
+email,Ironsides Craft Bar at TSR,,Owner,info@texasskiranch.com,generic,,(830) 627-2843,lokisaxehaus.com,6700 I 35 N Suite 102,New Braunfels,TX,78130,bar,4.6,9
+email,Kings & Queens Ballroom,,Owner,nbeventcenter@gmail.com,generic,,(830) 708-2014,nbeventcenter.com,442 Stolte Rd,New Braunfels,TX,78130,event venue,4.4,102
+email,Kora Kora Coffee,,Owner,korakoracoffee@gmail.com,generic,,(830) 643-1309,korakoracoffee.com,2348 Gruene Lake Dr Suite B,New Braunfels,TX,78130,coffee shop,4.6,494
+email,Laika Cheesecake & Espresso,Anna Afanasaieva,Owner,anna@laikacheesecakes.com,personal,,(830) 359-5336,laikacheesecakes.com,1430 Unicorn Ave ste 105,New Braunfels,TX,78130,bakery,4.8,330
+email,Landa Park Golf Course,,Owner,qalexander@nbtexas.org,generic,,(830) 221-4340,landaparkgolfcourse.com,180 Golf Course Rd,New Braunfels,TX,78130,public golf course,4.6,277
+email,Las Fontanas Creekside,,Owner,lasfontanasmexicankitchen@gmail.com,generic,,(830) 627-4551,lasfontanaskitchen.com,2031 Central Plaza #103,New Braunfels,TX,78130,mexican restaurant,4.3,415
+email,Le Citron European Cafe & Bistro,,Owner,lecitronevents@gmail.com,generic,,(830) 312-5090,lecitroncafe.com,173 S Seguin Ave,New Braunfels,TX,78130,coffee shop,4.1,376
+email,Lolli's Daycare and Preschool,,Owner,lollisdaycareandpreschool@gmail.com,generic,,(830) 837-5277,lollisdaycare.com,984 W San Antonio St,New Braunfels,TX,78130,day care center,5,6
+email,Los Cucos Mexican Cafe,Sergio Cabrera,Owner,sergioc@loscucos.com,personal,,(830) 624-8770,loscucos.com,1310 E Common St,New Braunfels,TX,78130,mexican restaurant,3.9,1310
+email,"Marco Polo Cheesesteaks, Subs, and Paninis",,Owner,mpolo897@gmail.com,generic,,(830) 627-9587,marcopolocheesesteak.com,961 S Business IH 35 #1,New Braunfels,TX,78130,cheesesteak restaurant,4.4,376
+email,McAdoo's Seafood Company,Pat Wiggins,Owner,pwiggins@mcadoos.com,personal,,(830) 629-3474,mcadoos.com,196 N Castell Ave,New Braunfels,TX,78130,seafood restaurant,4.6,4230
+email,Mercy House New Braunfels,,Owner,events@mercyhouse.net,generic,,(830) 624-7702,mercy.house,550 Rock St,New Braunfels,TX,78130,assisted living facility,4.9,50
+email,Mochas & Javas,Kevin Carswell,Owner,kevin@mochasandjavas.com,personal,,,mochasandjavas.com,2965 I 35 N Frontage Rd,New Braunfels,TX,78130,coffee shop,4.4,8
+email,Muck & Fuss Craft Beer and Burgers,,Owner,contact@muckandfuss.com,generic,,(830) 255-7055,muckandfuss.com,295 E San Antonio St,New Braunfels,TX,78130,restaurant,4.7,4892
+email,Naturally Cafe,,Owner,manager@naturallynb.com,generic,,(830) 214-6300,naturallynb.com,2302 Gruene Lake Dr,New Braunfels,TX,78130,restaurant,4.4,313
+email,New Braunfels Coffee,,Owner,newbraunfelscoffee@yahoo.com,generic,,(830) 643-0098,newbraunfelscoffee.com,489 Main Plaza,New Braunfels,TX,78130,cafe,4.3,646
+email,New York Pizza Pub,,Owner,marketing.nypp@gmail.com,generic,,(830) 626-9782,ny-pizzapub.com,2345 TX-337 Loop,New Braunfels,TX,78130,pizza restaurant,4.4,1439
+email,Ohana Poke & Sushi Burrito,,Owner,ohanatexas@gmail.com,generic,,(830) 627-9007,ohanatexas.com,651 N Business Interstate Hwy 35 #1320,New Braunfels,TX,78130,seafood restaurant,4.5,525
+email,Pass The Chicken,,Owner,passthechicken50@gmail.com,generic,,(210) 954-4003,passthechicken.com,840 S Business IH 35,New Braunfels,TX,78130,restaurant,4.8,46
+email,"Pho Na Vietnamese & Chinese Cuisine (New Braunfels, Texas)",,Owner,tonyle2567@gmail.com,generic,,(830) 302-4578,phonavietnamesecuisine.com,272 FM306 #128,New Braunfels,TX,78130,pho restaurant,4.6,245
+email,Phoenix Saloon,Ross Fortune,Owner,ross@thephoenixsaloon.com,personal,,(830) 643-1400,thephoenixsaloon.com,193 W San Antonio St,New Braunfels,TX,78130,bar,4.4,1243
+email,Pour Haus Patio Bar,,Owner,info@pourhausnb.com,generic,,(830) 214-6033,pourhausnb.com,343 W San Antonio St,New Braunfels,TX,78130,bar,4.5,1564
+email,Prince Solms Inn,,Owner,princesolmsinnnb@gmail.com,generic,,(830) 312-5387,princesolmsinn.com,295 E San Antonio St,New Braunfels,TX,78130,hotel,4.6,132
+email,Red Roof Inn New Braunfels,Zack Gharib,Owner,zgharib@redroof.com,personal,,(830) 626-7000,redroof.com,815 S I-35 South Frontage Rd,New Braunfels,TX,78130,hotel,3,428
+email,Rise Up NBTX,,Owner,info@riseupnbtx.com,generic,,,riseupnbtx.com,625 Central Pkwy Suite 106,New Braunfels,TX,78130,restaurant,3,31
+email,River City Catering,,Owner,info@rivercitycatering.com,generic,,(830) 237-1984,rivercitycatering.com,348 Alves Ln,New Braunfels,TX,78130,catering food and drink supplier,5,6
+email,Roost,,Owner,info@theroostcafetx.com,generic,,(830) 214-6745,roosttexas.com,2124 Gabriels Pl,New Braunfels,TX,78130,deli,4.1,357
+email,Roosters Run,,Owner,roosterruncafe@gmail.com,generic,,(832) 604-7888,roostersrun.com,2966 Cold Spring Dr,New Braunfels,TX,78130,chicken wings restaurant,3.4,14
+email,"Rudy's ""Country Store"" and Bar-B-Q",,Owner,weborders@rudys.com,generic,,(830) 609-3337,rudysbbq.com,844 Loop 337,New Braunfels,TX,78130,barbecue restaurant,4.5,2461
+email,Scores Sports Bar & Grill,,Owner,scores.nb@gmail.com,generic,,(830) 620-9091,scoresnbtx.com,223 W San Antonio St,New Braunfels,TX,78130,bar & grill,4.3,495
+email,Sea Island Shrimp House,,Owner,contactus@shrimphouse.com,generic,,(830) 387-4809,shrimphouse.com,154 Creekside Crossing,New Braunfels,TX,78130,seafood restaurant,4.3,3001
+email,Sidecar,,Owner,lora@muckandfuss.com,generic,,(830) 255-7432,sidecarnb.com,295 E San Antonio St,New Braunfels,TX,78130,cocktail bar,4.7,351
+email,Sophie's Gasthaus,,Owner,info@sophiesgasthaus.com,generic,,(830) 627-9025,sophiesgasthaus.com,487 W San Antonio St,New Braunfels,TX,78130,hotel,4.9,67
+email,Spud Ranch,,Owner,spudranchtx@gmail.com,generic,,(830) 387-4466,spudranch.com,118 Common St,New Braunfels,TX,78130,american restaurant,4.6,1320
+email,Sweet Bites by Lizzie,,Owner,info@sweetbitesmv.com,generic,,(830) 765-9487,sweetbitesnb.com,954 W San Antonio St,New Braunfels,TX,78130,bakery,4.9,69
+email,Taqueria El Sazon Tapatio,,Owner,elsazonmn@gmail.com,generic,,(830) 620-9440,taqueriaelsazontapatio.shop,490 TX-46,New Braunfels,TX,78130,mexican restaurant,4.4,1493
+email,Tavern on Castell,Michelle Lyons,Owner,michelle@tavernoncastell.com,personal,,(830) 387-4064,tavernoncastell.com,208 S Castell Ave,New Braunfels,TX,78130,bar & grill,4.5,121
+email,Texas Bistro At Park View,Collin Campion,Owner,collin@txbistro.com,personal,,(830) 302-7538,txbistro.com,1932 S Seguin Ave #209,New Braunfels,TX,78130,american restaurant,4.7,963
+email,The Birdhouse,Ross Wilkinson,Owner,ross@thebirdhousetx.com,personal,,(830) 532-7800,thebirdhousetx.com,1617 New Braunfels St,New Braunfels,TX,78130,american restaurant,4.4,947
+email,The Chapter Co.,,Owner,info@thechapterco.com,generic,,(830) 312-7011,thechapterco.com,278 W San Antonio St,New Braunfels,TX,78130,coffee shop,4.7,61
+email,The Grapevine,,Owner,thegrapevine@gruenetexas.com,generic,,(830) 606-0093,grapevineingruene.com,1612 Hunter Rd,New Braunfels,TX,78130,wine bar,4.5,546
+email,The Gruene Door,,Owner,info@thegruenedoor.com,generic,,(830) 629-2600,thegruenedoor.com,2360 Gruene Lake Dr,New Braunfels,TX,78130,new american restaurant,4.6,729
+email,The Mess Around at Crosswalk,,Owner,hiring@dothemessaround.com,generic,,(830) 620-7200,dothemessaround.com,471 Main Plaza,New Braunfels,TX,78130,southern restaurant (us),4.3,658
+email,The Other Place Resort,,Owner,getaway@theotherplaceresort.com,generic,,(830) 625-5114,theotherplaceresort.com,385 The Other Pl Dr,New Braunfels,TX,78130,resort hotel,4.5,311
+email,The River Venue,,Owner,info@milltownnb.com,generic,,(830) 321-0827,milltownhistoricdistrictnb.com,478 Porter St,New Braunfels,TX,78130,event venue,4.8,25
+email,The Venue,,Owner,thevenue@rcnb.org,generic,,(830) 626-3500,thevenuenb.com,2032 Central Plaza,New Braunfels,TX,78130,event venue,4.7,95
+email,The Venue at Landmark,,Owner,lifelongweddingceremonies6@gmail.com,generic,,(830) 626-8042,thevenueatlandmark.com,144 Landa St Suite Clubroom,New Braunfels,TX,78130,event venue,,
+email,"The Villa | Gruene, TX",,Owner,info@drinklokal.com,generic,,(830) 344-0055,drinklokal.com,1190 Gruene Rd,New Braunfels,TX,78130,live music bar,4.6,181
+email,Union Station Diner,,Owner,unionstationdiner@yahoo.com,generic,,(830) 627-1727,unionstationdinernb.com,512 E San Antonio St,New Braunfels,TX,78130,american restaurant,4.6,1800
+email,Up & Downs Golf Bar,,Owner,upanddownsgolfbar@gmail.com,generic,,(830) 627-4000,upanddownsgolfbar.com,2163 Stephens Pl,New Braunfels,TX,78130,sports bar,5,24
+email,Water 2 Wine,Dane Aziz,Owner,dane@water2wine.com,personal,,(830) 609-9463,water2wine.com,185 S Seguin Ave,New Braunfels,TX,78130,winery,4.9,127
+email,West River House,,Owner,wrphoa.email@gmail.com,generic,,(203) 515-2391,westriverhousetexas.com,1193 Lone Star Dr,New Braunfels,TX,78130,event venue,3.9,15
+email,Wicked Voodoo Espresso - Creekside Crossing,,Owner,wickedvoodooespresso@gmail.com,generic,,(830) 358-1118,wickedvoodooespresso.com,2154 Gabriels Pl #106,New Braunfels,TX,78130,coffee shop,4.6,583
+email,Willie's Grill & Icehouse,,Owner,onlineordering@williesrestaurants.com,generic,,(830) 620-5200,williesgrillandicehouse.com,2966 Cold Spring Dr,New Braunfels,TX,78130,american restaurant,4.5,4009
+email,Winery on the Gruene,,Owner,info@gruenewinery.com,generic,,(830) 608-1976,gruenewinery.com,1308 Gruene Rd,New Braunfels,TX,78130,winery,4.5,264
+email,Wing Daddy's - New Braunfels/Creekside,Ryan McNellis,Owner,ryan@wingdaddys.com,personal,,(830) 625-9464,wingdaddys.com,2831 Town Center Dr,New Braunfels,TX,78130,chicken wings restaurant,3.5,1109
+email,Wings and Rings,Nader Masadeh,Owner,nmasadeh@wingsandrings.com,personal,,(830) 626-9464,wingsandrings.com,983 TX-337 Loop,New Braunfels,TX,78130,chicken wings restaurant,4.3,1483
+email,5 Stones Artisan Brewery,,Owner,taylor@5stonesbrewery.com,generic,,(830) 609-9046,5stonesbrewery.com,11335 FM1863,New Braunfels,TX,78132,brewery,4.8,356
+email,Big Hops New Braunfels,,Owner,rob@bighops.com,generic,,(830) 312-7788,bighops.com,2188 TX-46 Suite 107,New Braunfels,TX,78132,bar,4.9,35
+email,breakfast.,,Owner,owner@breakfastnbtx.com,generic,,(830) 837-5268,breakfastnbtx.com,2168 Oak Run Pkwy Suite 102,New Braunfels,TX,78132,restaurant,4.6,262
+email,DoubleDave's Pizzaworks,,Owner,contactus@doubledaves.com,generic,,(830) 606-3283,doubledaves.com,2164 Gabriels Pl #105,New Braunfels,TX,78132,pizza restaurant,4.4,562
+email,Guadalupe Brewing Company & Pizza Kitchen,,Owner,guadalupebrewing.kitchen@gmail.com,generic,,(830) 241-2431,guadalupebrew.com,1586 Wald Rd,New Braunfels,TX,78132,brewpub,4.7,1024
+email,Hometown Pastries,,Owner,team@hometownpastries.com,generic,,(830) 629-6726,hometownpastries.com,154 Quarry Point,New Braunfels,TX,78132,pastry shop,5,3
+email,John Newcombe Country Club,,Owner,p.miller@cliffdrysdale.com,generic,,(830) 625-2005,newkscc.com,625 Mission Valley Rd,New Braunfels,TX,78132,country club,4.5,64
+email,"La Cruz de Comal Wines, Ltd.",,Owner,ld3@gvtc.com,generic,,(713) 725-4260,lacruzdecomalwines.com,7405 Farm To Market Rd 2722,New Braunfels,TX,78132,winery,4.5,73
+email,La Dolce Vita Estates,,Owner,ladolcevita@weareyourevent.com,generic,,(512) 766-4483,ladolcevitaestates.com,2230 Bunker St,New Braunfels,TX,78132,event venue,3.9,27
+email,Lone Star Float House And Grill,,Owner,boatmoosehead@gmail.com,generic,,(830) 907-3866,lonestarfloathouse.com,7430 River Rd,New Braunfels,TX,78132,hamburger restaurant,4.6,1028
+email,New Braunfels ER & Hospital,,Owner,info@nberhospital.com,generic,,(830) 402-2170,nberhospital.com,3221 Commercial Cir,New Braunfels,TX,78132,hospital,4.8,980
+email,Oaktree Assisted Living,,Owner,info@mainstreetsl.com,generic,,(830) 608-9222,oaktreeassistedliving.com,1750 TX-46,New Braunfels,TX,78132,assisted living facility,4.5,24
+email,River Road Pizza Co.,,Owner,riverroadpizzacompany@gmail.com,generic,,(737) 242-0919,riverroadpizzaco.com,201 Mt Breeze Camp,New Braunfels,TX,78132,pizza restaurant,5,2
+email,T Bento Hibachi Sushi Bar,,Owner,t.bentonewbraunfels@gmail.com,generic,,(830) 214-0306,tbentohibachisushibar.com,2188 TX-46,New Braunfels,TX,78132,japanese restaurant,4.6,151
+email,The Chandelier of Gruene,,Owner,info@chandelierofgruene.com,generic,,(830) 217-1712,chandelierofgruene.com,1924 Bretzke Ln,New Braunfels,TX,78132,event venue,4.8,371
+email,The Gainz Bakery,,Owner,thegainzbakery@gmail.com,generic,,(830) 832-8866,thegainzbakery.com,625 Mission Valley Rd,New Braunfels,TX,78132,cafe,3.7,3
+email,The Reel Seafood & Grill,,Owner,reel@caddellrestaurants.com,generic,,(830) 214-6103,reelseafoodhouse.com,1683 West State Highway 46 #235,New Braunfels,TX,78132,seafood restaurant,4.3,1107
+email,Tia's Taco Hut,,Owner,tias.tacohutsa@gmail.com,generic,,(830) 358-7150,tiastacohuttx.com,2180 TX-46,New Braunfels,TX,78132,taco restaurant,4,331
+email,Treehouse Lodge,,Owner,drum@gvtc.com,generic,,,drumresorts.com,2170 Ponderosa Dr,New Braunfels,TX,78132,hotel,4.2,6
+email,Valkyrie's Kiss Mead,,Owner,sales@vkissmead.com,generic,,(830) 481-2101,valkyrieskissmead.com,6500 State Hwy 46 W,New Braunfels,TX,78132,bar,5,102
+email,Élan Westpointe at New Braunfels,,Owner,nformolo@elanwestpointe.com,generic,,(830) 400-4265,elanwestpointe.com,2140 Independence Dr,New Braunfels,TX,78132,assisted living facility,4.3,84
+email,Allen's B's N D's,Allen,Owner,allen@allensbsnds.com,personal,,(726) 610-5129,allensbsnds.com,1985 FM2673,Canyon Lake,TX,78133,american restaurant,4.8,146
+email,Be Sweet Lemonade,,Owner,allirv.cat77@gmail.com,generic,,(210) 792-3001,besweetlemonade.square.site,1642 FM2673,Canyon Lake,TX,78133,catering food and drink supplier,5,4
+email,Canyon City Grill,,Owner,canyoncityburgers@gmail.com,generic,,(830) 964-3640,canyoncitygrilltx.com,14601 FM306,Canyon Lake,TX,78133,hamburger restaurant,4.7,959
+email,Chick-fil-A Food Trailer at Canyon Lake,,Owner,support@foodtruck.pub,generic,,(830) 708-9946,foodtruck.pub,1642 FM2673,Canyon Lake,TX,78133,restaurant,3.7,3
+email,Dam Red Barn,,Owner,damredbarnmusic@gmail.com,generic,,(830) 964-3276,damredbarn.com,16520 S Access Rd,Canyon Lake,TX,78133,bar & grill,4.5,620
+email,Elio's Osteria e Pizzeria,,Owner,info@eliospizzeriatx.com,generic,,(830) 964-6200,eliospizzeriatx.com,1834 FM2673,Canyon Lake,TX,78133,restaurant,4.5,329
+email,Front Porch Tamales,,Owner,frontporchtamales@gmail.com,generic,,(210) 541-2744,frontporchtamales.com,8389 FM2673,Canyon Lake,TX,78133,tamale shop,5,20
+email,Gennaro's Trattoria,,Owner,gennarostrattoria@gmail.com,generic,,(830) 899-2800,gennarostrattoria.com,10018 Startz Rd,Canyon Lake,TX,78133,italian restaurant,4.7,2578
+email,Goofy's Grill,,Owner,tas521@ymail.com,generic,,(833) 998-5478,goofysgrill.com,13124 FM306,Canyon Lake,TX,78133,restaurant,4.1,973
+email,Happy Hoagie,,Owner,tasty@happyhoagie.com,generic,,,happyhoagie.com,145 FM2673 suite c,Canyon Lake,TX,78133,restaurant,4.8,39
+email,Hill country resort,John Staten,Owner,john@holidayinnclub.com,personal,,(830) 935-4355,holidayinnclub.com,599-401 April Dr,Canyon Lake,TX,78133,hotel,4.4,135
+email,Holiday Lodge on Canyon Lake,,Owner,creekhollowcabins@gmail.com,generic,,(830) 964-3693,holidaylodgetexas.com,537 Skyline Dr #4894,Canyon Lake,TX,78133,motel,4.8,185
+email,Horseshoe Riverside Lodge,,Owner,horseshoeriverside@gmail.com,generic,,(830) 964-3600,horseshoeriverside.com,12381 FM306,Canyon Lake,TX,78133,motel,4.6,239
+email,Italian Garden Cafe (Canyon Lake),,Owner,happyd11@msn.com,generic,,(830) 935-3704,italiangarden5.godaddysites.com,18220 FM306,Canyon Lake,TX,78133,italian restaurant,4.3,1871
+email,Kids Cove Preschool and Daycare,,Owner,sclifton@northshore-umc.org,generic,,(830) 521-7615,northshore-umc.org,23880 N Cranes Mill Rd,Canyon Lake,TX,78133,school,5,1
+email,La Pasadita Cocina Mexicana,,Owner,lapasadita1140@gmail.com,generic,,(830) 223-7070,lapasaditacocinamexicanatx.com,18061 FM306,Canyon Lake,TX,78133,mexican restaurant,4.2,588
+email,Las Barcas Tex-Mex Grill,,Owner,lasbarcastexmex@gmail.com,generic,,(830) 899-2516,lasbarcastexmex.com,10103 FM2673,Canyon Lake,TX,78133,mexican restaurant,4,1091
+email,Lucky's Sports Bar & Grill,,Owner,sloaner2@yahoo.com,generic,,(830) 935-3115,luckyssportsbarandgrill.com,18100 FM306,Canyon Lake,TX,78133,american restaurant,4.2,1090
+email,Maven's Inn & Grill,,Owner,mavenscanyonlake@gmail.com,generic,,(830) 899-2017,mavenscanyonlake.com,10530 FM2673,Canyon Lake,TX,78133,restaurant,4.5,417
+email,Pier Sushi,,Owner,service@piersushi.com,generic,,(830) 964-2130,piersushi.com,145 FM2673 Ste B,Canyon Lake,TX,78133,sushi restaurant,4.7,435
+email,Pure Pastures,,Owner,holler@purepasturestx.com,generic,,(830) 310-1882,purepasturestx.com,598 Thumper Ln,Canyon Lake,TX,78133,grocery store,5,50
+email,Rolling Stoves food Truck,,Owner,robinteal@me.com,generic,,(210) 514-8145,rollingstovescanyonlake.com,161 Canyon Bend,Canyon Lake,TX,78133,american restaurant,4.6,12
+email,Shanty Tiki Bar,,Owner,cy@hotmail.com,generic,,(830) 964-5959,cyrusramsey.com,12100 FM306,Canyon Lake,TX,78133,bar,4.2,36
+email,Startz Cafe,,Owner,startzcafe@gmail.com,generic,,(830) 899-7522,startzcafe.com,10350 Startz Rd,Canyon Lake,TX,78133,cafe,4.4,706
+email,Tacos Don Chente,,Owner,tacosdonchenteofficial@aol.com,generic,,(830) 302-9124,tacosdonchenteofficial.com,1855 FM2673,Canyon Lake,TX,78133,taco restaurant,4.8,430
+email,The Claire Hotel,,Owner,sales@theclairehotel.com,generic,,(830) 935-3430,theclairehotel.com,21400 FM306,Canyon Lake,TX,78133,hotel,4.4,247
+email,The Juniper Ranch & Retreat,,Owner,thejuniperranchandretreat@gmail.com,generic,,(830) 282-4446,thejuniperranchandretreat.com,111 Pegg Ranch,Canyon Lake,TX,78133,hotel,4.6,21
+email,Wildflour Artisan Bakery & Grill,,Owner,wildflourcatering2673@gmail.com,generic,,(830) 964-2159,wildflourbakeryandgrill.com,2000 FM2673,Canyon Lake,TX,78133,restaurant,4.6,1597
+email,Barbarossa Trough,,Owner,events.trough@gmail.com,generic,,,barbarossatrough.com,8901 Barbarosa Rd,Geronimo,TX,78155,bar,4.3,44
+email,1916 Bar & Bistro at The Aumont,,Owner,1916barandbistro@gmail.com,generic,,(830) 433-4024,1916barandbistro.com,301 N Austin St,Seguin,TX,78155,bar & grill,4.5,327
+email,Argent Court Assisted Living,Stephanie Barr,Owner,stephanie.barr@argentcourt.com,personal,,(830) 372-1177,argentcourt.com,953 S Hwy 123 Byp,Seguin,TX,78155,assisted living facility,4.6,19
+email,Court Street Coffee Shop,,Owner,courtstreetcoffeeseguin@gmail.com,generic,,(830) 379-7711,courtstreetcoffeeshop.com,301 N Austin St,Seguin,TX,78155,cafe,4.7,583
+email,Davila's BBQ,,Owner,davilasbbq@gmail.com,generic,,(830) 379-5566,davilasbbq.com,418 W Kingsbury St,Seguin,TX,78155,barbecue restaurant,4.2,1164
+email,El Patron Bar & Grill Mexican Restaurant,,Owner,elpatronbargrillseguintexas@gmail.com,generic,,(830) 433-4123,elpatronbargrillseguintx.com,1003 TX-123,Seguin,TX,78155,mexican restaurant,4.4,140
+email,Emanuel's Lutheran Day School,,Owner,dayschool@elcseguin.org,generic,,(830) 372-0332,eldsseguin.org,310 N Travis St,Seguin,TX,78155,school,3.8,10
+email,Garcia's Mexican Restaurant,,Owner,info@garciasmexicanrestaurants.com,generic,,(830) 549-5705,garciasmexicanrestaurant.cfd,1546 TX-46,Seguin,TX,78155,mexican restaurant,4.3,1782
+email,Grand Buffet Seguin,,Owner,lehcarhospitality@gmail.com,generic,,(830) 379-8008,grandbuffetx.com,1463 E Court St,Seguin,TX,78155,asian restaurant,4.2,1802
+email,Guadalupe County Fair,,Owner,gcfair@gmail.com,generic,,(830) 379-6477,gcfair.org,728 Midway,Seguin,TX,78155,event venue,4.2,66
+email,Johnny Pickles Distillery,,Owner,info@johnnypicklesdistillery.com,generic,,(512) 777-0044,johnnypicklesdistillery.com,1711 N Austin St,Seguin,TX,78155,distillery,4.9,39
+email,Johnny's Bar-B-Que,,Owner,johnnysbbqinfo@gmail.com,generic,,(830) 379-0275,johnnysbarbque.com,6036 TX-123 BUS,Seguin,TX,78155,barbecue restaurant,4.4,752
+email,Mikey's Philly Cheesesteaks,Michael Correnti,Owner,michael@mikeyscheesesteaks.com,personal,,(830) 832-9693,mikeyscheesesteaks.com,225 N Saunders St suite 5,Seguin,TX,78155,cheesesteak restaurant,4.8,216
+email,Nolte Island Recreation Area,Darrell Nichols,Owner,dnichols@gbra.org,personal,,(830) 379-5822,gbra.org,2220 FM 466,Seguin,TX,78155,event venue,4.7,96
+email,Rusty Rooster,,Owner,contact@rustyroostertx.com,generic,,(830) 379-0099,rustyroostertx.com,1056 E Court St,Seguin,TX,78155,chicken shop,4.4,455
+email,Seguin Assisted Living,,Owner,karen@seguinassistedliving.com,generic,,(830) 379-8882,seguinassistedliving.com,226 Preston Dr,Seguin,TX,78155,assisted living facility,3.9,8
+email,Seguin Brewing Company,Brian Wallace,Owner,brian@seguinbrewing.com,personal,,(830) 463-5097,seguinbrewing.com,111 W Gonzales St,Seguin,TX,78155,brewery,4.5,295
+email,Seguin Schoolyard,,Owner,miguelseguinschoolyard@gmail.com,generic,,(830) 522-2627,seguinschoolyard.com,225 N Saunders St Ste A,Seguin,TX,78155,bar,4.7,47
+email,Starcke Park Golf Course,,Owner,grangel@seguintexas.gov,generic,,(830) 401-2490,golf.seguintexas.gov,650 River Dr W,Seguin,TX,78155,public golf course,4.4,429
+email,Su Casa Cafe,,Owner,maltaxservice@hotmail.com,generic,,(830) 379-2161,sucasacafetx.com,1142 E Kingsbury St,Seguin,TX,78155,tex-mex restaurant,4.3,814
+email,Taqueria Tequila Jalisco,,Owner,gustavorayas28@gmail.com,generic,,(830) 372-4132,taqueriatequilajalisco.shop,1005 E Kingsbury St,Seguin,TX,78155,mexican restaurant,3.8,671
+email,Texas 467 Tavern,,Owner,tx4cafe@gmail.com,generic,,(830) 433-9155,texas467tavern.com,839 FM467,Seguin,TX,78155,bar,4.5,76
+email,Texas Mead Works,,Owner,info@bluelotuswinery.com,generic,,(830) 379-9463,bluelotuswinery.com,5151 FM 20,Seguin,TX,78155,winery,4.9,66
+email,The Brick Seguin,,Owner,thebrickseguin@gmail.com,generic,,(830) 433-4212,thebrickseguin.com,736 E Kingsbury St,Seguin,TX,78155,pizza restaurant,4.7,174
+email,Walnut Springs Health & Rehabilitation,,Owner,info@summitltc.com,generic,,(830) 379-3784,summitltc.com,1637 N King St,Seguin,TX,78155,nursing home,4.6,79
+email,Willowbrook Personal Care Home,,Owner,lynn@willowbrookpch.com,generic,,(830) 303-4795,willowbrookpch.com,2430 U.S. 90 Alt W,Seguin,TX,78155,nursing home,4.5,8
+phone only,Anton's Assisted Living,,Owner,,,no email found,(210) 778-6078,antonsassistedliving.com,1033 E Blanco Rd,Boerne,TX,78006,assisted living facility,5,9
+phone only,"AppleTree Day School of Boerne, Inc.",,Owner,,,no email found,(830) 262-0743,appletreeboerne.com,18 Scenic Loop Rd #100,Boerne,TX,78006,day care center,4.5,45
+phone only,Barker and Wortman Fresh Coffee,,Owner,,,no email found,(830) 446-2281,bwcoffee.net,420 W Bandera Rd,Boerne,TX,78006,coffee shop,4.7,90
+phone only,Baskin-Robbins,,,,,no email found,(830) 331-2251,locations.baskinrobbins.com,214 W Bandera Rd,Boerne,TX,78006,ice cream shop,2.9,25
+phone only,Bear Moon Bakery Cafe,,Owner,,,no email found,(830) 816-2327,bearmoonbakery.com,401 S Main St,Boerne,TX,78006,bakery,4.6,868
+phone only,Bella Sera of Boerne,,Owner,,,no email found,(830) 816-5577,bellaseraboernetx.com,812 N Main St,Boerne,TX,78006,italian restaurant,4.4,857
+phone only,Belleori Homestead,,Owner,,,guessed email risky,(830) 446-9536,darrensclothing.com,35 Old San Antonio Rd,Boerne,TX,78006,event venue,,
+phone only,Blithe Creamery,,Owner,,,guessed email risky,(210) 704-7546,blithecreamery.com,222 S Main St,Boerne,TX,78006,ice cream shop,4.8,78
+phone only,Boerne Sweets,,Owner,,,no email found,(830) 446-0857,boernesweets.com,104 Lonesome Ln,Boerne,TX,78006,bakery and cake shop,5,2
+phone only,Cibolo Creek Brewing Co.,,Owner,,,no email found,(830) 816-5275,cibolocreekbrewing.com,448 S Main St,Boerne,TX,78006,brewpub,4.6,1608
+phone only,Cynevin Coffee,,Owner,,,guessed email bounced,(830) 331-9840,cynevincoffee.com,109 Oak Park Dr,Boerne,TX,78006,coffee shop,5,11
+phone only,Cypress Grille,,Owner,,,no email found,(830) 248-1353,cypressgrilletx.com,170 S Main St,Boerne,TX,78006,american restaurant,4.5,715
+phone only,Denny's,,Owner,,,no email found,(830) 816-2300,locations.dennys.com,435 W Bandera Rd,Boerne,TX,78006,restaurant,4.2,2114
+phone only,DeVino Cellars,,Owner,,,no email found,(830) 208-0580,bio.site,1109 S Main St #101,Boerne,TX,78006,winery,5,13
+phone only,Dog & Pony,,Owner,,,guessed email bounced,(830) 816-7669,dogandponygrill.com,1481 S Main St,Boerne,TX,78006,american restaurant,4.1,1274
+phone only,Drink Texas Boerne,,Owner,,,guessed email bounced,(830) 755-6449,drinktexas.com,31138 I-10,Boerne,TX,78006,bar,4,164
+phone only,El Chaparral-Boerne,,Owner,,,no email found,(830) 300-8302,boerne.elchaparral.com,36 Old San Antonio Rd,Boerne,TX,78006,mexican restaurant,4.3,548
+phone only,Enchanted Springs Ranch,,Owner,,,guessed email bounced,(830) 249-8222,enchantedspringsranch.com,242 TX-46 unit a,Boerne,TX,78006,event venue,4.5,340
+phone only,Franklin Park Boerne,,Owner,,,no email found,(830) 388-7408,franklinpark.org,18 Old San Antonio Rd,Boerne,TX,78006,assisted living facility,4.4,59
+phone only,Fritze's BBQ & Catering,,Owner,,,guessed email bounced,(830) 331-9903,fritzesbbq.com,926 N Main St,Boerne,TX,78006,barbecue restaurant,4.3,538
+phone only,Hillbillyz of Texas,,Owner,,,guessed email risky,(830) 336-2101,hillbillyzoftexas.com,1931 Ranch Rd 473,Boerne,TX,78006,bar,4.8,345
+phone only,Hungry Horse Restaurant and Catering,,Owner,,,no email found,(830) 816-8989,hungryhorsehillcountry.com,109 Saunders St,Boerne,TX,78006,american restaurant,4.5,2034
+phone only,Imperfect Pies Pizza,,Owner,,,guessed email risky,(210) 365-1248,imperfectpies.com,325 S Main St,Boerne,TX,78006,restaurant,5,33
+phone only,Inferno's Wood Fired Oven & Spirits,,,,,no email found,(830) 331-2023,infernospizzeria.com,1540 River Rd,Boerne,TX,78006,pizza restaurant,4.3,787
+phone only,It's Just Wings,,Owner,,,no email found,(469) 480-1011,locations.itsjustwings.com,601 W Bandera Rd,Boerne,TX,78006,chicken wings restaurant,1.5,13
+phone only,Little Caesars Pizza,,,,,no email found,(830) 249-6096,littleceasars.com,219 W Bandera Rd SUITE 2,Boerne,TX,78006,pizza restaurant,3.5,409
+phone only,Love Thai,,Owner,,,no email found,(830) 249-1070,lovethaitx.com,109 Waterview Pkwy,Boerne,TX,78006,thai restaurant,3.9,124
+phone only,Mary's Tacos,,Owner,,,no email found,(830) 249-7474,marystacosinboerne.com,518 E Blanco Rd,Boerne,TX,78006,mexican restaurant,4.7,2513
+phone only,Papa Murphy's | Take 'N' Bake Pizza,,Owner,,,no email found,(830) 331-9484,locations.papamurphys.com,1369 S Main St Suite 107,Boerne,TX,78006,pizza restaurant,4.6,134
+phone only,Pinchy's Lobster & Rawbar,,Owner,,,guessed email bounced,(830) 331-4133,pinchyslobsterandbeer.com,250 River Rd,Boerne,TX,78006,seafood restaurant,4.4,291
+phone only,Pizza Hut,,Owner,,,no email found,(830) 816-1616,locations.pizzahut.com,1433 S Main St Suite 110,Boerne,TX,78006,pizza delivery,3.2,388
+phone only,Platinum Brix Winery,,Owner,,,guessed email bounced,(203) 206-2512,platinumbrix.com,248 N Main St,Boerne,TX,78006,winery,5,10
+phone only,Raising Cane's Chicken Fingers,,,,,no email found,(830) 249-0039,locations.raisingcanes.com,1406 S Main St,Boerne,TX,78006,fast food restaurant,4.5,1030
+phone only,Rhythm and Brews Coffee,,Owner,,,no email found,(830) 368-4333,randbcoffee.com,28604 I-10,Boerne,TX,78006,coffee shop,4.3,12
+phone only,Richter Tavern,,Owner,,,no email found,(830) 331-2675,richterboerne.com,153 S Main St,Boerne,TX,78006,restaurant,4.5,479
+phone only,Rivulet Kitchen and Bar,,Owner,,,no email found,(830) 331-7455,rivuletkitchenandbar.com,518 River Rd,Boerne,TX,78006,fusion restaurant,4.8,176
+phone only,Sauced Wing Bar,,Owner,,,guessed email risky,(830) 331-4398,saucedwingbar.com,215 W Bandera Rd #101,Boerne,TX,78006,chicken wings restaurant,4.3,1089
+phone only,Shang Hai Chinese Restaurant,,Owner,,,guessed email risky,(830) 249-4982,shanghaiinboerne.com,430 W Bandera Rd # 1,Boerne,TX,78006,chinese restaurant,4.2,582
+phone only,Sister Creek Vineyards,,Owner,,,guessed email risky,(830) 324-6704,sistercreekvineyards.com,1142 Sisterdale Rd,Boerne,TX,78006,winery,4.7,173
+phone only,Smokey Mo's BBQ,,Owner,,,no email found,(830) 331-2633,smokeymosbbq.com,1685 River Rd,Boerne,TX,78006,barbecue restaurant,4.3,666
+phone only,Sobo Sushi,,Owner,,,no email found,(830) 431-6836,sobosushitx.com,109 Waterview Pkwy Ste 104,Boerne,TX,78006,sushi restaurant,4.3,17
+phone only,Subway,,Owner,,,no email found,(830) 336-4884,restaurants.subway.com,913 State Hwy 46 E,Boerne,TX,78006,sandwich shop,2,44
+phone only,Taco Bell,,,,,no email found,(830) 249-2325,locations.tacobell.com,440 W Bandera Rd,Boerne,TX,78006,fast food restaurant,3.3,545
+phone only,Taqueria Reyna Tapatia,,Owner,,,no email found,(830) 331-1076,reynatapatiaboerne.menu2order.com,1000 N Main St,Boerne,TX,78006,mexican restaurant,4.1,251
+phone only,The Clubs of Cordillera Ranch,,Owner,,,no email found,(830) 336-9000,clubsofcordilleraranch.com,1092 Clubs Dr,Boerne,TX,78006,private golf course,4.7,139
+phone only,The Creek Restaurant,,Owner,,,no email found,(830) 816-2005,thecreekrestaurant.com,119 Staffel St,Boerne,TX,78006,fine dining restaurant,4.5,573
+phone only,The Dodging Duck Brewhaus & Restaurant,,Owner,,,guessed email bounced,(830) 248-3825,dodgingduck.com,402 River Rd,Boerne,TX,78006,brewpub,4.3,1064
+phone only,The Helene House,,Owner,,,guessed email risky,(830) 331-8170,thehelenehouse.com,"is not the correct location on Street view, 111 Staffel St",Boerne,TX,78006,banquet hall,5,5
+phone only,The Lodges at Cordillera Ranch,,Owner,,,guessed email bounced,(830) 336-9000,cordilleraranch.com,1092 Clubs Dr,Boerne,TX,78006,country club,4.7,3
+phone only,The Oak of Boerne,,Owner,,,guessed email bounced,(830) 357-1090,theoakofboerne.com,605 S Main St,Boerne,TX,78006,bar,4.8,41
+phone only,The William,,Owner,,,no email found,(361) 420-1270,thewilliamboerne.com,170 S Main St,Boerne,TX,78006,hotel,4.4,85
+phone only,Tootie Pie Co. Boerne-Main Street,,Owner,,,guessed email bounced,(830) 331-7439,tootiepieco.com,1445 S Main St #120,Boerne,TX,78006,bakery,4.3,37
+phone only,Town and Country Nursing and Rehabilitation Center,,Owner,,,no email found,(830) 249-3085,wellsentialhealth.org,625 N Main St,Boerne,TX,78006,nursing home,3.8,34
+phone only,Tre Pizzeria,,Owner,,,no email found,(830) 331-2227,tre-pizzeria.com,103 N Main St,Boerne,TX,78006,restaurant,4,120
+phone only,Wendy's,,,,,no email found,(830) 443-4332,locations.wendys.com,1242 S Main St,Boerne,TX,78006,fast food restaurant,3.5,820
+phone only,Whataburger,,,,,no email found,(830) 249-1288,locations.whataburger.com,621 W Bandera Rd,Boerne,TX,78006,restaurant,4.1,2328
+phone only,Wholehearted Care at New Hope Assisted Living,,Owner,,,no email found,(210) 632-4021,wholeheartedcare.family,112 Buckskin Dr,Boerne,TX,78006,assisted living facility,5,14
+phone only,Champs Chicken,,Owner,,,guessed email bounced,(830) 336-3202,champschicken.com,919 TX-46,Fair Oaks,TX,78006,chicken restaurant,5,4
+phone only,Hangar 54 Pizza,,Owner,,,no email found,(830) 336-3202,hangar54.pizza,919 TX-46,Fair Oaks,TX,78006,pizza restaurant,5,3
+phone only,Vault Foods,,Owner,,,no email found,(830) 331-9796,vaultfoods.com,28603 I-10,Fair Oaks,TX,78006,food processing company,5,2
+phone only,Black Board Bar B Q,,Owner,,,no email found,(830) 324-6858,blackboardbarbq.com,1123 Sisterdale Rd,Sisterdale,TX,78006,barbecue restaurant,4.7,922
+phone only,Luciano Ristorante Italiano - Napa Oaks,,Owner,,,no email found,(830) 357-7433,lucianonapaoaks.com,27650 W Interstate 10 Frontage Rd Suite 101,Boerne,TX,78015,italian restaurant,4.3,83
+phone only,Me Latte,,Owner,,,no email found,(512) 898-9411,coffeemelatte.com,25360 Old Fredericksburg Rd,Boerne,TX,78015,espresso bar,5,3
+phone only,Papa Johns Pizza,,Owner,,,no email found,(210) 698-7272,locations.papajohns.com,9091 Fair Oaks Pkwy Ste 207,Boerne,TX,78015,pizza restaurant,3.7,139
+phone only,Riverside Catering,,Owner,,,guessed email risky,(830) 765-2479,riverside-catering.com,346D Ammann Rd,Fair Oaks Ranch,TX,78015,catering food and drink supplier,4.9,47
+phone only,2 Rivers Coffee,,Owner,,,guessed email bounced,(830) 387-4242,2riverscoffee.com,2351 TX-337 Loop,New Braunfels,TX,78130,coffee shop,4.6,461
+phone only,7 Monk's Café- Indian & Mediterranean,,Owner,,,no email found,(830) 387-4053,7monkscafe.com,494 N Seguin Ave,New Braunfels,TX,78130,modern indian restaurant,4.4,814
+phone only,Above Ground Pizza,,Owner,,,no email found,(830) 310-0551,abovegroundpizza.com,311 FM306,New Braunfels,TX,78130,pizza restaurant,4.4,378
+phone only,Adobe Verde,,Owner,,,no email found,(830) 387-4781,adobeverde.com,1724 Hunter Rd,New Braunfels,TX,78130,restaurant,3.8,1382
+phone only,Americas Best Value Inn New Braunfels San Antonio,,Owner,,,no email found,(830) 625-3932,redlion.com,808 TX-46,New Braunfels,TX,78130,hotel,3.4,304
+phone only,Applebee's Grill + Bar,,,,,no email found,(830) 358-7018,restaurants.applebees.com,995 I 35 N Frontage Rd,New Braunfels,TX,78130,restaurant,4,1783
+phone only,Arby's,,Owner,,,no email found,(830) 214-6697,locations.arbys.com,1395 S I-35,New Braunfels,TX,78130,fast food restaurant,4.1,855
+phone only,Baptist Health System,,Owner,,,guessed email bounced,(830) 609-9058,baptisthealthsystem.com,1583 Common St,New Braunfels,TX,78130,hospital,,
+phone only,Black Whale Pub,,Owner,,,no email found,(830) 625-6605,bwpnb.com,367 Main Plaza,New Braunfels,TX,78130,restaurant,4.4,597
+phone only,Black's Barbecue New Braunfels,,Owner,,,guessed email bounced,(830) 358-7006,blacksbbq.com,936 TX-337 Loop,New Braunfels,TX,78130,barbecue restaurant,4.3,7679
+phone only,Blue Bird Kids' Academy,,Owner,,,guessed email risky,(830) 387-5096,bluebirdkidsacademy.com,1365 W County Line Rd,New Braunfels,TX,78130,day care center,4.5,29
+phone only,Bootleggers Pizza Parlor,,Owner,,,guessed email bounced,(830) 327-1199,bootleggerspizzaparlor.com,197 S Seguin Ave,New Braunfels,TX,78130,pizza restaurant,4.7,909
+phone only,"Bosses Pizza, Wings & Burgers New Braunfels",,Owner,,,no email found,(830) 620-6900,bossespizza.com,263 TX-337 Loop,New Braunfels,TX,78130,pizza restaurant,4.3,1489
+phone only,Buttermilk Cafe,,Owner,,,guessed email bounced,(830) 625-8700,thebuttermilkcafe.com,1324 Common St,New Braunfels,TX,78130,american restaurant,4.6,3271
+phone only,Calahan's Pub and Pizza,,Owner,,,no email found,(830) 609-9782,calahanspubandpizza.com,194 W San Antonio St,New Braunfels,TX,78130,restaurant,4.4,714
+phone only,Cha La Wan Thai Cuisine,,Owner,,,no email found,(830) 358-7099,chalawanthaicuisine.com,636 TX-46,New Braunfels,TX,78130,thai restaurant,4.7,31
+phone only,Chipotle Mexican Grill,,,,,no email found,(830) 629-9300,locations.chipotle.com,156 TX-46 Suite A,New Braunfels,TX,78130,mexican restaurant,3.8,923
+phone only,Church's Texas Chicken,,Owner,,,no email found,(830) 609-1100,locations.churchs.com,824 W San Antonio St,New Braunfels,TX,78130,chicken restaurant,3.8,883
+phone only,Clear Springs Restaurant,,,,,no email found,(830) 629-3775,clearspringsrestaurant.com,1692 TX-46,New Braunfels,TX,78130,seafood restaurant,4.6,6586
+phone only,Cool Vibes Smoke & Flame,,Owner,,,no email found,(830) 822-6715,coolvibestx.squarespace.com,486 Landa St,New Braunfels,TX,78130,restaurant,5,72
+phone only,Cross Lutheran School,,Owner,,,guessed email bounced,(830) 625-3969,crossnbtx.org,2171 E Common St,New Braunfels,TX,78130,school,4.1,19
+phone only,Di's Homemade Pizza,,Owner,,,no email found,(830) 608-0999,dishomemadepizzas.com,211 W Lincoln St,New Braunfels,TX,78130,pizza restaurant,4.6,375
+phone only,Double Schotts Sports Bar & Grill,,Owner,,,no email found,(830) 632-5355,doubleschotts.com,2055 Central Plaza #102,New Braunfels,TX,78130,bar,4.3,602
+phone only,Dunkin',,Owner,,,no email found,(830) 625-2077,locations.dunkindonuts.com,599 TX-46 Suite 101,New Braunfels,TX,78130,coffee shop,4,599
+phone only,Einstein Bros. Bagels,,Owner,,,no email found,(830) 358-5055,locations.einsteinbros.com,156 TX-46 Ste 100,New Braunfels,TX,78130,bagel shop,4.4,611
+phone only,El Nopalito,,Owner,,,no email found,(830) 625-5196,elnopalitonb.com,1105 TX-337 Loop,New Braunfels,TX,78130,mexican restaurant,4.1,989
+phone only,El Norteno Taqueria,,Owner,,,guessed email risky,(830) 625-2774,elnortenotaqueriatx.net,1643 Spur St,New Braunfels,TX,78130,mexican restaurant,4.5,361
+phone only,El Pollo Rico # 7,,Owner,,,no email found,(830) 358-1537,pollosricos.com,"1070 N BUSINES, S Business IH 35",New Braunfels,TX,78130,mexican restaurant,4.3,852
+phone only,Fatburger & Buffalo's Express,,,,,no email found,(830) 214-0141,locations.fatburger.com,675 Business Loop I-35 Suite 201,New Braunfels,TX,78130,hamburger restaurant,4.2,175
+phone only,Fiesta Lanes Bowling Center,,Owner,,,guessed email bounced,(830) 625-6263,fiestabowlinglanes.com,1202 Huisache Ave,New Braunfels,TX,78130,bowling alley,4.2,577
+phone only,Five Guys,,Owner,,,no email found,(830) 620-9655,restaurants.fiveguys.com,195 Creekside Crossing,New Braunfels,TX,78130,fast food restaurant,4.1,737
+phone only,Forty Six Coffee House and Bakery,,Owner,,,guessed email bounced,(830) 865-6068,coffee46.com,801 W San Antonio St,New Braunfels,TX,78130,coffee shop,4.8,41
+phone only,Garden Buffet,,Owner,,,no email found,(830) 626-9888,gardenbuffetnb.com,"#1030 651 Business Loop 7876, S Business IH 35",New Braunfels,TX,78130,chinese restaurant,3.4,920
+phone only,Goodwin's Speakeasy,,Owner,,,guessed email bounced,(830) 765-0300,gruenegrove.com,1263 Gruene Rd,New Braunfels,TX,78130,bar,4.5,71
+phone only,Gourmage,,Owner,,,no email found,(830) 214-6471,gourmage.com,270 W San Antonio St,New Braunfels,TX,78130,wine bar,4.6,101
+phone only,Granzin Bar-B-Q,,Owner,,,no email found,(830) 629-6615,granzinsbbq.com,660 W San Antonio St,New Braunfels,TX,78130,barbecue restaurant,4.3,1695
+phone only,Gruene Mansion Inn,,Owner,,,guessed email bounced,(830) 629-2641,gruenemansioninn.com,1275 Gruene Rd,New Braunfels,TX,78130,hotel,4.8,274
+phone only,Gruene River Inn,,Owner,,,guessed email bounced,(830) 627-1600,grueneriverinn.com,1111 Gruene Rd,New Braunfels,TX,78130,hotel,4.8,318
+phone only,Gruene Tini's,,Owner,,,no email found,(830) 632-5253,gruenetinis.com,2351 Gruene Lake Dr,New Braunfels,TX,78130,cocktail bar,4.6,316
+phone only,Guadalajara Bar & Grill,,Owner,,,no email found,(830) 312-7843,guadalajarabarandgrillnb.com,2154 Gabriels Pl,New Braunfels,TX,78130,mexican restaurant,4.3,252
+phone only,Guadalajara Meat Market,,Owner,,,no email found,(830) 643-1500,guadalajaramarket.com,135 I 35 N Frontage Rd,New Braunfels,TX,78130,mexican grocery store,4.2,331
+phone only,Hacienda del Rio,,Owner,,,guessed email bounced,(830) 625-7772,hacienda-delrio.com,1273 River Terrace,New Braunfels,TX,78130,hotel,4.9,127
+phone only,Hacienda Tapatio Mexican Restaurant,,Owner,,,no email found,(830) 632-5154,haciendatapatiomexicanrestaurant.site,585 S Business IH 35,New Braunfels,TX,78130,mexican restaurant,4.1,562
+phone only,Heidelberg Lodges,,Owner,,,guessed email bounced,(830) 625-9967,heidelberglodges.com,1020 N Houston Ave,New Braunfels,TX,78130,hotel,4.1,222
+phone only,Herbert's,,Owner,,,no email found,(830) 262-0278,herbertstx.com,1440 N Walnut Ave,New Braunfels,TX,78130,mexican restaurant,4.2,2746
+phone only,Huisache Grill,,Owner,,,no email found,(830) 620-9001,huisachegrill.com,303 W San Antonio St,New Braunfels,TX,78130,american restaurant,4.6,2254
+phone only,IHOP,,Owner,,,no email found,(830) 620-0115,restaurants.ihop.com,817 Interstate 35 Frontage Rd,New Braunfels,TX,78130,breakfast restaurant,3.8,2286
+phone only,In-N-Out Burger,,Owner,,,no email found,(800) 786-1000,locations.in-n-out.com,106 FM306,New Braunfels,TX,78130,hamburger restaurant,4.4,5709
+phone only,J Plus Asian Cuisine,,Owner,,,no email found,(830) 625-1542,jplusrestaurant.com,103 S I-35 South Frontage Rd,New Braunfels,TX,78130,chinese restaurant,3.8,117
+phone only,Jack in the Box,,,,,no email found,(830) 266-9386,locations.jackinthebox.com,1260 S Seguin Ave,New Braunfels,TX,78130,fast food restaurant,3.2,1244
+phone only,Jimmy John's,,Owner,,,no email found,(830) 626-3591,locations.jimmyjohns.com,"Lone Oak Village, 263 TX-337 Loop #500",New Braunfels,TX,78130,sandwich shop,3.9,262
+phone only,KFC,,,,,no email found,(830) 632-3503,locations.kfc.com,240 FM306,New Braunfels,TX,78130,chicken restaurant,3.4,549
+phone only,Kiddie Academy of New Braunfels,,Owner,,,no email found,(830) 420-6300,kiddieacademy.com,672 S Kowald Ln,New Braunfels,TX,78130,day care center,4.2,29
+phone only,Kinnor Coffee & Cocktails,,Owner,,,no email found,(830) 632-5146,kinnornb.com,540 S Castell Ave,New Braunfels,TX,78130,coffee shop,4.9,109
+phone only,Kirkwood Manor Nursing and Rehab Center,,Owner,,,no email found,(830) 620-0509,kirkwoodmanor.com,2590 TX-337 Loop,New Braunfels,TX,78130,nursing home,4.4,152
+phone only,La Cosecha Mexican Table,,Owner,,,no email found,(830) 358-7511,lacosechatx.com,505 N Business Interstate Hwy 35,New Braunfels,TX,78130,mexican restaurant,4.3,1448
+phone only,Lone Star Lounge,,Owner,,,no email found,(830) 627-9604,lonestarlounges.com,283 W San Antonio St,New Braunfels,TX,78130,bar,4.4,199
+phone only,Los Gallos Taco House,,Owner,,,no email found,(830) 643-0093,losgallostacohouse.com,974 TX-337 Loop,New Braunfels,TX,78130,mexican restaurant,4.4,2323
+phone only,Lucy Cooper's Ice House,,Owner,,,no email found,(830) 837-5172,tommyjohnstailgate.com,1515 Kuehler Ave,New Braunfels,TX,78130,bar & grill,4.2,646
+phone only,Marble Slab Creamery,,Owner,,,guessed email bounced,(830) 625-2663,marbleslab.com,1308 E Common St #208,New Braunfels,TX,78130,ice cream shop,4.2,130
+phone only,Mighty Oak BBQ (food truck on the patio),,Owner,,,guessed email bounced,(210) 909-0034,mightyoakbbq.com,1102 N Walnut Ave,New Braunfels,TX,78130,barbecue restaurant,4.5,165
+phone only,MOD Pizza,,,,,no email found,(830) 609-9040,locations.modpizza.com,272 FM306 Suite 106,New Braunfels,TX,78130,pizza restaurant,4.5,1353
+phone only,Moonshine & Ale,,Owner,,,guessed email risky,(830) 608-0087,moonshineale.com,236 W San Antonio St,New Braunfels,TX,78130,bar,4.5,586
+phone only,Motivation Station Nutrition Spot,,Owner,,,no email found,(830) 515-7853,goherbalife.com,392 Landa St,New Braunfels,TX,78130,health food restaurant,4.9,58
+phone only,Naegelin's German Bakery,,Owner,,,no email found,(830) 625-5722,naegelins.com,129 S Seguin Ave,New Braunfels,TX,78130,bakery,4.5,2197
+phone only,NB's Wicked Bah Pizza,,Owner,,,no email found,(830) 214-0079,nbwicked.com,111 S Union Ave #123,New Braunfels,TX,78130,pizza restaurant,4.5,229
+phone only,New Braunfels Brewing Company,,Owner,,,no email found,(830) 261-3463,nbbrewtx.com,180 W Mill St #100,New Braunfels,TX,78130,brewery,4.6,184
+phone only,Nothing Bundt Cakes,,Owner,,,no email found,(830) 241-1002,nothingbundtcakes.com,161 Creekside Way Suite 602,New Braunfels,TX,78130,cake shop,4.5,55
+phone only,Otto's Cheese Shop,,Owner,,,guessed email bounced,(830) 387-4495,ottoscheeseshop.com,2345 TX-337 Loop Ste 100,New Braunfels,TX,78130,restaurant,4.5,171
+phone only,Paleteria La Reina,,Owner,,,guessed email risky,(830) 666-1398,orderpaleterialareina.com,111A I 35 N Frontage Rd,New Braunfels,TX,78130,ice cream shop,4.4,249
+phone only,Panda Express,,Owner,,,guessed email bounced,(830) 626-7779,pandaexpress.com,1008 S I-35 South Frontage Rd,New Braunfels,TX,78130,chinese restaurant,3.5,570
+phone only,Pat's Place Restaurant,,Owner,,,no email found,(830) 629-1491,patsplacenbtx.com,202 S Union Ave,New Braunfels,TX,78130,american restaurant,4.4,1805
+phone only,Peter Piper Pizza,,,,,no email found,(830) 608-1040,locations.peterpiperpizza.com,1286 I 35 N Frontage Rd,New Braunfels,TX,78130,pizza restaurant,4.3,1467
+phone only,Pink NB,,Owner,,,no email found,(830) 708-6166,qrco.de,513 S Business IH 35,New Braunfels,TX,78130,coffee shop,4.8,88
+phone only,Resolute Health Hospital Medical Office Building,,Owner,,,guessed email bounced,(830) 500-6000,resolutehealth.com,545 Creekside Crossing,New Braunfels,TX,78130,hospital,3.4,5
+phone only,Rheas Ice Cream- NBTX,,Owner,,,guessed email bounced,(830) 609-9484,rheasicecream.com,283 S Union Ave #105,New Braunfels,TX,78130,ice cream shop,4.6,268
+phone only,Rio Terra Senior Living,,Owner,,,no email found,(830) 217-1616,rioterralife.com,2294 Common St,New Braunfels,TX,78130,assisted living facility,4.4,42
+phone only,RJ's Sliders & Wings,,Owner,,,no email found,(830) 837-5900,silosatfreiheit.com,2064 Central Plaza,New Braunfels,TX,78130,american restaurant,4.3,3
+phone only,Root Cellar Cafe,,Owner,,,guessed email bounced,(830) 632-5114,rootcellarcafe.com,1090 S Business IH 35,New Braunfels,TX,78130,american restaurant,4.5,566
+phone only,Round Table Pizza,,,,,no email found,(830) 491-4424,ordering.roundtablepizza.com,675 N Business Interstate Hwy 35,New Braunfels,TX,78130,pizza restaurant,4.5,112
+phone only,Scoop Street,,Owner,,,guessed email bounced,(830) 302-7940,scoopstreetnb.com,230 W San Antonio St,New Braunfels,TX,78130,ice cream shop,4.7,268
+phone only,Shogun Japanese Grill & Sushi Bar,,,,,no email found,(830) 625-2666,ishogun.com,2955 Town Center Dr Suite 600,New Braunfels,TX,78130,japanese restaurant,4.6,610
+phone only,Shugabees Texas BBQ,,Owner,,,guessed email risky,(512) 749-6340,shugabees.com,111 Landa St,New Braunfels,TX,78130,barbecue restaurant,4.5,171
+phone only,Stave Beer and Wine House,,Owner,,,no email found,(830) 632-5146,stavehousenb.com,540 S Castell Ave,New Braunfels,TX,78130,bar,4.9,65
+phone only,Subway,,,,,no email found,(830) 608-9395,order.subway.com,4817 I-35,New Braunfels,TX,78130,sandwich shop,2.5,51
+phone only,Taipei Express,,Owner,,,no email found,(830) 632-9039,thetaipeiexpress.com,"804 North, 804 TX-337 Loop #101",New Braunfels,TX,78130,chinese restaurant,4.1,497
+phone only,Thai Isan House,,Owner,,,no email found,(830) 214-0258,thaiisanhouse.com,596 S Castell Ave,New Braunfels,TX,78130,restaurant,4.2,98
+phone only,Thai Racha,,Owner,,,no email found,(830) 620-5050,thairacha.menu2order.com,"Lone Oak Village, 263 TX-337 Loop",New Braunfels,TX,78130,thai restaurant,4.4,384
+phone only,The Cake Bar,,Owner,,,no email found,(830) 214-6218,thesweetspottx.com,173 S Seguin Ave,New Braunfels,TX,78130,cake shop,4.4,46
+phone only,The Downtowner Bar & Kitchen,,Owner,,,no email found,(830) 627-9080,downtownernb.com,208 S Castell Ave,New Braunfels,TX,78130,american restaurant,4.2,809
+phone only,The Faust Hotel,,Owner,,,guessed email bounced,(830) 625-7791,thefausthotel.com,240 S Seguin Ave,New Braunfels,TX,78130,hotel,4.4,790
+phone only,The Hideaway New Braunfels,,Owner,,,guessed email risky,(830) 620-5376,downtownnewbraunfels.com,262 W Jahn St,New Braunfels,TX,78130,bar & grill,4.3,378
+phone only,The Lost and Found NBTX,,Owner,,,guessed email bounced,(830) 500-9909,lostandfoundbar.com,219 E San Antonio St,New Braunfels,TX,78130,bar & grill,3.6,105
+phone only,The Oyster Bar,,Owner,,,no email found,(830) 627-7766,nboysterbar.com,203 S Seguin Ave,New Braunfels,TX,78130,restaurant,4.5,1308
+phone only,ThunderCloud Subs,,Owner,,,guessed email bounced,(830) 626-8805,thundercloud.com,1312 E Common St #401,New Braunfels,TX,78130,sandwich shop,4.4,393
+phone only,Tin Top Burger Shop,,Owner,,,guessed email bounced,(830) 507-9138,tintopburgers.com,283 S Union Ave Ste 101 Ste 101,New Braunfels,TX,78130,hamburger restaurant,4.5,1201
+phone only,Tipsy Cow Ice Cream,,Owner,,,guessed email bounced,(830) 214-0676,newbraunfelstipsycow.com,1705 S Walnut Ave Ste. 105,New Braunfels,TX,78130,ice cream shop,4.8,58
+phone only,UBP Burgers,,Owner,,,guessed email bounced,(830) 624-9404,ubpburgers.com,840 S Business IH 35,New Braunfels,TX,78130,hamburger restaurant,4.5,481
+phone only,Waterwheel Condominium Resort,,Owner,,,guessed email risky,(803) 643-9656,texasfivestar.com,730 E Mather St,New Braunfels,TX,78130,resort hotel,4.4,214
+phone only,Which Wich Superior Sandwiches,,Owner,,,guessed email risky,(830) 214-6644,whichwich.com,2830 Town Center Dr #110,New Braunfels,TX,78130,sandwich shop,4,268
+phone only,WildSide,,Owner,,,no email found,(714) 293-6361,wildsidenb.com,399 W San Antonio St,New Braunfels,TX,78130,bar,4.9,56
+phone only,BluTaco,,Owner,,,guessed email bounced,(210) 960-5540,theblutaco.com,35830 FM3159,New Braunfels,TX,78132,taco restaurant,3,2
+phone only,Casa Garcia's - New Braunfels,,Owner,,,guessed email bounced,(830) 608-8026,casagarcias.com,1691 State Hwy 46 W #335,New Braunfels,TX,78132,mexican restaurant,4.1,1568
+phone only,Coffee Near Me,,Owner,,,no email found,(512) 666-1629,coffeenearmetx.square.site,36160 FM3159,New Braunfels,TX,78132,espresso bar,4.9,33
+phone only,Delicious Garden (New Braunfels),,Owner,,,no email found,(830) 627-3000,deliciousgardennb.com,1847 TX-46 G,New Braunfels,TX,78132,restaurant,4,432
+phone only,Dry Comal Creek Vineyards,,Owner,,,guessed email bounced,(830) 500-3048,drycomalcreekvineyards.com,1741 Herbelin Rd,New Braunfels,TX,78132,winery,4.3,226
+phone only,Hill Country Lanes,,Owner,,,guessed email risky,(830) 626-0830,hillcountrylanes.com,23129 I 35 N Frontage Rd,New Braunfels,TX,78132,bowling alley,3.8,207
+phone only,Mattenga's Pizzeria 46 HW New Braunfels,,Owner,,,guessed email bounced,(830) 214-0652,mattengas.com,2180 TX-46 Ste 107,New Braunfels,TX,78132,pizza restaurant,4.7,352
+phone only,McAlister's Deli,,Owner,,,no email found,(830) 358-5166,locations.mcalistersdeli.com,1680 State Hwy 46 W,New Braunfels,TX,78132,sandwich shop,4.1,629
+phone only,Riley's Tavern,,Owner,,,guessed email risky,(512) 392-3132,rileystavern.com,8894 FM1102,New Braunfels,TX,78132,bar,4.7,755
+phone only,Rollo's Flautas,,Owner,,,no email found,(210) 909-8258,site-gv7482jyy.godaddysites.com,4626 I 35 N Frontage Rd,New Braunfels,TX,78132,mexican restaurant,5,12
+phone only,Stout's Pizza Co.,,Owner,,,guessed email bounced,(830) 302-7204,stoutspizzaco.com,1850 TX-46 Suite 101,New Braunfels,TX,78132,pizza restaurant,4.4,458
+phone only,Taqueria Taco Rico,,Owner,,,no email found,(830) 358-9043,tatarico.top,4462 FM482,New Braunfels,TX,78132,mexican restaurant,4.8,59
+phone only,Zaxbys Chicken Fingers & Buffalo Wings,,Owner,,,guessed email bounced,(830) 358-1532,zaxbys.com,1916 TX-46,New Braunfels,TX,78132,chicken restaurant,3.9,572
+phone only,Bare Bull BBQ,,Owner,,,guessed email bounced,(830) 481-6001,barebullbbq.com,8545 FM2673,Canyon Lake,TX,78133,barbecue restaurant,4.6,838
+phone only,Breakwater Grill & Cantina,,Owner,,,no email found,(830) 935-4103,breakwatercantina.com,280 Marina,Canyon Lake,TX,78133,restaurant,3.9,138
+phone only,Buono Za,,Owner,,,no email found,(737) 387-4992,buonoza.com,104 Tropical Dr,Canyon Lake,TX,78133,pizza takeout,,
+phone only,Cafe Guadalajara,,Owner,,,guessed email risky,(830) 223-7078,cafeandbarguadalajara.com,"17989 FM306, 17989 FM306",Canyon Lake,TX,78133,mexican restaurant,4.3,687
+phone only,Canyon Lakeview Resort,,Owner,,,guessed email bounced,(210) 787-1770,canyonlakeviewresort.com,872 Ledgerock Dr,Canyon Lake,TX,78133,resort hotel,4.1,274
+phone only,Canyon Springs Country Lodge,,Owner,,,no email found,(888) 741-7197,canyonspringscountrylodge.com,10530 FM2673 #400,Canyon Lake,TX,78133,hotel,4,80
+phone only,Delia's Parrilladas,,Owner,,,guessed email bounced,(830) 899-6800,deliasparrilladas.com,8695 FM2673,Canyon Lake,TX,78133,mexican restaurant,4.7,247
+phone only,Granny D's,,Owner,,,no email found,(830) 964-4677,granny-ds.shop,14312 FM306,Canyon Lake,TX,78133,american restaurant,4.5,3579
+phone only,Lowe's Market,,Owner,,,guessed email bounced,(830) 964-3231,lowesmarket.com,1345 Sattler Rd,Canyon Lake,TX,78133,grocery store,4,571
+phone only,Mima's Tacos To Go - Canyon Lake,,Owner,,,no email found,(830) 935-2081,mimasonthelake.com,18100 FM306 #180,Canyon Lake,TX,78133,mexican restaurant,4.4,531
+phone only,My Little Oven Pizza,,Owner,,,no email found,(210) 710-2830,mylittleoven.com,14490 FM306,Canyon Lake,TX,78133,pizza takeout,4.8,66
+phone only,My Sweet Basil,,Owner,,,no email found,(830) 899-6940,mysweetbasil.square.site,8475 FM2673,Canyon Lake,TX,78133,restaurant,4.9,75
+phone only,Nik's Not Normal,,Owner,,,no email found,(830) 312-0987,niksnotnormal.com,9941 FM2673,Canyon Lake,TX,78133,restaurant,4.9,193
+phone only,Rainbow Startz Childcare,,Owner,,,guessed email bounced,(830) 899-4267,rainbowstartz.com,10530 FM2673 Suite 100,Canyon Lake,TX,78133,day care center,5,4
+phone only,Ray's Mediterranean Cooking,,Owner,,,no email found,(830) 223-7071,mediterraneanfood.canyonlake.com,18100 FM306,Canyon Lake,TX,78133,restaurant,4.7,260
+phone only,Whitewater Condos,,Owner,,,no email found,(830) 964-4540,whitewatercondos.com,546 Riverside Path,Canyon Lake,TX,78133,resort hotel,4.2,139
+phone only,Wicked Good Pizza In Sattler,,Owner,,,no email found,(830) 964-3695,damwickedgoodpizza.com,1175 FM2673 Suite 117,Canyon Lake,TX,78133,pizza restaurant,3.8,466
+phone only,Alex's Taco Restaurant,,Owner,,,no email found,(830) 379-0405,alextacos.com,513 W Kingsbury St #2,Seguin,TX,78155,mexican restaurant,4.4,569
+phone only,Beyond Coffee,,Owner,,,guessed email bounced,(830) 469-3088,beyondcoffeetx.com,920 W Court St Ste 300,Seguin,TX,78155,coffee shop,4.7,230
+phone only,Casa Vieja Taqueria,,Owner,,,no email found,(830) 386-0610,casa-vieja-taqueria.edan.io,4296-4438 U.S. 90 Alt W,Seguin,TX,78155,mexican restaurant,4.2,39
+phone only,Ebi - Ebi Sushi,,Owner,,,no email found,(830) 433-9805,seguinsushirestaurant.com,110 E Court St,Seguin,TX,78155,sushi restaurant,4.7,378
+phone only,Gg's Cafe,,Owner,,,no email found,(830) 433-4201,ggs.cafe,921 N Hwy 123 Bypass,Seguin,TX,78155,tex-mex restaurant,4.1,593
+phone only,Giuseppe's Italian Grill,,Owner,,,no email found,(830) 549-5417,giuseppesitaliangrill.com,3003 TX-123,Seguin,TX,78155,italian restaurant,4.4,1227
+phone only,Great Wall Chinese Restaurant,,Owner,,,no email found,(830) 401-4885,thegreatwallseguin.com,1429 E Court St,Seguin,TX,78155,chinese restaurant,3.8,375
+phone only,Hacienda Oaks Nursing & Rehab,,Owner,,,guessed email risky,(830) 379-3784,haciendaoaks.net,1637 N King St,Seguin,TX,78155,assisted living facility,3.1,16
+phone only,Harper Hill Ranch Wedding + Events,,Owner,,,guessed email bounced,(512) 214-1614,harperhillranch.com,12300 Huber Rd,Seguin,TX,78155,event venue,5,73
+phone only,Kirby's Korner Restaurant,,Owner,,,no email found,(830) 379-6031,kirbyskorner.com,606 N Hwy 123 Bypass,Seguin,TX,78155,hamburger restaurant,4.4,1507
+phone only,Lola's Mexican Food,,Owner,,,no email found,(830) 379-8812,lolasmexicanfoodrestaurant.com,3470 E U.S. Hwy 90,Seguin,TX,78155,mexican restaurant,4.6,569
+phone only,Pecantown Books & Brews,,Owner,,,guessed email bounced,(830) 491-9155,pecantownbooks.com,212 S Camp St,Seguin,TX,78155,cafe,4.9,289
+phone only,Remarkable Healthcare of Seguin,,,,,no email found,(830) 379-3900,remarkablehealthcare.net,1339 Eastwood Dr,Seguin,TX,78155,nursing home,2.9,35
+phone only,Rodeos Tex Mex Restaurant,,Owner,,,no email found,(830) 379-2255,elrodeostexmexrestaurant.com,4610 Hwy 90 Alt,Seguin,TX,78155,mexican restaurant,4.1,104
+phone only,Rosie's Pizza To Go,,Owner,,,no email found,(830) 372-9998,rosiespizzatogo.net,427 W Kingsbury St,Seguin,TX,78155,pizza restaurant,4.3,828
+phone only,Safe Haven Care Home of Seguin,,Owner,,,guessed email risky,(830) 460-3996,safehavenseguin.com,1628 Nolte Farms Dr,Seguin,TX,78155,assisted living facility,5,8
+phone only,Sakura Sushi & Steakhouse,,Owner,,,no email found,(830) 491-5383,sakurasushitxtogo.com,1417 E Walnut St #400,Seguin,TX,78155,japanese restaurant,4.4,650
+phone only,Schultz Saloon,,Owner,,,no email found,(830) 433-9110,schultz-saloon.keeq.io,109 N Austin St,Seguin,TX,78155,bar,4.7,137
+phone only,Schulze's Pit Room,,Owner,,,guessed email bounced,(830) 491-5124,schulzespitroom.com,1013 Schriewer St,Seguin,TX,78155,barbecue restaurant,4.5,611
+phone only,Seguin Independent School District Transportation,,Owner,,,guessed email bounced,(830) 372-4420,seguin.k12.tx.us,1005 E Seidemann St,Seguin,TX,78155,school,2,8
+phone only,sMAC'n Noodles,,Owner,,,no email found,(830) 282-1762,smacnnoodlesseguin.com,225 N Saunders St Suite 7,Seguin,TX,78155,restaurant,4.9,93
+phone only,Soel Venue,,Owner,,,no email found,(830) 660-2433,soelvenue.com,112 W Donegan St,Seguin,TX,78155,event venue,4.9,19
+phone only,Sprouts Learning Academy,,Owner,,,guessed email bounced,(830) 372-4453,seguinsprouts.com,1359 E College St,Seguin,TX,78155,day care center,4.8,11
+phone only,Sugar And Spice Children's Academy #2,,Owner,,,no email found,(830) 386-0694,sugarandspiceseguin.com,3569 TX-123 BUS,Seguin,TX,78155,day care center,3.6,11
+phone only,Taco Tejano,,,,,no email found,(830) 379-1070,platrice.com,202 W Kingsbury St,Seguin,TX,78155,tex-mex restaurant,4.2,531
+phone only,The Cowboy's Palace Restaurant,,Owner,,,no email found,(830) 406-4556,order.thecowboyspalacerestaurant.com,550 TX-123 Suite #184,Seguin,TX,78155,american restaurant,4.3,407
+phone only,The Palms Taqueria LLC,,Owner,,,no email found,(830) 401-4159,thepalmstaqueria.com,924 E Kingsbury St,Seguin,TX,78155,mexican restaurant,4.3,710
+phone only,The Powerplant Texas Grill,,Owner,,,guessed email bounced,(830) 379-0000,seguinpowerplant.com,2006 Stockdale Hwy,Seguin,TX,78155,american restaurant,4,3155
+phone only,Tijerina Masa & Tortilla,,,,,no email found,(830) 379-9434,ovenj.com,2204 N Austin St,Seguin,TX,78155,mexican restaurant,4.3,116
+phone only,Triple Bee Bakery & Boutique,,Owner,,,no email found,(830) 406-2262,triplebeetx.square.site,1011 E Court St,Seguin,TX,78155,bakery,4.6,23
+phone only,Z's Bistro,,Owner,,,no email found,(830) 303-7802,zsbistro.toast.site,983 N Hwy 123 Bypass,Seguin,TX,78155,restaurant,4.2,127
